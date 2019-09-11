@@ -58,7 +58,7 @@ Bottlenose now remembers your most recently played game for each individual emul
 
 Controller profiles are now assigned automatically by controller type: `xbox`, `ps`, or `nintendo`.  The `default` profile will be used if the connected controller's gamepad id is not one of those types.
 
-## Checks for Update
+## Checks for Updates
 
 If there's a major or minor update available Bottlenose will open the latest update log for you.
 
