@@ -1,4 +1,4 @@
-MAME and mGBA are now supported!  Major user experience improvements.
+MAME and mGBA are now supported!  New image databases and major user experience improvements.
 
 ## New Image Databases
 
