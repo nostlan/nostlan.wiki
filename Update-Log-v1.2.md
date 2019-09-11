@@ -1,8 +1,13 @@
-[Bottlenose v1.2](https://github.com/quinton-ashley/bottlenose/blob/master/README.md) MAME and mGBA are now supported!  New image databases and major user experience improvements.
+Bottlenose is a _high quality_ front-end launcher for video game emulators!  Available on Linux, macOS, and Windows!  
+[Download Bottlenose](https://oko.sh/GGEzNZ) and if you enjoy the app [please make a donation](https://www.paypal.me/qashto/20), any amount of money is appreciated!  [Support the development of Bottlenose on patreon](https://www.patreon.com/qashto) to gain access to premium features!
+
+[New user? Read more about Bottlenose](https://github.com/quinton-ashley/bottlenose/blob/master/README.md)
 
 <p><a href="https://www.patreon.com/qashto">
 <img src="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/banner.png">
 </a></p>
+
+MAME and mGBA are now supported!  New image databases and major user experience improvements.
 
 ## New Image Databases
 
