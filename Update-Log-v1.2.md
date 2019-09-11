@@ -6,9 +6,27 @@
 
 ## New Image Databases
 
+### mGBA (GBA) [Linux, macOS, & Windows]
+
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/gba.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/gba_LQ.png">
+</a></p>
+
 Bottlenose can now automatically download high quality cover art for the majority of your games!  This update required a lot of behind the scenes work, writing scrapers for FlyerFever, The Cover Project, and gamefaqs to get direct links to images and storing them in the game database files.
 
+### MAME [Linux, macOS, & Windows]
+
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/mame.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/mame_LQ.png">
+</a></p>
+
 Arcade game flyers for MAME are from [FlyerFever](https://www.flyerfever.com/) these images are hosted by [Tumblr](https://www.tumblr.com/).  Be warned, if you have the full MAME library all of these images will require 13GB of disk space!  It's totally worth it though, a lot of this artwork is incredible.  Take a look at [this screenshot](https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/mame.png).  MAME arcade cabinet artwork is downloaded from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
+
+### PCSX2 (PS2) [Linux, macOS, & Windows]
+
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/ps2.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/ps2_LQ.png">
+</a></p>
 
 Most PS2 and GBA game artwork is downloaded from [The Cover Project](http://www.thecoverproject.net/) and [gamefaqs](https://gamefaqs.gamespot.com).
 
@@ -23,6 +41,12 @@ I've made an ease of use change that several users have suggested.  The entire o
 I've made it easier to add your own images.  Images can be .png or .jpg. Put your images in `emu/bottlenose/{sys}/{game.id}`. You can access this folder by clicking on the game's box twice in Bottlenose and then clicking on "ImgDir". Front cover box art is prioritized in this order: box, coverFull, cover.  Note if you've used Bottlenose before, the old location of images was `emu/bottlenose/{sys}/{game.id}/img`, your images will be moved automatically to `emu/bottlenose/{sys}/{game.id}` by the new version of Bottlenose when it tries to load them.
 
 Bottlenose now remembers your most recently played game for each individual emulator.  Bottlenose will auto-scroll and place the game controller cursor on it when you load the corresponding game library.  This is a necessity for the large MAME library.  Filter searching for games will be the next feature I will work on!
+
+### Dolphin + Wii Theme
+
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/wii.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/wii_LQ.png">
+</a></p>
 
 ## Automatic Controller Type Detection
 
