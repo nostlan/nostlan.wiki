@@ -1,8 +1,8 @@
+MAME and mGBA are now supported!  New image databases and major user experience improvements.
+
 <p><a href="https://www.patreon.com/qashto">
 <img src="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/banner.png">
 </a></p>
-
-MAME and mGBA are now supported!  New image databases and major user experience improvements.
 
 ## New Image Databases
 
