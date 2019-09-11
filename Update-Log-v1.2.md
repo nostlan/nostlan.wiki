@@ -16,6 +16,8 @@ Controller profiles are now assigned automatically by controller type: `xbox`, `
 
 Several annoying User Interface problems have been fixed in this version.
 
+I've made it easier to add your own images.  Images can be .png or .jpg. Put your images in emu/bottlenose/{sys}/{game.id}. You can access this folder by clicking on the game's box twice in Bottlenose and then clicking on "ImgDir". Front cover box art is prioritized in this order: box, coverFull, cover.
+
 Bottlenose now remembers your most recently played game for each individual emulator.  Bottlenose will auto-scroll and place the game controller cursor on it when you load the corresponding game library.  This is a necessity for the large MAME library.  Filter searching for games will be the next feature I will work on!
 
 Bottlenose is no longer an "experimental" project and is ready for public use!
