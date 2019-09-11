@@ -75,7 +75,7 @@ Milestone Goals:
 
 ## If you like using Bottlenose please donate!
 
-Hi my name is Quinton and this is the part where I beg you for money!  Even though I decided to make this project open source and free to use, it still took a lot of work and a long time to develop.  If you appreciate my work so far and will continue to use Bottlenose please donate an amount of your choosing.  Please [donate any amount](https://www.paypal.me/qashto/10) to support my development of Bottlenose if you can.  If everyone that downloads this update gave me even one dollar I would really appreciate it.  I spent several days over the past month working non-stop to make this update.  Supporting so many emulators and game libraries has proven to be a massive undertaking.  Cloud saving is coming soon for Patreon supporters.  Thank you!
+Hi my name is Quinton and this is the part where I beg you for money!  Even though I decided to make this project open source and free to use, it still took a lot of work and a long time to develop.  If you appreciate my work so far and will continue to use Bottlenose please [donate](https://www.paypal.me/qashto/10) an amount of your choosing.  If everyone that downloads this update gave me even $1 I would really appreciate it.  I spent upwards of 200 hours on this update.  Cloud saving is coming soon for Patreon supporters.  Thank you!
 
 Support on Patreon:  
 <https://www.patreon.com/qashto>  
