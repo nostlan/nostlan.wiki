@@ -54,7 +54,24 @@ Controller profiles are now assigned automatically by controller type: `xbox`, `
 
 ## Let me know what you think about Bottlenose
 
-Bottlenose is no longer an "experimental" project and is ready for public use!  If something is wrong with the app or if you have any questions please email me <mailto:qashto@gmail.com> or write up an issue report on Github.
+Bottlenose is no longer an "experimental" project and is ready for public use!  If something is wrong with the app or if you have any questions please email me <mailto:qashto@gmail.com> or write up an issue report on Github.  What do you think of the premium features I have planned?
+
+## Premium Features
+
+Support the development of Bottlenose on [Patreon](https://www.patreon.com/qashto) to gain access to these upcoming features!
+
+Coming Soon:
+
+-   UI for save file management
+-   cloud saving with Bottlenose will automatically sync your emulator game saves and save states to a folder in Dropbox, OneDrive, etc. play across multiple devices without losing in-game progress!
+
+Milestone Goals:
+
+-   single click to install emulators/updates
+-   database of Dolphin texture packs
+-   batch install and auto-update texture packs for Dolphin
+-   easy way to mix and swap texture packs for Dolphin
+-   create custom themes
 
 ## If you like using Bottlenose please donate!
 
