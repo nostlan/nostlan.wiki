@@ -58,6 +58,10 @@ Bottlenose now remembers your most recently played game for each individual emul
 
 Controller profiles are now assigned automatically by controller type: `xbox`, `ps`, or `nintendo`.  The `default` profile will be used if the connected controller's gamepad id is not one of those types.
 
+## Checks for Update
+
+If there's a major or minor update available Bottlenose will open the latest update log for you.
+
 ## Let me know what you think about Bottlenose
 
 Bottlenose is no longer an "experimental" project and is ready for public use!  If something is wrong with the app or if you have any questions please email me <mailto:qashto@gmail.com> or write up an issue report on Github.  What do you think of the premium features I have planned?
