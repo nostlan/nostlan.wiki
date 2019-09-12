@@ -59,7 +59,7 @@ Bottlenose now remembers your most recently played game for each individual emul
 When I created Bottlenose I wanted to make box art the primary, practically singular, focus of the UI.  In my opinion, many other frontend apps waste a lot of screen space on metadata, menus, descriptions, or just plain empty space.  I don't need a paragraph long description of Super Mario Sunshine but I would like to see the game's box art, game disc, manual, etc. in all their glory.  I wanted to capture some of those physical aspects of console gaming that most frontends don't replicate.  That's why most most of the theming in Bottlenose is based on the console's hardware.  For the next step in this design I've been working on an open box menu.  I need some [help making images](https://github.com/quinton-ashley/bottlenose-img/blob/master/README.md#bottlenose-img) for all supported systems though.
 
 <p><a href="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/gcn_open_box.png">
-<img src="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/gcn_open_box_LQ.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/bottlenose-screenshots/master/gcn_open_box.png">
 </a></p>
 
 ## Automatic Controller Type Detection
