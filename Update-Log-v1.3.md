@@ -10,7 +10,7 @@ Nostlan is a _high quality_ front-end launcher for video game emulators!  Availa
 
 Bottlenose has been renamed to Nostlan, a portmanteau of "nostalgia launcher".  As Bottlenose grew from being just a Dolphin frontend the name, logo, and branding confused people.  I still really liked the name Bottlenose and was reticent to change it but now that this app supports so many different emulators it doesn't make sense.  I decided to take the community's good advice and renamed the project.  To go with the new name I've also made a new logo which is a minimalistic abstract logo of a disc spinning.  It partially retains the vaporwave aesthetic of the old logo.
 
-### MAME sets of the same game will no longer load as separate games
+## MAME sets of the same game will no longer load as separate games
 
 <p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/mame.png">
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/mame_LQ.png">
