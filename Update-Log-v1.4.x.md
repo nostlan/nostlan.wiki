@@ -6,6 +6,10 @@ Nostlan is a _high quality_ front-end launcher for video game emulators!  Availa
 
 Recent updates to the Yuzu emulator and it's auto-updater broke Nostlan support because the name of the Yuzu executables changed.
 
+## Checks for Updates on Startup
+
+Get the next Nostlan update as soon as it's released!
+
 ## Future Proofing
 
 Some of the required default game and template images are no longer available at the links I downloaded them from.  This might've prevented new users from using Nostlan!  To future proof, all required images will be downloaded from the Nostlan image repositories on my Github.
