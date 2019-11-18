@@ -4,11 +4,11 @@ Nostlan is a _high quality_ front-end launcher for video game emulators!  Availa
 
 ## Fixed support for Yuzu
 
-Recent updates to the Yuzu emulator and it's auto-updater broke Nostlan support because the name of the Yuzu executables changed.
+Recent Yuzu updates changed the names of Yuzu's executables which broke support.  I fixed it!  I also updated the switch game database, merging it with the latest database from <https://www.gametdb.com>.
 
 ## Checks for Updates on Startup
 
-Get the next Nostlan update as soon as it's released!
+Get the next Nostlan update as soon as it's released!  Nostlan can now check for major/minor updates and will prompt you to update by opening the latest update log.
 
 ## Future Proofing
 
@@ -16,7 +16,7 @@ Some of the required default game and template images are no longer available at
 
 ## Reorganized Code Base
 
-This update may seem pretty sparse as far as new features go but it's actually a huge update.  I put a lot of work into refractoring the app.  I used to have nearly all the javascript code in one file: `views/js/index.js`.  It was a mess at 1600 lines long!  I separated out that code into distinct classes: Scanner, Scraper, Updater, Launcher, PrefsManager, Themes, and Util.  Maybe now another human being might be able to read my code and will want to collaborate on this project!
+This update may seem pretty sparse as far as new features go but it's actually a huge update.  I put a lot of work into reorganizing and refractoring the app.  I used to have nearly all the javascript code in one file: `views/js/index.js`.  It was a mess at 1600 lines long!  I separated out that code into distinct classes: Scanner, Scraper, Updater, Launcher, PrefsManager, Themes, and Util.  Maybe now another human being might be able to read my code and will want to collaborate on this project!
 
 ## Electron/Web Developers Please Help Me!
 
