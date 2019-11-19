@@ -6,6 +6,23 @@ Nostlan is a _high quality_ front-end launcher for video game emulators!  Availa
 
 Recent Yuzu updates changed the names of Yuzu's executables which broke support.  I fixed it!  I also updated the switch game database, merging it with the latest database from <https://www.gametdb.com>.
 
+## Added melonDS support (in v1.4.3)
+
+melonDS will now be the default DS emulator supported by Nostlan.  You can still use DeSmuME.  melonDS isn't available on macOS.  Windows and Linux users can switch from DeSmuME to melonDS by following these steps:
+- edit your preferences file, replace any instance of the word DeSmuME with melonDS
+```json
+{
+  "ds": {
+    "emu": "melonDS",
+    "libs": [
+      "D:/emu/melonDS/GAMES"
+    ]
+  }
+}
+```
+- rename your `DeSmuME` folder to `melonDS` accordingly
+- windows users, delete your `BIN` folder and make a new one with `melonDS.exe` inside
+
 ## Checks for Updates on Startup
 
 Get the next Nostlan update as soon as it's released!  Nostlan can now check for major/minor updates and will prompt you to update by opening the latest update log.
