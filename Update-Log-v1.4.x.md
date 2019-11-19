@@ -13,6 +13,7 @@ melonDS will now be the default DS emulator supported by Nostlan.  You can still
 ```json
 {
   "ds": {
+    ...
     "emu": "melonDS",
     "libs": [
       "D:/emu/melonDS/GAMES"
