@@ -8,7 +8,7 @@ Recent Yuzu updates changed the names of Yuzu's executables which broke support.
 
 ## Added melonDS support (in v1.4.3)
 
-melonDS will now be the default DS emulator supported by Nostlan.  You can still use DeSmuME.  melonDS isn't available on macOS.  Windows and Linux users can switch from DeSmuME to melonDS by following these steps:
+melonDS will now be the default DS emulator supported by Nostlan.  You can still use DeSmuME, macOS users have to because melonDS isn't available on macOS.  Existing users of Nostlan on Windows and Linux can switch from DeSmuME to melonDS by following these steps:
 - edit your preferences file, replace any instance of the word DeSmuME with melonDS
 ```json
 {
@@ -23,6 +23,14 @@ melonDS will now be the default DS emulator supported by Nostlan.  You can still
 ```
 - rename your `DeSmuME` folder to `melonDS` accordingly
 - windows users, delete your `BIN` folder and make a new one with `melonDS.exe` inside
+```
+    ├─┬ 📁 melonDS
+    │ ├─┬ 📁 BIN
+    │ │ └── 🎮 melonDS.exe
+    │ └─┬ 📁 GAMES
+    │   ├── 💿 Mario & Luigi - Partners in Time.nds
+    │   └── 💿 Mario & Luigi - Partners in Time.sav
+```
 
 ## Checks for Updates on Startup
 
