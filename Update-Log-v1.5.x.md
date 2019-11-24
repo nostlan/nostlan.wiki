@@ -44,7 +44,7 @@ melonDS will now be the default DS emulator supported by Nostlan.  You can still
 
 ## Custom Theming coming in v1.6.x
 
-Custom theming is coming to Nostlan.  Want to help me make the default color palettes for each system?  Edit the theme.css files in the themes folder of this project and submit a pull request!
+Custom theming is coming to Nostlan.  Want to help me make the default color palettes for each system?  Edit the `theme.css` files in the `themes` folder of this project and submit a pull request!
 
 ```css
 .n3ds {
