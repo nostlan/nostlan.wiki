@@ -2,13 +2,15 @@ Nostlan is a _high quality_ front-end launcher for video game emulators!  Availa
 
 [Download the latest version of Nostlan](https://github.com/quinton-ashley/nostlan/releases) and if you enjoy the app [please make a donation](https://www.paypal.me/qashto/20), any amount of money is appreciated.  [Support the development of Nostlan on patreon](https://www.patreon.com/qashto) to gain access to premium features!  [New user? Read more about Nostlan](https://github.com/quinton-ashley/nostlan/blob/master/README.md)
 
-## Bug fixes
+## Huge Bug Fixes
 
-There were some big problems with the last release that have been fixed:
+I may have released v1.4 too soon... sorry!  There were some major problems that have now been fixed:
 - resetting games didn't work at all
 - after a game was launched for Cemu or RPCS3 it couldn't be launched again (without restarting Nostlan)
 - controller button mapping wasn't working as specified
 - when loading an emulator without a game the controller was not being disabled from interacting with Nostlan
+
+I've deleted the v1.4 builds in shame.
 
 ## Added melonDS support (in v1.4.3)
 
@@ -39,6 +41,38 @@ melonDS will now be the default DS emulator supported by Nostlan.  You can still
 ## Custom Theming coming in v1.6.x
 
 Custom theming is coming to Nostlan.  Want to help me make the default color palettes for each system?  Edit the theme.css files in the themes folder of this project and submit a pull request!
+
+```css
+.n3ds {
+	--cover-color: #3f4044;
+	--cover-text-color: #202125;
+	--powerBtn-color: #5A86C7;
+	--resetBtn-color: #009a6d;
+	--openBtn-color: #DDBB62;
+}
+
+.n3ds.blue {
+	--cover-color: #557eaa;
+	--cover-text-color: #3a465e;
+	--powerBtn-color: #3a465e;
+	--resetBtn-color: #3a465e;
+	--openBtn-color: #3a465e;
+	--powerBtn-text-color: #5A86C7;
+	--resetBtn-text-color: #009a6d;
+	--openBtn-text-color: #DDBB62;
+}
+
+.n3ds.white {
+	--cover-color: #ebebeb;
+	--cover-text-color: #949494;
+	--powerBtn-color: #ffa93a;
+	--resetBtn-color: #ffa93a;
+	--openBtn-color: #ffa93a;
+	--powerBtn-text-color: #5A86C7;
+	--resetBtn-text-color: #009a6d;
+	--openBtn-text-color: #DDBB62;
+}
+```
 
 ## Let me know what you think about Nostlan
 
