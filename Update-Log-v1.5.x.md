@@ -42,7 +42,7 @@ melonDS will now be the default DS emulator supported by Nostlan.  You can still
     │   └── 💿 Mario & Luigi - Partners in Time.sav
 ```
 
-## Custom Theming coming in v1.6.x
+## Custom Theming coming in v1.7.x
 
 Custom theming is coming to Nostlan.  Want to help me make the default color palettes for each system?  Edit the `theme.css` files in the `themes` folder of this project and submit a pull request!
 
