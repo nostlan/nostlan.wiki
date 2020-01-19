@@ -8,7 +8,7 @@ Nostlan is a _high quality_ front-end launcher for video game emulators!  Availa
 
 ## Fixes
 
-Selecting files and directories didn't work for releases 1.4.x and 1.5.x because Electron changed how the timing of those functions work in v7 of Electron.  I fixed it that issue.  Not much else has changed in this release but that was a pretty major problem!  I wanted to make new stable version of Nostlan with the fix before doing another big feature update.
+Selecting files and directories didn't work for releases 1.4.x and 1.5.x because Electron changed how the timing of those functions work in v7 of Electron.  I fixed that issue.  Not much else has changed in this release but that was a pretty major problem!  I wanted to make new stable version of Nostlan with the fix before doing another big feature update.
 
 ## Custom Theming coming in v1.7.x
 
