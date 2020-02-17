@@ -16,7 +16,7 @@ Nostlan is an open source _high quality_ front-end launcher for video game emula
 
 If you support Nostlan on Patreon for just $1/month you can access this new premium feature!
 
-Nostlan can automatically sync all of your emulator game saves and save states to a folder in your Dropbox, OneDrive, etc. so you can play across multiple devices without losing in-game progress! This feature has never been implemented in an emulator launcher before. I've been working on it for a while and I'm really excited that people will finally be able to use it!
+Nostlan can automatically sync all of your emulator game saves and save states to a folder in your Dropbox, OneDrive, etc. so you can play with the same game saves across multiple devices! This feature can also be used to simply make backups of your emulator game save data to the cloud or local backup storage device. Save syncing has never been implemented in an emulator launcher before. I've been working on this feature for a while and I'm really excited that people will finally be able to use it!
 
 ### How it works
 
