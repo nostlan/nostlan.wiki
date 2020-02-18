@@ -20,7 +20,7 @@ Nostlan can automatically sync all of your emulator game saves and save states t
 
 ### How it works
 
-Nostlan will prompt you to choose where you want your save sync folder to go. If for example you choose `D:/Dropbox`, Nostlan will create a new folder `D:/Dropbox/nostlan_saves` in your Dropbox. Saves will be stored in this format `nostlan_saves/{timestamp}/{folder index}`. Do not delete or modify any of the files in nostlan_saves!
+Nostlan will prompt you to choose where you want your save sync folder to go. If for example you choose `D:/Dropbox`, Nostlan will create a new folder `D:/Dropbox/nostlan_saves` in your Dropbox. Saves will be stored in this format `nostlan_saves/{emulator name}/{timestamp}/{folder index}`. Do not delete or modify any of the files in nostlan_saves!
 
 ### Backing up save data
 
