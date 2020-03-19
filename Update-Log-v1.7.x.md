@@ -80,7 +80,7 @@ Custom theming is coming to Nostlan. Want to help me make the default color pale
 
 ## Let me know what you think about Nostlan
 
-Nostlan is no longer an "experimental" project and is ready for public use! If something is wrong with the app or if you have any questions please email me <mailto:qashto@gmail.com> or write up an issue report on Github. What do you think of the premium features I have planned?
+Nostlan is an experimental project but I want to make it useful for the general public! If something is wrong with the app or if you have any questions please email me <mailto:qashto@gmail.com> or write up an issue report on Github. What do you think of the premium features I have planned?
 
 ## Premium Features
 
