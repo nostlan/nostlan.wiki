@@ -17,4 +17,6 @@ Nostlan looks similar to media viewers like Kaleidescape and AppleTV. You can in
 
 #### Related Topics:
 - [Screenshots](https://github.com/quinton-ashley/nostlan/wiki/Screenshots)
+- [Features](https://github.com/quinton-ashley/nostlan/wiki/Features)
+- [Premium Features](https://github.com/quinton-ashley/nostlan/wiki/Premium-Features)
 - [Setting up Nostlan](https://github.com/quinton-ashley/nostlan/wiki/Setting-up-Nostlan)
