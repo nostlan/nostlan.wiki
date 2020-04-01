@@ -1,4 +1,4 @@
-What is Adaptive Button Mapping?
+## What is Adaptive Button Mapping?
 
     // Xbox/PS Adaptive profile example
     // for an Xbox One controller:
