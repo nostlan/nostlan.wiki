@@ -16,5 +16,5 @@ A front-end or user interface (UI) is the presentation and interaction layer of 
 Nostlan looks similar to media viewers like Kaleidescape and AppleTV. You can interact with it using a mouse or game controller. Unlike other popular front-end launchers for video game emulators, Nostlan has a minimalistic design that prioritizes box art, not metadata. Check out the screenshots!
 
 #### Related Topics:
-- Screenshots
-- Setting up Nostlan
+- [Screenshots](https://github.com/quinton-ashley/nostlan/wiki/Screenshots)
+- [Setting up Nostlan](https://github.com/quinton-ashley/nostlan/wiki/Setting-up-Nostlan)
