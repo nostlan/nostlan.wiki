@@ -40,7 +40,7 @@ Create a `theme.css` file to add color palettes and other style rules.  The exam
 
 ## Custom Content
 
-The intro loading screen `intro.html` is displayed in Nostlan from a [<webview>](https://electronjs.org/docs/api/webview-tag) tag as guest content for security purposes.
+The intro loading screens `intro.html` for every system is displayed in Nostlan from a [webview tag](https://electronjs.org/docs/api/webview-tag) `<webview>` as guest content for security purposes.
 
 ```html
 <!DOCTYPE html>
