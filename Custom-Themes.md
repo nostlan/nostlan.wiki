@@ -57,7 +57,7 @@ The intro loading screen `intro.html` is displayed in Nostlan from a [<webview>]
 </html>
 ```
 
-<webview> guest content is isolated, meaning it does not have access to node.js functions and can not call any of Nostlan's functions.  Want to use jQuery or another popular web dev library?  By writing themes in Pug you can gain access to a set of local variables that store the paths to Javascript/CSS libraries for guest content usage.
+`<webview>` guest content is isolated, meaning it does not have access to node.js functions and can not call any of Nostlan's functions.  Want to use jQuery or another popular web dev library?  By writing themes in Pug you can gain access to a set of local variables that store the paths to Javascript/CSS libraries for guest content usage.
 
 ```javascript
 const guestLibs = {
