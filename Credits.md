@@ -1,0 +1,78 @@
+## Credits
+
+Obviously, Nostlan wouldn't exist without the developers of all the emulators it acts as a frontend for. Please support the development of the emulators you use!
+
+### Game Databases
+
+ds, n3ds, switch, wii, wiiu:
+[gametdb.com](https://www.gametdb.com/)
+ps1, ps2, psp:
+[psxdatacenter.com](http://psxdatacenter.com)
+xbox360:
+[gamesdatabase.org](https://www.gamesdatabase.org/xbox_360_games_list_with_title_ids)
+
+### Game Artwork
+
+Nostlan downloads publicly available images under Fair Use.
+
+High quality box scans of popular games for many systems are downloaded from [Andy Decarli's image database](http://andydecarli.com/Video%20Games/Collection).
+
+Covers, boxes, and discs/carts for Wii/Gamecube, DS, Wii U, 3DS, Switch, and PlayStation 3 are downloaded from [gametdb](https://www.gametdb.com/).
+
+Most PS2 and GBA game artwork is downloaded from [The Cover Project](http://www.thecoverproject.net/) and [gamefaqs](https://gamefaqs.gamespot.com).
+
+Archival quality images of arcade game flyers for MAME are downloaded from [FlyerFever](https://www.flyerfever.com/) these images are hosted by [Tumblr](https://www.tumblr.com/). MAME arcade cabinet artwork is downloaded from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
+
+These sites are incredible resources thanks to all the people that created them and submit game art to them.
+
+### Template Cover Art
+
+- Gamecube, Wii, and Wii U templates by etschannel via deviantart
+- Switch template by ponces245 via deviantart
+- PS3 template by the_prototype92 via deviantart
+- 3DS template by omegaaaronyt via deviantart
+- Xbox 360 template by georgiajedward via deviantart
+
+[nostlan-img repository](https://github.com/quinton-ashley/nostlan-img)
+[dvd backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)
+
+### Themes
+
+As of yet, all themes were made by me (quinton-ashley/qashto)
+
+[CSS PlayStation button icons were adapted from a CodePen by Hugo Giraudel](https://codepen.io/HugoGiraudel/pen/iJphI)
+
+### Loading Sequences
+
+[Gamecube Intro by MarcMalignan : MIT licensed](https://codepen.io/MarcMalignan/pen/doCth)
+
+[DS by Murat Khatypov](https://codepen.io/AntonEssenetial/pen/LtBaK)
+
+[Switch Pure CSS by joshbader : MIT licensed](https://codepen.io/joshbader/pen/mjZzGM)
+
+[Wii U Gamepad SVG by Tokyoship from Wikimedia Commons : Creative Commons Attribution 3.0 Unported](https://en.wikipedia.org/wiki/File:Wii_U_controller_illustration.svg)
+
+3DS SVG image trace by me (quinton-ashley/qashto)
+
+[Xbox 360 Loading Intro by Girish Sharma](https://codepen.io/grssam/pen/dLbcv)
+
+[PS3 Icon Loader by Jan Machycek](https://codepen.io/machyj/pen/ENvewe)
+
+MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/M4TERIAL/pen/gavvQL) and [Matt J Roberts'](https://codepen.io/mattjroberts/pen/pazNdx)
+
+[SNES Loading Intro](https://codepen.io/servinnissen/pen/ogxjdK)
+
+### Fonts
+
+[TrashHand](https://www.dafont.com/trashhand.font)
+[Edo sz](https://www.dafont.com/edo-sz.font)
+[fawn script](https://www.dafont.com/fawn-script.font)
+[Gemelli](https://www.dafont.com/gemelli.font)
+[maxine](https://www.dafont.com/maxine-script.font)
+
+[nintender](http://www.fontspace.com/lyric-type/nintender)  
+[Gamecuben](https://www.dafont.com/gamecube.font)  
+[Continum](https://fontmeme.com/fonts/continuum-font/)  
+[theboldfont](https://www.dafont.com/the-bold-font.font)  
+[DS_BIOS](https://www.dafont.com/nintendo-ds-bios.font)  
+[Early_Gameboy](https://www.dafont.com/early-gameboy.font)
