@@ -1,12 +1,14 @@
+## Development Info
+
 Nostlan is open source! I loved using Electron to make Nostlan. I highly recommend it to developers interested in creating native desktop apps with node.js. Nostlan is written in Javascript, Pug, HTML and CSS. It uses jQuery, Bootstrap, and Contro.
-
-## Contributing to Nostlan (code)
-
-PRs are welcome! No callback pyramids, use Async/Await whenever possible. Do not write plain JS novels when editing the DOM, just use jQuery please. Email me if you want to collaborate on this project!
 
 ## Contributing to Nostlan
 
-You can contribute to Nostlan to add to and update existing game databases, make a PR or email me <mailto:qashto@gmail.com> with your new or updated entries. Game database JSON files can be found in the db folder. Game entries are structured like this:
+PRs are welcome! No callback pyramids, use Async/Await whenever possible. Do not write plain JS novels when editing the DOM, just use jQuery please. Email me if you want to collaborate on this project!
+
+## Editing the game databases
+
+To add or update existing game databases, make a PR or email me <mailto:qashto@gmail.com> with your new or updated entries. Game database JSON files can be found in the db folder. Game entries are structured like this:
 
 ```javascript
 {
