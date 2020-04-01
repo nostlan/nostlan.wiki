@@ -1,4 +1,4 @@
-## Backup/Cloud Save Sync
+## Backup Saves and Cloud Save Syncing
 
 If you support Nostlan on [Patreon](https://www.patreon.com/nostlan) for just $1/month you can access this premium feature!
 
