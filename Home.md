@@ -6,7 +6,7 @@ This is the homepage of the Nostlan wiki.  Here you can find documentation, upda
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon.png">
 </a></p>
 
-#### Topics found on the README:
+#### Topics found in the [README](https://github.com/quinton-ashley/nostlan/blob/master/README.md):
 - [Screenshots](https://github.com/quinton-ashley/nostlan/wiki/Screenshots)
 - [Features](https://github.com/quinton-ashley/nostlan/wiki/Features)
 - [Premium Features](https://github.com/quinton-ashley/nostlan/wiki/Premium-Features)
