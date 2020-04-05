@@ -10,6 +10,8 @@ This update log covers changes made in v1.8.x. Unfamiliar with Nostlan? [Read ab
 
 ## Update Summary for v1.8.x
 
+SNES game library support added, with bsnes as the default emulator.  Support for alternate emulators! Switch games can be played with yuzu (default) or ryujinx .  DS games can be played with melonDS (default) or DeSmuME.
+
 #### Emulators
 
 - bsnes support (SNES emulator)
