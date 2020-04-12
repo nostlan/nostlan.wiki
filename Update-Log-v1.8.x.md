@@ -14,8 +14,8 @@ SNES game library support added, with bsnes as the default emulator. Support for
 
 #### Emulators
 
-- SNES game lib support with bsnes as the default emulator (bsnes-hd on macOS)
-- Ryujinx support (alt Switch emulator that can run 32bit games)
+- SNES game lib support with [bsnes](https://byuu.org/bsnes) as the default emulator (on macOS and Linux use [bsnes-hd](https://github.com/DerKoun/bsnes-hd/releases))
+- [Ryujinx](https://ryujinx.org/download/) support (alt Switch emulator that can run 32bit games)
 - running Yuzu without a game will run the maintenancetool updater
 
 #### User Experience
