@@ -56,6 +56,7 @@ This update log covers changes made in v1.8.x. Unfamiliar with Nostlan? [Read ab
 - users will be able to manually identify games that could not be automatically identified from Nostlan's game databases and then Nostlan will load cover art for that game
 - users will be able to identify game mods (not found in Nostlan's game database), they'll use the cover art of the original game with a label sticker describing the mod
 - precise Wii/Gamecube/VC game identification using `Dolphin.exe` and robotjs to get the game id values directly from the main ui's game table
+- when an emulator app is not found Nostlan will prompt the user for the location of the app or if Nostlan should download and install it automatically
 
 ## Supporting Multiple Emulators per System
 
