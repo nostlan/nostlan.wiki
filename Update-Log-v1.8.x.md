@@ -67,7 +67,7 @@ When users launch a game, a menu will appear prompting users to choose which emu
 
 When you load this update Nostlan will attempt to reorganize the default paths to your emulators and games. This update breaks compatibility with all older versions of Nostlan. The folders for game images and user game list files have been moved into their respective system folder in `emu`.
 
-Example of what the OPTIONAL default Nostlan file structure looks like on Windows.  You can edit emulator app and game library locations  in your user preferences file.  For more info read the wiki page, [Setting up Nostlan](https://github.com/quinton-ashley/nostlan/wiki/Setting-up-Nostlan).
+Example of what the OPTIONAL default Nostlan file structure looks like on Windows.  As always, you can edit emulator app and game library locations in your user preferences file.  For more info read [Setting up Nostlan](https://github.com/quinton-ashley/nostlan/wiki/Setting-up-Nostlan).
 
     📁 emu (root folder can have any name)
     ├─┬ 📁 nostlan
@@ -137,8 +137,6 @@ Example of what the OPTIONAL default Nostlan file structure looks like on Window
       └─┬ 📁 games
         ├── 💿 Halo 4 (disc a).iso
         └── 💿 Halo 4 (disc b).iso
-
-Due to these huge changes, v1.8.x breaks compatibility with older versions of Nostlan. No going back!
 
 ## Let me know what you think about Nostlan
 
