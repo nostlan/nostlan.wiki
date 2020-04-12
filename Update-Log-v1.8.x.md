@@ -10,24 +10,36 @@ This update log covers changes made in v1.8.x. Unfamiliar with Nostlan? [Read ab
 
 ## Update Summary for v1.8.x
 
-SNES game library support added, with bsnes as the default emulator. Support for alternate emulators! Switch games can be played with yuzu (default) or ryujinx . DS games can be played with melonDS (default) or DeSmuME.
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/snes.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/snes_LQ.png">
+</a></p>
 
 #### Emulators
 
 - SNES game lib support with [bsnes](https://byuu.org/bsnes) as the default emulator (on macOS and Linux use [bsnes-hd](https://github.com/DerKoun/bsnes-hd/releases))
-- [Ryujinx](https://ryujinx.org/download/) support (alt Switch emulator that can run 32bit games)
+- Support for alternate emulators! DS games can be played with melonDS (default) or DeSmuME.
 - running Yuzu without a game will run the maintenancetool updater
+
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/wiiu_boxOpenMenu.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/wiiu_boxOpenMenu_LQ.png">
+</a></p>
 
 #### User Experience
 
+- Open box menu added for Wii U and Switch
 - the readme page was way too long, I broke it up into wiki pages. I've put a good amount of effort into documenting Nostlan on the wiki. I hope you find it helpful!
 - mouse hides automatically when using a controller, reappears when moved
 - fixed scroll stuttering by completely replacing the old scrolling mechanics with a better method for achieving the same aesthetic results
 - improved error checking
-- unidentified games and games with no cover art will now be shown with handwritten labels that can be edited! Older versions of Nostlan ignored them.
+- Unidentified games and games with no cover art will now be shown with handwritten labels that can be edited! Older versions of Nostlan ignored them.
 - More intuitive UI labelling. On the game library view, clicking "Sys", short for systems, will open a submenu where you can choose to load another system's game library. Clicking "Play" starts the emulator with the game that the cursor is on. Clicking "Emu", short for emulator(s), will start the emulator without a game so you can update the emulator, setup controllers, etc. In previous versions the labels on the library view were "Power", "Reset", and "Open" just like on a GameCube which aesthetically looked cool but it's just a terrible way to label the functions of those buttons and I should've changed it sooner.
 - Precise Nintendo Switch game identification! Nostlan uses `yuzu-cmd.exe` to identify your games using its 16 hex digit title id.
-- Precise SNES game identification! Nostlan uses `icarus.exe` to identify snes games.
+- Precise SNES game identification! Nostlan uses `icarus.exe` to identify SNES games.
+- When the user selects a box from the game library menu, the box select menu used to just zoom in on one game box.  Now it zooms in on the whole library.  You can scroll and move the cursor to other games in this zoomed in state.
+
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/switch_boxSelectMenu.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/switch_boxSelectMenu_LQ.png">
+</a></p>
 
 #### Development
 
@@ -38,6 +50,7 @@ SNES game library support added, with bsnes as the default emulator. Support for
 
 #### Emulators
 
+- [Ryujinx](https://ryujinx.org/download/) support (alt Switch emulator that can run 32bit games)
 - PSP game lib support with PPSSPP as the default emulator
 - snes9x support (alt SNES emulator)
 - Dreamcast game lib support with Redream as the default emulator
@@ -53,6 +66,8 @@ SNES game library support added, with bsnes as the default emulator. Support for
 When users launch a game, a menu will appear prompting users to choose which emulator they want to play the game with!
 
 When you load this update Nostlan will attempt to reorganize the default paths to your emulators and games. This update breaks compatibility with all older versions of Nostlan. The folders for game images and user game list files have been moved into their respective system folder in `emu`.
+
+Example of what the OPTIONAL default Nostlan file structure looks like on Windows.  You can edit emulator app and game library locations  in your user preferences file.  For more info read the wiki page, [Setting up Nostlan](https://github.com/quinton-ashley/nostlan/wiki/Setting-up-Nostlan).
 
     📁 emu (root folder can have any name)
     ├─┬ 📁 nostlan
@@ -134,22 +149,11 @@ Nostlan is an experimental project but I want to make it intuitive and useful fo
 Support the development of Nostlan on [Patreon](https://www.patreon.com/qashto) to gain access to these premium features!
 
 - backup/sync all your save data to the cloud or local storage device
-- custom ui themeing (coming soon)
+- custom ui theme-ing (coming soon)
 
 Features that might be offered in the future:
 
-- support for PC games, making Nostlan able to launch all your games
-- single click to install emulators/updates
-- database of Dolphin texture packs
-- batch install and auto-update texture packs for Dolphin
-- easy way to mix and swap texture packs for Dolphin
+- support for your PC game libraries! (Origin, Steam, Epic Games, etc.)
+- auto-install emulators
 
-## If you like using Nostlan please donate!
 
-Hi my name is Quinton and this is the part where I beg you for money! Even though I decided to make this project open source and free to use, it still took a lot of work and a long time to develop. If you appreciate my work so far and will continue to use Nostlan please [donate](https://www.paypal.me/qashto/10) an amount of your choosing. If everyone that downloads this update gave me even $1 I would really appreciate it. Cloud saving is coming soon for Patreon supporters. Thank you!
-
-Support on Patreon:  
-<https://www.patreon.com/qashto>
-
-Donate via Paypal:  
-<https://www.paypal.me/qashto/20>
