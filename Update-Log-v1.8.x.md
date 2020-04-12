@@ -46,7 +46,7 @@ This update log covers changes made in v1.8.x. Unfamiliar with Nostlan? [Read ab
 
 #### Emulators
 
-- [Ryujinx](https://ryujinx.org/download/) support (alt Switch emulator that can run 32bit games)
+- [Ryujinx](https://ryujinx.org/download/) support (alt Switch emulator that can run 32bit games, unlike Yuzu).  I planned to have this feature included in v1.8 but it's not working yet.  I've submitted a [bug report](https://github.com/Ryujinx/Ryujinx/issues/1106) to the Ryujinx devs.  Not a huge deal rn cause the emulator is still in its infancy in terms of game rendering and sound quality.
 - PSP game lib support with PPSSPP as the default emulator
 - snes9x support (alt SNES emulator)
 - Dreamcast game lib support with Redream as the default emulator
@@ -150,5 +150,7 @@ Features that might be offered in the future:
 
 - support for your PC game libraries! (Origin, Steam, Epic Games, etc.)
 - auto-install emulators
+
+Until I reach my first goal of 100 supporters on Patreon, I will not be able to dedicate any more time to this project for the foreseeable future due to my financial situation.  Ideally I would like to have 200+ supporters to consider working on Nostlan a worthwhile investment of my time.  If I could get $1,500 a month from Patreon I could work on Nostlan full time and come out with big updates weekly!  If you use Nostlan I really don't think $1 a month is too much to ask.  Please support this open source project!
 
 
