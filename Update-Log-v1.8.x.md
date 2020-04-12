@@ -4,10 +4,6 @@ Nostlan is an open source _high quality_ front-end launcher for video game emula
 
 This update log covers changes made in v1.8.x. Unfamiliar with Nostlan? [Read about its features and look at screenshots on the readme page.](https://github.com/quinton-ashley/nostlan/blob/master/README.md)
 
-<p><a href="https://www.patreon.com/qashto">
-<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/banner.png">
-</a></p>
-
 ## Update Summary for v1.8.x
 
 <p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/snes.png">
