@@ -4,7 +4,7 @@ Coming soon, users will be able to create custom themes for Nostlan.  You can ma
 
 ## Custom Theme Styling
 
-Create a `theme.css` file to add color palettes and other style rules.  The example below shows the default black, blue, and white color palettes of the Nintendo 3DS default theme.
+Create a `colors.css` file to add color palettes.  The example below shows the default black, blue, and white color palettes of the Nintendo 3DS default theme.
 
 ```css
 .n3ds {
