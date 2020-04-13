@@ -1,6 +1,6 @@
 ## Creating Custom Themes for Nostlan
 
-As of v1.4 of Nostlan, users can create and use custom themes.  You can make your own color palettes, styling rules, and even change the loading screens!  When designing themes you should not require any resources to load from the internet.  If you want to use a font for example include the font file in your theme's folder, then link to it locally in your css file.
+Coming soon, users will be able to create custom themes for Nostlan.  You can make your own color palettes, styling rules, and even change the loading screens!  When designing themes you should not require any resources to load from the internet.  If you want to use a font for example include the font file in your theme's folder, then link to it locally in your css file.
 
 ## Custom Theme Styling
 
