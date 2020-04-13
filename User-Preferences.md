@@ -10,17 +10,18 @@
 
 `session.{sys}.gameID` the id of the last game that was run for the specified system
 
-`gamepad.profile` the controller profile you want to use
+`gamepad` read the Adaptive Controller wiki page for more info
 
-`{sys}.cmd.{os}` the launch command for that game system and os
+`{emu}.app` the location of the emulator app
+
+`{emu}.cmd` the launch command array for that emulator
+
+`{sys}.libs` the game library path array for that system
 
 ## Advanced Features: Custom Launch Commands
 
-Edit your preferences file to change the default launch command for each OS. This is an example of Cemu's command object:
+Edit your preferences file to change the default launch command for each OS. This is an example of the command argument array for running Cemu on Windows:
 
 ```JSON
-"cmd": {
-	"linux": ["wine", "${app}", "-g", "${game}", "-f"],
-	"win": ["${app}", "-g", "${game}", "-f"]
-}
+"cmd": ["${app}", "-g", "${game}", "-f"]
 ```
