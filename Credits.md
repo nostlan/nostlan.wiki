@@ -5,11 +5,11 @@ Obviously, Nostlan wouldn't exist without the developers of all the emulators it
 ### Game Databases
 
 ds, n3ds, switch, wii, wiiu:
-[gametdb.com](https://www.gametdb.com/)
+[gametdb.com](https://www.gametdb.com/)  
 ps1, ps2, psp:
-[psxdatacenter.com](http://psxdatacenter.com)
+[psxdatacenter.com](http://psxdatacenter.com)  
 xbox360:
-[gamesdatabase.org](https://www.gamesdatabase.org/xbox_360_games_list_with_title_ids)
+[gamesdatabase.org](https://www.gamesdatabase.org/xbox_360_games_list_with_title_ids)  
 
 ### Game Artwork
 
@@ -33,8 +33,9 @@ These sites are incredible resources thanks to all the people that created them 
 - 3DS template by omegaaaronyt via deviantart
 - Xbox 360 template by georgiajedward via deviantart
 
-[nostlan-img repository](https://github.com/quinton-ashley/nostlan-img)
-[dvd backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)
+[nostlan-img repository](https://github.com/quinton-ashley/nostlan-img)  
+[dvd backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
+[snes cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)
 
 ### Themes
 
