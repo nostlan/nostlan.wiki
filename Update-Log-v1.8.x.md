@@ -14,7 +14,7 @@ This update log covers changes made in v1.8.x. Unfamiliar with Nostlan? [Read ab
 
 - SNES game lib support with [bsnes](https://byuu.org/bsnes) as the default emulator (on macOS and Linux use [bsnes-hd](https://github.com/DerKoun/bsnes-hd/releases))
 - Support for alternate emulators! DS games can be played with melonDS (default) or DeSmuME.
-- running Yuzu without a game will run the maintenancetool updater
+- selecting "Update Yuzu" in the emulator menu will run the maintenancetool updater
 
 <p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/wiiu_boxOpenMenu.png">
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/wiiu_boxOpenMenu_LQ.png">
