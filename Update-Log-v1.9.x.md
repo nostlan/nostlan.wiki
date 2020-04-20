@@ -8,24 +8,8 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 
 ## Update Summary for v1.9.x
 
-<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/snes.png">
-<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/snes_LQ.png">
-</a></p>
-
-#### Emulators
-
-- SNES game lib support with [bsnes](https://byuu.org/bsnes) as the default emulator (on macOS and Linux use [bsnes-hd](https://github.com/DerKoun/bsnes-hd/releases)).
-- Support for alternate emulators!
-- DS games can be played with melonDS (default) or DeSmuME.
-- SNES games can be played with bsnes (default) or snes9x.
-- GBA games can be played with mGBA (default) or Visual Boy Advance.
-
-<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/playMenu.png">
-<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/playMenu_LQ.png">
-</a></p>
-
-<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/emuMenu.png">
-<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/emuMenu_LQ.png">
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/gcn.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/gcn_LQ.png">
 </a></p>
 
 #### User Experience
@@ -34,6 +18,8 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 - better Wii U / MAYFLASH GameCube Controller Adapter support
 - only one app can use the gca at a time. That means unfortunately when Nostlan launches Dolphin it has to close in order for the gca to work with Dolphin. This isn't ideal ofc but it's still pretty cool just to be able to use a GameCube controller with Nostlan.
 - only when users actively use their gca, don't use another controller, and launch a game using Dolphin will Nostlan quit to let Dolphin use the gca. If you simply have a gca plugged in but aren't using a Gamecube controller with Nostlan then Nostlan will function normally and stay open in the background when you launch a game.
+
+![](https://camo.githubusercontent.com/13132416c2cbed600fa668a9ee325218dba290be/687474703a2f2f692e696d6775722e636f6d2f676762596538762e706e67)
 
 ### App UI
 
