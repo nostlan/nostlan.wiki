@@ -14,20 +14,18 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 
 #### User Experience
 
-- haptic feedback using new HTML5 Gamepad API, your controller will vibrate when you move the cursor. Tested with an Xbox One controller. You can turn this off in your user preferences if you'd like but I think it's cool.
+- haptic feedback using new HTML5 Gamepad API, your controller will vibrate when you move the cursor. Tested with an Xbox One controller. If you don't want haptic feedback you can turn this feature off by editing your user preferences file. Set `ui.gamepad.haptic` to false.
 - better Wii U / MAYFLASH GameCube Controller Adapter support
-- only one app can use the gca at a time. That means unfortunately when Nostlan launches Dolphin it has to close in order for the gca to work with Dolphin. This isn't ideal ofc but it's still pretty cool just to be able to use a GameCube controller with Nostlan.
+- only one app can use the gca at a time. That means unfortunately when Nostlan launches Dolphin it has to close in order for the gca to work with Dolphin. This isn't ideal of course but it's still pretty cool just to be able to use a GameCube controller with Nostlan.
 - only when users actively use their gca, don't use another controller, and launch a game using Dolphin will Nostlan quit to let Dolphin use the gca. If you simply have a gca plugged in but aren't using a Gamecube controller with Nostlan then Nostlan will function normally and stay open in the background when you launch a game.
 
 ![](https://camo.githubusercontent.com/13132416c2cbed600fa668a9ee325218dba290be/687474703a2f2f692e696d6775722e636f6d2f676762596538762e706e67)
 
 ### App UI
 
-- when launching a game (not with gca), Nostlan will show the following tip:
-  `To close the emulator, press and hold the` +
-  `"${prefs.inGame.quit.hold}" button for` +
-  `${(prefs.inGame.quit.time/1000).toFixed(0)} seconds`
-- better UI labelling on the main menu
+- when launching a game (not with gca), Nostlan will show the following in-game tip:  
+  "To close the emulator, press and hold the "start" button for 5 seconds"
+- better UI labeling on the main menu
 
 ## Coming Soon
 
