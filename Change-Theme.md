@@ -1,5 +1,7 @@
 Nostlan has different themes for every system it supports.  If you become a Patreon supporter you can unlock additional themes I've made and even make your own [custom themes](https://github.com/quinton-ashley/nostlan/wiki/Custom_Themes).
 
+### Unlockable Themes
+
 gba themes:
 - purple (default)
 - blue SP
