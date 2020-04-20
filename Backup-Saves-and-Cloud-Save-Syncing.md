@@ -23,3 +23,18 @@ WARNING I don't own an Android and haven't tried this myself. I'm pretty sure th
 ## FAQ: Why is Nostlan's save sync feature necessary?  Can't I just change the location of my save folders in the emulator?
 
 Good question because this might seem unnecessary to people that haven't used modern emulators. Most modern emulators store game save data in virtual file systems and don't have a separate save data folder. My virtual file system folder mlc01 for Cemu has 41,505 files and is 11.5GB. Some virtual file systems also store games for example my dev_hdd0 for RPCS3 is 40GB. Backing up these entire folders to the cloud is not very practical. My save data for Cemu is only 38MB and for RPCS3 is only 3MB so even if people are using the free version of Dropbox they can store all their saves. Of course this can be done manually but it's a hassle. This feature makes it really convenient to sync across multiple computers or backup your saves. Also no setup is required in the settings of the emulators because Nostlan uses the default save folder location for every emulator. That makes it much easier to get up and running on a new computer.
+
+## FAQ: I don't want Nostlan to save on quit for certain systems.
+
+Save on quit is useful cause you don't have to think about backing up your saves it just happens.  If you want to disable it for some emulators edit your preferences file.  Add `{emu}.saves.noSaveOnQuit`.
+
+```
+"saves": {
+  "date": 158729401,
+  "dirs": [
+    "B:/emu/wii/dolphin/User/GC",
+    "B:/emu/wii/dolphin/User/Wii/title"
+  ],
+  "noSaveOnQuit": true
+}
+```
