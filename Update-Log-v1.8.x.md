@@ -48,7 +48,6 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 
 - The readme page was way too long, I broke it up into separate wiki pages. I've put a lot more effort into documenting Nostlan on the [wiki](https://github.com/quinton-ashley/nostlan/wiki). I hope you find it helpful!
 - Precise Nintendo Switch game identification! Nostlan uses `yuzu-cmd.exe` to identify your games using its 16 hex digit title id. Since the Switch is a current gen console a complete database for switch games that has all the title ids doesn't exist yet ofc. Nostlan's Switch database has some title id's for older Nintendo Switch games. I added some newer ones myself for the most popular games.
-- Precise SNES game identification! Nostlan uses `icarus.exe` to identify SNES games. It doesn't work on some files but it's pretty good with .sfc roms.
 
 <p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/wiiu_boxOpenMenu.png">
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/wiiu_boxOpenMenu_LQ.png">
