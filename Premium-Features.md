@@ -1,7 +1,8 @@
-Support the development of Nostlan on [Patreon](https://www.patreon.com/qashto) to gain access to these premium features!
+Support the development of Nostlan on [Patreon](https://www.patreon.com/qashto) to gain access to these premium features for only $1 a month!
 
-- backup/sync all your save data to the cloud or local storage device
-- custom ui theme-ing (coming soon)
+- [backup/sync game saves to the cloud or local storage device](https://github.com/quinton-ashley/nostlan/wiki/Backup-Saves-and-Cloud-Save-Syncing)
+- [unlock alternate UI theme color palettes](https://github.com/quinton-ashley/nostlan/wiki/Change-Theme)
+- [custom UI theming, lets you change the intro loading screens and make your own color palettes](https://github.com/quinton-ashley/nostlan/wiki/Custom-Themes)
 
 ## How to access Premium Features
 
