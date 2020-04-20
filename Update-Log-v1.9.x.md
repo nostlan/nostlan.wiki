@@ -14,7 +14,7 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 
 #### User Experience
 
-- haptic feedback on gamepads when you move the cursor (tested with an Xbox One controller)
+- haptic feedback using new HTML5 Gamepad API, your controller will vibrate when you move the cursor. Tested with an Xbox One controller. You can turn this off in your user preferences if you'd like but I think it's cool.
 - better Wii U / MAYFLASH GameCube Controller Adapter support
 - only one app can use the gca at a time. That means unfortunately when Nostlan launches Dolphin it has to close in order for the gca to work with Dolphin. This isn't ideal ofc but it's still pretty cool just to be able to use a GameCube controller with Nostlan.
 - only when users actively use their gca, don't use another controller, and launch a game using Dolphin will Nostlan quit to let Dolphin use the gca. If you simply have a gca plugged in but aren't using a Gamecube controller with Nostlan then Nostlan will function normally and stay open in the background when you launch a game.
