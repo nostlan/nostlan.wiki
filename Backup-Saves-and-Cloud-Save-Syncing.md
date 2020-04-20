@@ -29,12 +29,21 @@ Good question because this might seem unnecessary to people that haven't used mo
 Save on quit is useful cause you don't have to think about backing up your saves it just happens.  If you want to disable it for some emulators edit your preferences file.  Add `{emu}.saves.noSaveOnQuit`.
 
 ```
-"saves": {
-  "date": 158729401,
-  "dirs": [
-    "B:/emu/wii/dolphin/User/GC",
-    "B:/emu/wii/dolphin/User/Wii/title"
+"dolphin": {
+ "name": "Dolphin",
+  "app": "B:/emu/wii/dolphin/Dolphin.exe",
+  "cmd": [
+    "${app}",
+    "${game}",
+    "-b"
   ],
-  "noSaveOnQuit": true
+  "saves": {
+    "date": 158729401,
+    "dirs": [
+      "B:/emu/wii/dolphin/User/GC",
+      "B:/emu/wii/dolphin/User/Wii/title"
+    ],
+    "noSaveOnQuit": true
+  }
 }
 ```
