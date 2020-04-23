@@ -61,7 +61,9 @@ As of yet, all themes were made by me (quinton-ashley/qashto)
 
 MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/M4TERIAL/pen/gavvQL) and [Matt J Roberts'](https://codepen.io/mattjroberts/pen/pazNdx)
 
-[SNES Loading Intro](https://codepen.io/servinnissen/pen/ogxjdK)
+[SNES Loading Intro by Servin Nissen](https://codepen.io/servinnissen/pen/ogxjdK)
+
+[NES Loading Intro by Vincent Durand](https://codepen.io/onediv/pen/AsDev)
 
 ### Fonts
 
@@ -77,3 +79,4 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 [theboldfont](https://www.dafont.com/the-bold-font.font)  
 [DS_BIOS](https://www.dafont.com/nintendo-ds-bios.font)  
 [Early_Gameboy](https://www.dafont.com/early-gameboy.font)
+[Code Caption](https://fonts.google.com/specimen/Coda+Caption)
