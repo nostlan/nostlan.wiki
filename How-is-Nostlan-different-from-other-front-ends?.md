@@ -1,9 +1,9 @@
-The name Nostlan, is a portmanteau of "nostalgia launcher". When I created Nostlan I wanted to make box art the primary, practically singular, focus of the UI. Many other frontend apps waste a lot of screen space on metadata, menus, descriptions, or just plain empty space.
+The name Nostlan, is a portmanteau of "nostalgia launcher". When I created Nostlan I wanted to make box art the primary focus of the UI. Many other frontend apps waste a lot of screen space on metadata, menus, descriptions, or just plain empty space. Nostlan differentiates itself from all other frontends by being the first to scrape full quality game boxes from sources like FlyFever and The Cover Project. Nostlan doesn't download this box art just for it to sit in a folder though. In the game library view Nostlan uses extra-large thumbnails. When you select a game the window will zoom so that the box fills your screen top to bottom. You can browse through the library in this view too. In Nostlan, games are not represented as clickable cover thumbnails with the title text below them. Nostlan's UI design is based around the game boxes as a physical object. You can even open the game boxes! This focus on graphic design makes Nostlan really unique.
 
-This is a screenshot of Emulation Station, which is a prime example of this problem.
+This is a screenshot of Emulation Station, which is a prime example of filling the screen with metadata instead of art.
 ![](https://emulationstation.org/assets/featurettes/full/theming_list.png)
 
-This is Launchbox for Windows, it's the most popular frontend. Note that a lot of screen space is wasted and the game box art is thumbnail sized.
+This is Launchbox for Windows, it's the most popular frontend. Note that a lot of screen space is wasted and the game box art is really small.
 ![](https://www.launchbox-app.com/Resources/Images/Screenshots/Big-Box-Nintendo-GameCube.jpg)
 
 This is Playnite, it has become really popular too. Looks great for managing really large libraries of PC games.
