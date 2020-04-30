@@ -8,7 +8,7 @@ This is a screenshot of Emulation Station, which is a prime example of filling t
 This is Launchbox for Windows, it's the most popular frontend. Note that a lot of screen space is wasted and the game box art is really small.
 ![](https://www.launchbox-app.com/Resources/Images/Screenshots/Big-Box-Nintendo-GameCube.jpg)
 
-Quickplay fills 80% of the screen with lists.
+Quickplay fills 70% of the screen with lists.
 ![](https://preview.redd.it/mj3hh8xpguv41.png?width=1920&format=png&auto=webp&s=24d8bc0f48d426be71fd169b1adcb22fc91dc846)
 
 Windows Explorer, despite not having gamepad support, is also surprisingly popular. I've seen reddit posts with tutorials on how to make individual executables that launch emulators with a particular game. I think that's a pretty bad substitute for a dedicated launcher app.
