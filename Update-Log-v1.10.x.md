@@ -25,6 +25,7 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 
 - search for games on the game library view just by typing (no search bar), just like with Windows File Explorer
 - increased performance in the game library view due to the use of thumbnail images. Nostlan automatically switches to using the full res game art when you select a game. Scrolling and animations are now smooth even for really large libraries!
+- In your preferences you can now edit or delete the [key command](https://robotjs.io/docs/syntax#keys) Nostlan uses after launching some emulators, such as Yuzu, to put them in fullscreen mode.
 
 ## Coming Soon
 
