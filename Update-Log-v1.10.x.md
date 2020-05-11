@@ -14,7 +14,7 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 
 Click on the image to see the full res 4K screenshot.
 
-Adding NES support may not be the most exciting new feature for a frontend in the year 2020 but these covers were sourced from the Cover Project and they're really high quality.  No other frontend shows them off better than Nostlan.  The other big features in from this update are type to search for games (no search bar) and performance improvements for large game libraries.  Enjoy!
+Adding NES support may not be the most exciting new feature for a frontend in the year 2020 but these covers were sourced from the Cover Project and they're really high quality.  No other frontend shows them off better than Nostlan.  The other big features in this update are type to search for games (no search bar) and performance improvements for large game libraries.  Enjoy!
 
 #### Emulators
 
