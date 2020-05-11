@@ -12,7 +12,7 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LQ.png">
 </a></p>
 
-Click on the image to see the full res 4K screenshot.  These covers were sourced from the Cover Project and they are really incredible and no other frontend shows off cover art better than Nostlan!
+Click on the image to see the full res 4K screenshot.  Adding NES support may not be the most exciting new feature but these covers were sourced from the Cover Project and they're really high quality.  No other frontend shows them off better than Nostlan.  The other big features in from this update are type to search for games (no search bar) and performance improvements for large game libraries.  Enjoy!
 
 #### Emulators
 
