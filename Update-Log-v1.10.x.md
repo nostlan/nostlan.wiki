@@ -8,8 +8,8 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 
 ## Update Summary for v1.10.x
 
-<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/gcn.png">
-<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/gcn_LQ.png">
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LQ.png">
 </a></p>
 
 #### Emulators
