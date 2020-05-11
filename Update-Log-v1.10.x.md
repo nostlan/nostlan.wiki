@@ -12,6 +12,8 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LQ.png">
 </a></p>
 
+Click on the image to see the full res 4K screenshot.  These covers were sourced from the Cover Project and they are really incredible and no other frontend shows off cover art better than Nostlan!
+
 #### Emulators
 
 - NES game library and Mesen emulator support! I consider Mesen to be the best nes emulator but it's not available on macOS and can't be run with wine. em-fceux, a NES emulator ported to javascript will be bundled built-in with Nostlan in the future.
