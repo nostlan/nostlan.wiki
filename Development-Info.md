@@ -1,4 +1,4 @@
-## Development Info
+# Development Info
 
 Nostlan is open source! I loved using Electron to make Nostlan. I highly recommend it to developers interested in creating native desktop apps with node.js. Nostlan is written in Javascript, Pug, HTML and CSS. It uses jQuery, Bootstrap, and Contro.
 
@@ -35,5 +35,5 @@ To add or update existing game databases, make a PR or email me <mailto:qashto@g
 - `rate` the pack's rating 1-10
 - `patron` donation link(s) to the author(s) of pack
 
-#### Related Topics:
+## Related Topics:
 - Copyright, Trademark, and Licensing Info
