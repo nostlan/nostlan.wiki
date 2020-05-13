@@ -1,4 +1,4 @@
-# _WARNING: This update log is for an older version of Nostlan and information in it might be outdated_
+# _WARNING: This update log is for a very old version of Nostlan and information in it might be outdated_
 
 Nostlan is a _high quality_ front-end launcher for video game emulators!  Available on Linux, macOS, and Windows.  Supports Dolphin, Cemu, Yuzu, mGBA, DeSmuME, Citra, MAME, PCSX2, RPCS3, and Xenia.
 
