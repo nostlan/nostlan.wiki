@@ -20,22 +20,16 @@
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/wiiu_LQ.png">
 </a></p>
 
-### 3DS [Citra]
-
-<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/n3ds.png">
-<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/n3ds_LQ.png">
-</a></p>
-
-### DS [melonDS, DeSmuME]
-
-<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/ds.png">
-<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/ds_LQ.png">
-</a></p>
-
 ### Arcade Machines [MAME]
 
 <p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/mame.png">
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/mame_LQ.png">
+</a></p>
+
+### SNES [bsnes, snes9x]
+
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/snes.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/snes_LQ.png">
 </a></p>
 
 ### GBA [mGBA]
@@ -56,6 +50,12 @@
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/ps3_LQ.png">
 </a></p>
 
+### 3DS [Citra]
+
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/n3ds.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/n3ds_LQ.png">
+</a></p>
+
 ### Xbox 360 [Xenia]
 
 <p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/xbox360.png">
@@ -66,4 +66,10 @@
 
 <p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes.png">
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LQ.png">
+</a></p>
+
+### DS [melonDS, DeSmuME]
+
+<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/ds.png">
+<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/ds_LQ.png">
 </a></p>
