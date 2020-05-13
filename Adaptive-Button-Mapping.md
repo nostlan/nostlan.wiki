@@ -1,4 +1,4 @@
-## What is Adaptive Button Mapping?
+# What is Adaptive Button Mapping?
 
     // Xbox/PS Adaptive profile example
     // for an Xbox One controller:
@@ -45,5 +45,5 @@ The other included gamepad mapping profile types are `Consistent`, for non-adapt
 }
 ```
 
-#### Related Topics:
+## Related Topics:
 - Editing User Preferences
