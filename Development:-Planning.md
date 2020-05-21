@@ -2,7 +2,7 @@
 
 #### Emulators
 
-- [ ] [Ryujinx](https://ryujinx.org/download/) support (alt Switch emulator that can run 32bit games, unlike Yuzu). I planned to have it working in v1.8.x but Ryujinx can't be run via spawning a child process. I've submitted a [bug report](https://github.com/Ryujinx/Ryujinx/issues/1106) to the Ryujinx devs so hopefully they will have a fix soon.
+- [x] Added in v1.10 [Ryujinx](https://ryujinx.org/download/) support.
 - [ ] Built-in support for em-fceux, a javascript port of fceux as the default emulator for nes. Currently em-fceux is missing a critical features, the ability to export save states to a file for use on other devices. I've been in contact with the developer, hopefully this feature will be implemented soon!
 - [ ] install emulators in Nostlan
 
