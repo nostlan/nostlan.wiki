@@ -27,26 +27,6 @@ Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](h
   "To close the emulator, press and hold the "start" button for 5 seconds"
 - better UI labeling on the main menu
 
-## Coming Soon
-
-#### Emulators
-
-- [Ryujinx](https://ryujinx.org/download/) support (alt Switch emulator that can run 32bit games, unlike Yuzu). I planned to have it working in v1.8.x but Ryujinx can't be run via spawning a child process. I've submitted a [bug report](https://github.com/Ryujinx/Ryujinx/issues/1106) to the Ryujinx devs so hopefully they will have a fix soon.
-
-#### App UI
-
-- update emulators via Nostlan's emulator menu
-- show game wiki pages in the `manuals` section of the open box menus
-- better region support for Europe and Japan: UI translations and improvements to Nostlan's game art databases
-
-#### User Experience
-
-- when an emulator app is not found Nostlan will prompt the user for the location of the app or if Nostlan should download and install it automatically
-- users will be able to manually identify games by searching through Nostlan's game databases and then Nostlan will load cover art for that game
-- Users will be able to identify game mods that aren't found in Nostlan's game databases. Mod boxes will have the original game art with the mod's title on a label sticker.
-- precise game identification for Nintendo DS games
-- precise Wii/Gamecube/VC game identification using `Dolphin.exe` and robotjs to get the game id values directly from the main ui's game table
-
 ## Let me know what you think about Nostlan
 
 Nostlan is an experimental project but I want to make it intuitive and useful for the general public! If something is wrong with the app or if you have any questions please email me <mailto:qashto@gmail.com> or write up an issue report on Github. What do you think of the features I have planned? What should I prioritize?
