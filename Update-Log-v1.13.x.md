@@ -16,7 +16,7 @@ If you need help contact me on Discord or by email <qashto@gmail.com>
 ## Coming Soon
 
 - Nostlan will be able to download and install emulators
-- create an extension protocol that will let users add support other game libraries and emulators
+- create an extension protocol that will let users add support other system's game libraries and emulators
 
 ## Support the Development of Nostlan!
 
