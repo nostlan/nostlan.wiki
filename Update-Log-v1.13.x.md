@@ -8,7 +8,7 @@ If you need help, contact me on [Discord](https://discord.gg/cT2yNC6) or by emai
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/switch_LQ.png">
 </a></p>
 
-## Update Summary for [v1.13.x](https://github.com/quinton-ashley/nostlan/releases/latest)
+## Update Summary for [v1.13.x](https://github.com/quinton-ashley/nostlan/releases)
 
 - support for Nintendo Switch Pro controllers
 - updated Nintendo Switch database
