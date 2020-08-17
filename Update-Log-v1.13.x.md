@@ -2,8 +2,7 @@ This update log covers changes made in v1.13.x. Unfamiliar with Nostlan? [Read a
 
 #### **_[Download Nostlan for free](https://github.com/quinton-ashley/nostlan/releases)_** and if you enjoy the app [please make a donation](https://www.paypal.me/qashto/20), any amount is appreciated. [Support the development of Nostlan on patreon](https://www.patreon.com/nostlan) to gain access to premium features!
 
-Join the Nostlan Community on [Discord](https://discord.gg/cT2yNC6) | [Reddit](https://www.reddit.com/r/nostlan/)  
-If you need help contact me on Discord or by email <qashto@gmail.com>
+If you need help, contact me on [Discord](https://discord.gg/cT2yNC6) or by email <qashto@gmail.com>
 
 <p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/switch.png">
 <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/switch_LQ.png">
