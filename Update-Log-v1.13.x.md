@@ -35,4 +35,4 @@ Features that might be offered in the future:
 
 - support for your PC game libraries! (Origin, Steam, Epic Games, etc.)
 
-I'm going to make a lot of videos about Nostlan which will hopefully make it easier for new users to start using the app. Ideally I would like to have 200+ supporters to consider working on Nostlan a worthwhile investment of my time. If Nostlan got 500+ supporters, I would work on Nostlan full time and come out with updates a lot more frequently. Please support this open source project!
+After I get to a point where I feel like I can do a big v2.0 release, I'm going to make a lot of video tutorials that walk people through the setup process. My goal is to have 200 Patreon supporters!
