@@ -16,6 +16,12 @@ If you need help, contact me on [Discord](https://discord.gg/cT2yNC6) or by emai
 - removed zoom and pan animations when selecting games until I can figure out why some of them make all the games disappear during the transition
 - game wiki website "manual" loads when opening a game box now instead of having to press the button to pan over to the manual
 
+## Patch v1.13.3
+
+- fixed a mistake that caused pause and start buttons to not be mapped properly on standard controllers
+- fixed automatic full screen when starting a game with Yuzu
+- dims app window when not in focus, for example to give a visual indication that button presses etc. will not be registered by Nostlan when the user wants to configure controllers in the emulators app
+
 ## Coming Soon
 
 - Nostlan will be able to download and install emulators
