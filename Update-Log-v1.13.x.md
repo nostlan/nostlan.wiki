@@ -18,6 +18,7 @@ If you need help, contact me on [Discord](https://discord.gg/cT2yNC6) or by emai
 
 ## Patch v1.13.3
 
+- fixed crash that could happen if symlinking the `arcade/mame/roms` dir to `arcade/games` fails
 - fixed a mistake that caused pause and start buttons to not be mapped properly on standard controllers
 - fixed automatic full screen when starting a game with Yuzu
 - dims app window when not in focus, for example to give a visual indication that button presses etc. will not be registered by Nostlan when the user wants to configure controllers in the emulators app
