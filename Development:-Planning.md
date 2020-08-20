@@ -19,3 +19,4 @@
 - [ ] Users will be able to identify game mods that aren't found in Nostlan's game databases. Mod boxes will have the original game art with the mod's title on a label sticker.
 - [ ] precise game identification for Nintendo DS games using game id by scanning console after game launch
 - [ ] precise Wii/Gamecube/VC game identification using `Dolphin.exe` and robotjs to get the game id values directly from the main ui's game table (experimental idea, might not work)
+- [ ] image search feature that would allow users to add cover art without having to use their web browser, download images, rename them, and move them to the game's imgdir.
