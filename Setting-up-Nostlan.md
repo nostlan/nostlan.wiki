@@ -3,14 +3,12 @@ Nostlan is meant to be really easy to setup if you use the Nostlan file structur
 ## Nostlan File Structure
 
     📁 emu (root folder can have any name)
-    ├─┬ 📁 nostlan
-    │ └── 📁 themes
     ├─┬ 📁 arcade
-    │ └─┬ 📁 mame
-    │   ├─┬ 📁 roms
-    │   │ ├── 💿 1942.zip
-    │   │ └── 💿 spang.zip
-    │   └── 🎮 mame64.exe
+    │ ├─┬ 📁 mame
+    │ │ └── 🎮 mame64.exe
+    │ └─┬ 📁 games
+    │   ├── 💿 1942.zip
+    │   └── 💿 spang.zip
     ├─┬ 📁 ds
     │ ├─┬ 📁 melonds
     │ │ └── 🎮 melonDS.exe
@@ -29,6 +27,8 @@ Nostlan is meant to be really easy to setup if you use the Nostlan file structur
     │ │   └── 🎮 citra-qt.exe
     │ └─┬ 📁 games
     │   └── 💿 Super Mario 3D Land.3ds
+    ├─┬ 📁 nostlan
+    │ └── 📁 themes
     ├─┬ 📁 ps2
     │ ├─┬ 📁 pcsx2
     │ │ └── 🎮 pcsx2.exe
@@ -65,9 +65,9 @@ Nostlan is meant to be really easy to setup if you use the Nostlan file structur
     │ └─┬ 📁 games
     │   └── 💿 Mario Kart 8/code/Turbo.rpx
     └─┬ 📁 xbox360
-    	├─┬ 📁 xenia
-    	│ └── 🎮 xenia.exe
-    	└─┬ 📁 games
+      ├─┬ 📁 xenia
+      │ └── 🎮 xenia.exe
+      └─┬ 📁 games
       	├── 💿 Halo 4 (disc a).iso
       	└── 💿 Halo 4 (disc b).iso
 
