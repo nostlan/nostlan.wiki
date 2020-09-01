@@ -4,9 +4,7 @@ This update log covers changes made in v1.14.x. Unfamiliar with Nostlan? [Read a
 
 If you need help, contact me on [Discord](https://discord.gg/cT2yNC6) or by email <qashto@gmail.com>
 
-<p><a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/switch.png">
-<img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/switch_LQ.png">
-</a></p>
+![](https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/controllerSettingsMenu.png)
 
 ## Update Summary for [v1.14.x](https://github.com/quinton-ashley/nostlan/releases)
 
@@ -14,6 +12,8 @@ If you need help, contact me on [Discord](https://discord.gg/cT2yNC6) or by emai
 - simplified explanation of [Context Adaptive Button Mapping](https://github.com/quinton-ashley/nostlan/wiki/Adaptive-Button-Mapping) and why I think people should use it but also by adding the controller settings menu I've made it very easy to disable, adaptive mode will still be the default for new users
 - added Game Library Menu
 - bug fixes
+
+![](https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/gameLibraryMenu.png)
 
 ## Coming Soon
 
