@@ -6,10 +6,11 @@ Obviously, Nostlan wouldn't exist without the developers of all the emulators it
 
 ds, n3ds, switch, wii, wiiu:
 [gametdb.com](https://www.gametdb.com/)  
-ps1, ps2, psp:
+ps1, ps2:
 [psxdatacenter.com](http://psxdatacenter.com)  
 xbox360:
-[gamesdatabase.org](https://www.gamesdatabase.org/xbox_360_games_list_with_title_ids)  
+[gamesdatabase.org](https://www.gamesdatabase.org/xbox_360_games_list_with_title_ids)
+snes, n64, psp: [datomatic](https://datomatic.no-intro.org)
 
 ### Game Artwork
 
