@@ -9,7 +9,7 @@ ds, n3ds, switch, wii, wiiu:
 ps1, ps2:
 [psxdatacenter.com](http://psxdatacenter.com)  
 xbox360:
-[gamesdatabase.org](https://www.gamesdatabase.org/xbox_360_games_list_with_title_ids)
+[gamesdatabase.org](https://www.gamesdatabase.org/xbox_360_games_list_with_title_ids)  
 snes, n64, psp: [datomatic](https://datomatic.no-intro.org)
 
 ### Game Artwork
