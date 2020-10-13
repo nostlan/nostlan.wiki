@@ -1,12 +1,32 @@
 This update log covers changes made in v1.16.x. Unfamiliar with Nostlan? [Read a summary of its features and look at screenshots on the home page of this repo.](https://github.com/quinton-ashley/nostlan/blob/master/README.md)
 
-#### **_[Download Nostlan for free](https://github.com/quinton-ashley/nostlan/releases)_** and if you enjoy the app [please make a donation](https://www.paypal.me/qashto/20), any amount is appreciated. [Support the development of Nostlan on patreon](https://www.patreon.com/nostlan) to gain access to premium features!
+### **_[Download Nostlan for free](https://github.com/quinton-ashley/nostlan/releases)_** and if you enjoy the app [please make a donation](https://www.paypal.me/qashto/20), any amount is appreciated. [Support the development of Nostlan on patreon](https://www.patreon.com/nostlan) to gain access to premium features!
 
 If you need help, contact me on [Discord](https://discord.gg/cT2yNC6) or by email <qashto@gmail.com>
 
 ## Update Summary for [v1.16.x](https://github.com/quinton-ashley/nostlan/releases)
 
 - Nostlan is now a frontend for [em-fceux](https://bitbucket.org/tsone/em-fceux/) a javascript/wasm based NES emulator! I'm in the early stages of working of this, no save states or two player support yet. The reason this is kind of a big deal is because I've been working on an Nostlan iOS app too. My hope is that this app could be on Apple's App Store since it wouldn't actually include the emulators, they'd be downloaded from the internet. If I'm mistaken in thinking this could work please let me know lol. Nostlan for iOS would be a big improvement on using the demo sites for these emulators in Safari because it will have game controller support over bluetooth, configurable on screen controls, and of course a game library viewer. Patreon supporters could auto-load save states from their cloud saves.
+
+<a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson0.png">
+  <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson0.png" width=384px height=240px>
+</a>
+<a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson1.png">
+  <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson1.png" width=384px height=240px>
+</a>
+<a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson2.png">
+  <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson2.png" width=384px height=240px>
+</a>
+<a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson3.png">
+  <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson3.png" width=384px height=240px>
+</a>
+<a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson4.png">
+  <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson4.png" width=384px height=240px>
+</a>
+<a href="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson5.png">
+  <img src="https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/master/nes_LittleSamson5.png" width=384px height=240px>
+</a>
+
 - fixed some problems with the automated installer feature to install emulator apps within Nostlan. It can handle several types of official build packages: stand alone, portable, installer executables, and dmgs! Just press install and Nostlan will handle downloading, extracting, and moving the emulator app into its default location. On Linux, Nostlan can do package manager cli installs too.
 - fixed dimming to indicate when Nostlan isn't in focus when users are configuring emulators
 - fixed gamecube controller adapter support
