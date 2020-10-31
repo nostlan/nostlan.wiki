@@ -4,7 +4,7 @@
 
 - [x] [v1.10] [Ryujinx](https://ryujinx.org/download/) support
 - [x] [v1.15] install emulators in Nostlan
-- [x] [v1.16] Built-in support for em-fceux, a javascript port of fceux as the default emulator for nes
+- [x] [v1.16] Built-in support for em-fceux, a javascript port of fceux
 
 - [ ] [tasked to quinton-ashley] rewriting contro-ui to support multiple controllers to play two player games in em-fceux
 
