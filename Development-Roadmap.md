@@ -4,22 +4,28 @@
 
 - [x] [v1.10] [Ryujinx](https://ryujinx.org/download/) support
 - [x] [v1.15] install emulators in Nostlan
-- [x] [v1.16] Built-in support for em-fceux, a javascript port of fceux
+- [x] [v1.16] Built-in support for em-fceux, a javascript port of fceux an NES emulator
 - [x] [v1.18] rewrite contro-ui to support multiple controllers
 
+- [ ] [IN_PROGRESS] Built-in support for IodineGBA, a javascript GameBoy Advance emulator
+
 - [ ] two player support in em-fceux (waiting on em-fceux developer tsone to add support for this)
+- [ ] Built-in support for jsSMS, a javascript Sega Master System emulator
 
 ### App UI
 
 - [x] [v1.10] show game wiki pages in the `manuals` section of the open box menus
 - [x] [v1.11] better region support for Europe and Japan
 - [x] [v1.15] change UI language
+
 - [ ] proper UI translations for Russian (50% complete), Spanish, and Japanese
 - [ ] region based improvements to Nostlan's game art database searching
 
 ### User Experience
 
 - [x] [v1.16] when an emulator app is not found Nostlan will prompt the user for the location of the app or if Nostlan should download and install it automatically
+
+- [IN_PROGRESS] add ability to drag and drop games into the game library to import them
 
 - [ ] menu that lets users manually identify games by searching through Nostlan's game databases and then Nostlan will load cover art for that game. Will also enable users to identify game mods that aren't found in Nostlan's game databases. Mod boxes will have the original game art with the mod's title on a label sticker.
 - [ ] precise game identification for Nintendo DS games using game id by scanning console after game launch
