@@ -9,6 +9,7 @@
 
 - [ ] [IN_PROGRESS] Built-in support for IodineGBA, a javascript GameBoy Advance emulator
 
+- [ ] Ryujinx cloud/backup save sync support
 - [ ] two player support in em-fceux (waiting on em-fceux developer tsone to add support for this)
 - [ ] Built-in support for jsSMS, a javascript Sega Master System emulator
 
