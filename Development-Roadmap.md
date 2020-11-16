@@ -25,7 +25,7 @@
 
 - [x] [v1.16] when an emulator app is not found Nostlan will prompt the user for the location of the app or if Nostlan should download and install it automatically
 
-- [IN_PROGRESS] add ability to drag and drop games into the game library to import them
+- [ ] [IN_PROGRESS] add ability to drag and drop games into the game library to import them
 
 - [ ] menu that lets users manually identify games by searching through Nostlan's game databases and then Nostlan will load cover art for that game. Will also enable users to identify game mods that aren't found in Nostlan's game databases. Mod boxes will have the original game art with the mod's title on a label sticker.
 - [ ] precise game identification for Nintendo DS games using game id by scanning console after game launch
