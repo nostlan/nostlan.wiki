@@ -6,7 +6,7 @@
 - [x] [v1.15] install emulators in Nostlan
 - [x] [v1.16] Built-in support for em-fceux, a javascript port of fceux an NES emulator
 - [x] [v1.18] rewrite contro-ui to support multiple controllers
-- [1.20] Ryujinx cloud/backup save sync support
+- [x] [1.20] Ryujinx cloud/backup save sync support
 
 - [ ] Built-in support for IodineGBA, a javascript GameBoy Advance emulator
 - [ ] two player support in em-fceux (waiting on em-fceux developer tsone to add support for this)
@@ -31,5 +31,6 @@
 
 ### Other ideas
 
+- [ ] create an extension protocol that will let users add support for other system's game libraries and emulators
 - [ ] precise game identification for Nintendo DS games using game id by scanning console after game launch
 - [ ] precise Wii/Gamecube/VC game identification using `Dolphin.exe` and robotjs to get the game id values directly from the main ui's game table (experimental idea, might not work)
