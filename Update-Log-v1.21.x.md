@@ -16,19 +16,24 @@ Before using the image downloader users should first try manually identifying an
 
 ## Open Box Menus Finished!
 
-Every supported system in Nostlan now has an [open box menu](https://github.com/quinton-ashley/nostlan-img)!
+This update adds open box menus I made for the Nintendo 3DS and PS3. Now every supported system in Nostlan now has an [open box menu](https://github.com/quinton-ashley/nostlan-img)!
 
 ## Changelog
 
-- the open box menu is now preloaded during the game library loading sequence so there is way less loading delay when opening any game boxes
-- made open box mode images for the Nintendo 3DS and PS3
-- added support for the latest versions of MAME on macOS, Linux, and Windows
+- the open box menu is now preloaded during the game library loading sequence so there is way less loading delay when opening game boxes
+- improved support for the latest versions of MAME on macOS, Linux, and Windows
+- initial support for new Apple ARM chip Macs (improvements coming soon)
 
-## Coming Soon
+## Road to Version 2.0
 
-- an extension protocol that will let users add support for other system's game libraries and emulators
-- full UI translations for Russian, Spanish, and Japanese
-- adding more javascript based emulators to Nostlan <https://www.cambus.net/emulators-written-in-javascript/>
+After I get to a point where I feel like Nostlan is really good and easy to use I will do a big v2.0 release! Over the past few months I've achieved major milestones towards this goal.
+
+[x] [1.15] auto-install capability for every emulator app on every supported OS
+[x] [1.21] handwritten label UI for editing the user's game databases
+[x] [1.21] in-app browser for finding game image assets
+[ ] drag and drop game importing
+
+To make sure these features keep working more frequent maintenance and updates to Nostlan is required. If I could get 30 patreon supporters and the emulation community showed enough interest in Nostlan, I could make updates to Nostlan more frequently.
 
 ## Support the Development of Nostlan!
 
@@ -40,8 +45,11 @@ Every supported system in Nostlan now has an [open box menu](https://github.com/
 
 Even though I decided to make this project open source and free to use, it still took a lot of work and a long time to develop. If you appreciate my work so far and will continue to use the app please support its development. Thank you!
 
-Features that might be offered in the future:
+## Coming Soon
 
-- support for your PC game libraries! (Origin, Steam, Epic Games, etc.)
-
-For the past two years I've spent way too much time developing Nostlan. I'm really happy with the progress I've made but I'd be able to work on it a lot more if I felt like the community was interested in it. Even 50 supporters would be huge for me! After I get to a point where I feel like I can do a big v2.0 release, I'm going to make a lot of video tutorials that walk people through the setup process. My goal is to have 200 Patreon supporters!
+- drag and drop game importing
+- full UI translations for Russian (50% complete), Spanish (0% complete), and Japanese (0% complete), if you'd like to help with other languages let me know!
+- an extension protocol that will let users add support for other system's game libraries and emulators
+- after v2.0 is released I'm going to make a lot of video tutorials and promos showing off the app. My goal is to have 200 Patreon supporters!
+- support for more [javascript based emulators](https://www.cambus.net/emulators-written-in-javascript/) in Nostlan
+- support for the Xbox 360 arcade game library
