@@ -53,3 +53,7 @@ Even though I decided to make this project open source and free to use, it still
 - after v2.0 is released I'm going to make a lot of video tutorials and promos showing off the app. My goal is to have 200 Patreon supporters!
 - support for more [javascript based emulators](https://www.cambus.net/emulators-written-in-javascript/) in Nostlan
 - support for the Xbox 360 arcade game library
+
+## Dev Plans
+
+I'm going to rebuild Nostlan from the ground up in React using the Pug to JSX transpilation plugin for React. <https://github.com/pugjs/babel-plugin-transform-react-pug>
