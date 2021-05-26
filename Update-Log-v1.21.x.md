@@ -20,9 +20,11 @@ This update adds open box menus I made for the Nintendo 3DS and PS3. Now every s
 
 ## Changelog
 
-- the open box menu is now preloaded during the game library loading sequence so there is way less loading delay when opening game boxes
-- improved support for the latest versions of MAME on macOS, Linux, and Windows
-- initial support for new Apple ARM chip Macs (improvements coming soon)
+- the open box menu is now preloaded during the game library loading sequence, so there is way less loading delay when opening game boxes
+- support for changes made to MAME and Xenia
+- the default emulator for switch is now Ryujinx
+- the default emulator for ds is now melonDS
+- app builds now available for new Apple ARM chip Macs (not tested)
 
 ## Road to Version 2.0
 
