@@ -35,9 +35,9 @@ This update adds open box menus I made for the Nintendo 3DS and PS3. Now every s
 
 After I get to a point where I feel like Nostlan is really good and easy to use I will do a big v2.0 release! Over the past few months I've achieved major milestones towards this goal.
 
-[x] [1.15] auto-install capability for every emulator app on every supported OS
-[x] [1.21] handwritten label UI for editing the user's game databases
-[x] [1.21] in-app browser for finding game image assets
+[x] [1.15] auto-install capability for every emulator app on every supported OS  
+[x] [1.21] handwritten label UI for editing the user's game databases  
+[x] [1.21] in-app browser for finding game image assets  
 [ ] drag and drop game importing
 
 To make sure these features keep working more frequent maintenance and updates to Nostlan is required. If I could get 30 patreon supporters and the emulation community showed enough interest in Nostlan, I could make updates to Nostlan more frequently.
