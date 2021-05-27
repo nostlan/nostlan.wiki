@@ -8,11 +8,15 @@ Join the [Nostlan community Discord server](https://discord.gg/cT2yNC6) or conta
 
 This is a BIG update to Nostlan with two shiny new features!
 
-In the event Nostlan doesn't automatically find high quality images of one of your game's cover/box, users can now download image assets right within Nostlan using an in-app web browser. This is possible because Nostlan is an Electron app meaning it's built on top of Chromium, a web browser. All it takes is three steps: click on an image, click the download button, select the type of image (front cover, back cover, etc.) and Nostlan will do the rest! Nostlan will download the image file right into game's image folder and renames the file to the type of image.
+## Built-in Image Browser
 
-For now the image must be actually clicked on for Nostlan to work its magic, not selected using arrow keys. I will work on making that possible in the future.
+In the event Nostlan doesn't automatically find high quality images of one of your game's cover/box, users can now download image assets right within Nostlan using an in-app web browser. This is possible because Nostlan is an Electron app meaning it's built on top of Chromium, a web browser. All it takes is three steps: click on an image, click the download button, select the type of image (front cover, back cover, etc.) and Nostlan will do the rest!
 
-Before using the image downloader users should first try manually identifying any mis-identified or unidentified games by selecting the game and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases.
+Nostlan will download the image file right into game's image folder and renames the file to the type of image you specified. For now the image must be actually clicked on for Nostlan to work its magic, not selected using arrow keys. I will work on making that possible in the future.
+
+## Label Maker
+
+Before using the image browser to download images, users should first try manually identifying any mis-identified or unidentified games by selecting the game and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases. (BETA testers: I will make a sticker to indicate which games are unidentified before the release of this update. For now assume all games without cover images are unidentified.)
 
 ## Open Box Menus Finished!
 
@@ -25,6 +29,7 @@ This update adds open box menus I made for the Nintendo 3DS and PS3. Now every s
 - the default emulator for switch is now Ryujinx
 - the default emulator for ds is now melonDS
 - app builds now available for new Apple ARM chip Macs (not tested)
+- consolidation of the user preferences files
 
 ## Road to Version 2.0
 
