@@ -4,23 +4,30 @@ This update log covers changes made for v1.21x. [Unfamiliar with Nostlan?](https
 
 Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gmail.com>
 
-## Update Summary for [v1.21.x](https://github.com/quinton-ashley/nostlan/releases)
+## June Progess Report for [v1.21.x](https://github.com/quinton-ashley/nostlan/releases)
 
-This is a BIG update to Nostlan with two shiny new features!
+Over the past few months we've achieved major milestones towards my Nostlan version 2.0 goals. Support Nostlan on [Patreon](https://www.patreon.com/nostlan) to unlock more features!
+
+[x] [1.15] auto-install capability for every emulator app on every supported OS  
+[x] [1.21] handwritten label UI for editing the user's game databases  
+[x] [1.21] in-app browser for finding game image assets  
+[ ] If Nostlan get 10 Patreon supporters there will be an update to Nostlan that will enable FASTER batch image DOWNLOADS in parallel instead of downloading every image one at a time.
+[ ] If Nostlan gets 20 Patreon supporters, you will be able to DRAG and DROP games to IMPORT them into your game library.
+[ ] If Nostlan gets 30 Patreon supporters, you will be able to use Nostlan to download games from the internet directly into your game libraries (not automatically in any way since that would be illegal, it will be similar to the image browser download feature).
 
 ## Built-in Image Browser
 
-In the event Nostlan doesn't automatically find high quality images of one of your game's cover/box, users can now download image assets right within Nostlan using an in-app web browser. This is possible because Nostlan is an Electron app meaning it's built on top of Chromium, a web browser. All it takes is three steps: click on an image, click the download button, select the type of image (front cover, back cover, etc.) and Nostlan will do the rest!
+In the _super rare_ event Nostlan doesn't automagically find high quality images for one of your game's cover/box, users can now download images right within Nostlan using an in-app web browser! This is possible because Nostlan is an Electron app, meaning it's built on top of Chromium, a web browser.
+
+All it takes is three steps! Select the type of image you want to download (front cover, back cover, etc.) and Nostlan will do search for it using the game's title and image type you specified. Then click on an image in the search results and click the download button.
 
 Nostlan will download the image file right into game's image folder and renames the file to the type of image you specified. For now the image must be actually clicked on for Nostlan to work its magic, not selected using arrow keys. I will work on making that possible in the future.
 
-Open the game's image folder by pressing the button labelled `ImgDir` on the edit menu.
-
-Note that box images take priority over cover images. Also I'm aware there's some errors with this feature not changing the cover sometimes after downloading the image which I will (hopefully) fix for the next version of Nostlan.
+Open the game's image folder by pressing the button labelled `ImgDir` on the edit menu. Note that box images take priority over cover images when the game boxes are displayed. Also I'm aware there's some errors with this feature not changing the cover sometimes after downloading the image which I will (hopefully) fix for the next version of Nostlan, for now just restart the app to see those pesky changes.
 
 ## Label Maker
 
-Before using the image browser to download images, users should first try manually identifying any mis-identified or unidentified games by selecting the game and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases. (BETA testers: I will make a sticker to indicate which games are unidentified before the release of this update. For now assume all games without cover images are unidentified.)
+Users can now manually identify any mis-identified or unidentified games by selecting the game box and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases. When a suggestion is selected Nostlan will update your games library database file and will try to download images for that game.
 
 ## Open Box Menus Completed
 
@@ -36,17 +43,6 @@ This update adds open box menus I made for the Nintendo 3DS and PS3. Now every s
 - app builds are now available for new Apple ARM chip Macs (not tested)
 - consolidation of user preferences files
 
-## Road to Version 2.0
-
-After I get to a point where I feel like Nostlan is really good and easy to use I will do a big v2.0 release! Over the past few months I've achieved major milestones towards this goal.
-
-[x] [1.15] auto-install capability for every emulator app on every supported OS  
-[x] [1.21] handwritten label UI for editing the user's game databases  
-[x] [1.21] in-app browser for finding game image assets  
-[ ] drag and drop game importing
-
-To make sure these features keep working more frequent maintenance and updates to Nostlan is required. If I could get 30 Patreon supporters and the emulation community showed enough interest in Nostlan, I could make updates to Nostlan more frequently.
-
 ## Support the Development of Nostlan!
 
 [Patreon](https://www.patreon.com/nostlan) supporters get premium features for only \$1 a month!
@@ -57,15 +53,10 @@ To make sure these features keep working more frequent maintenance and updates t
 
 Even though I decided to make this project open source and FREE to use, it still took a lot of work and a long time to develop. If you appreciate my work so far and will continue to use the app please support its development. Thank you!
 
-## Coming Soon
+## Coming Soon TM
 
-- drag and drop game importing
 - UI translations for Russian (50% complete) and Japanese (0% complete), if you'd like to help with other languages let me know!
-- after v2.0 is released I'm going to make a lot of video tutorials and promos showing off the app. My goal is to have 200 Patreon supporters!
+- after v2.0 is released I'm going to make a lot of video tutorials and promos showing off the app. My goal is to have 50 Patreon supporters after v2.0 is released.
 - support for more [javascript based emulators](https://www.cambus.net/emulators-written-in-javascript/) in Nostlan
 - an extension protocol that will let users add support for other system's game libraries and emulators
 - support for the Xbox 360 arcade game library
-
-## Dev Plans
-
-I think I will rebuild Nostlan in React since it might make development easier and other web developers might be more willing to collaborate with me. I just learned about the Pug to JSX transpilation plugin for React so I want to try it out. <https://github.com/pugjs/babel-plugin-transform-react-pug>
