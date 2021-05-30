@@ -28,6 +28,7 @@ This update adds open box menus I made for the Nintendo 3DS and PS3. Now every s
 
 ## Changelog
 
+- mouse navigation improved, you can now click outside of a menu to go back
 - support for changes made to MAME
 - support for Xenia's new command line args
 - the default emulator for switch is now Ryujinx
@@ -59,7 +60,7 @@ Even though I decided to make this project open source and FREE to use, it still
 ## Coming Soon
 
 - drag and drop game importing
-- full UI translations for Russian (50% complete), Spanish (0% complete), and Japanese (0% complete), if you'd like to help with other languages let me know!
+- UI translations for Russian (50% complete) and Japanese (0% complete), if you'd like to help with other languages let me know!
 - after v2.0 is released I'm going to make a lot of video tutorials and promos showing off the app. My goal is to have 200 Patreon supporters!
 - support for more [javascript based emulators](https://www.cambus.net/emulators-written-in-javascript/) in Nostlan
 - an extension protocol that will let users add support for other system's game libraries and emulators
