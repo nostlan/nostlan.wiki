@@ -14,6 +14,10 @@ In the event Nostlan doesn't automatically find high quality images of one of yo
 
 Nostlan will download the image file right into game's image folder and renames the file to the type of image you specified. For now the image must be actually clicked on for Nostlan to work its magic, not selected using arrow keys. I will work on making that possible in the future.
 
+Open the game's image folder by pressing the button labelled `ImgDir` on the edit menu.
+
+Note that box images take priority over cover images. Also I'm aware there's some errors with this feature not changing the cover sometimes after downloading the image which I will (hopefully) fix for the next version of Nostlan.
+
 ## Label Maker
 
 Before using the image browser to download images, users should first try manually identifying any mis-identified or unidentified games by selecting the game and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases. (BETA testers: I will make a sticker to indicate which games are unidentified before the release of this update. For now assume all games without cover images are unidentified.)
