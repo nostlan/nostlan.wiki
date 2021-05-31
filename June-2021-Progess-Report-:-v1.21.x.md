@@ -4,7 +4,7 @@ Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gm
 
 ## Roadmap to Nostlan v2.0 <a href="https://github.com/quinton-ashley/nostlan/releases"><img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon-sm.png" width=24px height=24px></a>
 
-Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. These features make Nostlan so much easier to use!
+Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. These features make Nostlan so much easier to use! 🚀
 
 - [x] [v1.15] install any supported emulator app using Nostlan
 - [x] [v1.21] edit your game library databases via the handwritten label UI
