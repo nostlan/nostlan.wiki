@@ -1,19 +1,17 @@
-This update log covers changes made for v1.21x. [Unfamiliar with Nostlan?](https://github.com/quinton-ashley/nostlan/blob/master/README.md)
+### **[Download Nostlan for _FREE_](https://github.com/quinton-ashley/nostlan/releases)** and if you enjoy the app, [support the development of Nostlan on Patreon!](https://www.patreon.com/nostlan) 
 
-### **[Download Nostlan for _FREE_](https://github.com/quinton-ashley/nostlan/releases)** and if you enjoy the app, [support the development of Nostlan on Patreon](https://www.patreon.com/nostlan) to gain access to premium features!
+Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gmail.com>. This update log covers changes made for v1.21x. [Unfamiliar with Nostlan?](https://github.com/quinton-ashley/nostlan/blob/master/README.md)
 
-Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gmail.com>
-
-## June Progess Report for [v1.21.x](https://github.com/quinton-ashley/nostlan/releases)
+## June 2021 Progess Report for [v1.21.x](https://github.com/quinton-ashley/nostlan/releases) <a href="https://github.com/quinton-ashley/nostlan/releases"><img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon-sm.png" width=24px height=24px></a>
 
 Over the past few months we've achieved major milestones towards my Nostlan version 2.0 goals. Support Nostlan on [Patreon](https://www.patreon.com/nostlan) to unlock more features!
 
-[x] [1.15] auto-install capability for every emulator app on every supported OS  
-[x] [1.21] handwritten label UI for editing the user's game databases  
-[x] [1.21] in-app browser for finding game image assets  
-[ ] If Nostlan get 10 Patreon supporters there will be an update to Nostlan that will enable FASTER batch image DOWNLOADS in parallel instead of downloading every image one at a time.
-[ ] If Nostlan gets 20 Patreon supporters, you will be able to DRAG and DROP games to IMPORT them into your game library.
-[ ] If Nostlan gets 30 Patreon supporters, you will be able to use Nostlan to download games from the internet directly into your game libraries (not automatically in any way since that would be illegal, it will be similar to the image browser download feature).
+- [x] [v1.15] install any supported emulator app using Nostlan
+- [x] [v1.21] edit your game databases via the handwritten label UI
+- [x] [v1.21] download game images using the in-app web broswer
+- [ ] If Nostlan get 10 Patreon supporters there will be an update to Nostlan that will enable FASTER batch image DOWNLOADS that will run in parallel instead of downloading images one at a time.
+- [ ] If Nostlan gets 20 Patreon supporters, users will be able to DRAG and DROP games to import them into their game libraries.
+- [ ] If Nostlan gets 30 Patreon supporters, users will be able to use Nostlan to download games from the internet directly into your game libraries (to be clear Nostlan will not store any links to download game roms, this feature will be similar to the image browser download feature).
 
 ## Built-in Image Browser
 
