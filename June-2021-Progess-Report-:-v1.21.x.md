@@ -19,9 +19,9 @@ In the _super rare_ event Nostlan doesn't automagically find high quality images
 
 All it takes is three steps! Select the type of image you want to download (front cover, back cover, etc.) and Nostlan will do search for it using the game's title and image type you specified. Then click on an image in the search results and click the download button.
 
-Nostlan will download the image file right into game's image folder and renames the file to the type of image you specified. For now the image must be actually clicked on for Nostlan to work its magic, not selected using arrow keys. I will work on making that possible in the future.
+Nostlan will download the image file right into game's image folder and renames the file to the type of image you specified. For now the image must be actually clicked on for Nostlan to work its magic, not selected using arrow keys.
 
-Open the game's image folder by pressing the button labelled `ImgDir` on the edit menu. Note that box images take priority over cover images when the game boxes are displayed. Also I'm aware there's some errors with this feature not changing the cover sometimes after downloading the image which I will (hopefully) fix for the next version of Nostlan, for now just restart the app to see those pesky changes.
+Open the game's image folder by pressing the button labelled `ImgDir` on the edit menu. Note that game box images take priority over cover images when the game boxes are displayed.
 
 ## Label Maker
 
