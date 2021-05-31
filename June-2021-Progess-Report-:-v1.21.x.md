@@ -7,7 +7,7 @@ Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gm
 Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. These features make Nostlan so much easier to use!
 
 - [x] [v1.15] install any supported emulator app using Nostlan
-- [x] [v1.21] edit your game databases via the handwritten label UI
+- [x] [v1.21] edit your game library databases via the handwritten label UI
 - [x] [v1.21] download game images using the in-app web broswer
 - [ ] If Nostlan gets 10 Patreon supporters there will be an update to Nostlan that will enable FASTER batch image DOWNLOADS that will run in parallel instead of downloading images one at a time. Free tier users will get a 2x increase, patreon member's speed will be 8x or more.
 - [ ] If Nostlan gets 25 Patreon supporters, users will be able to DRAG and DROP games to import them into their game libraries.
