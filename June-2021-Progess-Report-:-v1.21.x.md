@@ -9,7 +9,7 @@ Over the past few months some major milestones have been achieved towards the re
 - [x] [v1.15] install any supported emulator app using Nostlan
 - [x] [v1.21] edit your game databases via the handwritten label UI
 - [x] [v1.21] download game images using the in-app web broswer
-- [ ] If Nostlan gets 10 Patreon supporters there will be an update to Nostlan that will enable FASTER batch image DOWNLOADS that will run in parallel instead of downloading images one at a time.
+- [ ] If Nostlan gets 10 Patreon supporters there will be an update to Nostlan that will enable FASTER batch image DOWNLOADS that will run in parallel instead of downloading images one at a time. Free tier users will get a 2x increase, patreon member's speed will be 8x or more.
 - [ ] If Nostlan gets 25 Patreon supporters, users will be able to DRAG and DROP games to import them into their game libraries.
 - [ ] If Nostlan gets 40 Patreon supporters, users will be able to use Nostlan to download games from the internet directly into your game libraries (to be clear Nostlan will not store any links to download game roms, this feature will be similar to the image browser download feature).
 
@@ -43,11 +43,12 @@ This update adds open box menus I made for the Nintendo 3DS and PS3. Now every s
 
 ## Premium Features
 
-[Patreon](https://www.patreon.com/nostlan) supporters get premium features for only \$1 a month!
+[Patreon](https://www.patreon.com/nostlan) supporters get premium features for as little as \$1 a month!
 
 - [backup/sync game saves to the cloud or local storage device](https://github.com/quinton-ashley/nostlan/wiki/Backup-Saves-and-Cloud-Save-Syncing)
 - [unlock alternate UI theme color palettes](https://github.com/quinton-ashley/nostlan/wiki/Change-Theme)
 - [custom UI theming, lets you change the intro loading screens and make your own color palettes](https://github.com/quinton-ashley/nostlan/wiki/Custom-Themes)
+- once the 10 patreon supporter goal is reached, batch image downloads for patrons will be at least 8x faster
 
 Even though I decided to make this project open source and FREE to use, it still took a lot of work and a long time to develop. If you appreciate my work so far and will continue to use the app please support its development. Thank you!
 
