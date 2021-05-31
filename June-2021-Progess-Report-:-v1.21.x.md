@@ -1,10 +1,10 @@
-### **[Download Nostlan for _FREE_](https://github.com/quinton-ashley/nostlan/releases)** and if you enjoy the app, [support the development of Nostlan on Patreon](https://www.patreon.com/nostlan) to gain access to [premium features](#premium-features)!
+### **[Download Nostlan for _FREE_](https://github.com/quinton-ashley/nostlan/releases)** and if you enjoy the app, [support the development of Nostlan on Patreon!](https://www.patreon.com/nostlan)
 
 Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gmail.com>. This update log covers changes made for v1.21x. [Unfamiliar with Nostlan?](https://github.com/quinton-ashley/nostlan/blob/master/README.md)
 
 ## Roadmap to Nostlan v2.0 <a href="https://github.com/quinton-ashley/nostlan/releases"><img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon-sm.png" width=24px height=24px></a>
 
-Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. Become a [Patreon](https://www.patreon.com/nostlan) member to support the development of these features that will be available to everyone!
+Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. These features make Nostlan so much easier to use!
 
 - [x] [v1.15] install any supported emulator app using Nostlan
 - [x] [v1.21] edit your game databases via the handwritten label UI
@@ -13,15 +13,17 @@ Over the past few months some major milestones have been achieved towards the re
 - [ ] If Nostlan gets 25 Patreon supporters, users will be able to DRAG and DROP games to import them into their game libraries.
 - [ ] If Nostlan gets 40 Patreon supporters, users will be able to use Nostlan to download games from the internet directly into your game libraries (to be clear Nostlan will not store any links to download game roms, this feature will be similar to the image browser download feature).
 
-## Built-in Image Browser
+Being [Patreon](https://www.patreon.com/nostlan) member isn't just about gaining access to [premium features](#premium-features), you'll also support the development of additional features that will be available to everyone.
 
-In the _super rare_ event Nostlan doesn't automagically find high quality images for one of your game's cover/box, users can now download images right within Nostlan using an in-app web browser! This is possible because Nostlan is an Electron app, meaning it's built on top of Chromium, a web browser.
+## Built-in Image Browser (literally game changing)
 
-All it takes is three steps! Select the type of image you want to download (front cover, back cover, etc.) and Nostlan will do search for it using the game's title and image type you specified. Then click on an image in the search results and click the download button.
+In the _super rare_ event 😜 Nostlan doesn't ✨ auto-magically ✨ find high quality images for one of your games, this feature enables you to download images right within Nostlan using an in-app web browser!
 
-Nostlan will download the image file right into game's image folder and renames the file to the type of image you specified. For now the image must be actually clicked on for Nostlan to work its magic, not selected using arrow keys.
+All it takes is three steps! 😮 First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
 
-Open the game's image folder by pressing the button labelled `ImgDir` on the edit menu. Note that game box images take priority over cover images when the game boxes are displayed.
+For now the image must be actually clicked on for Nostlan to work its magic, not swiped into view using the arrow keys. Also note that game box images take priority over cover images when the game boxes are rendered. The fact that a web browser can be run inside Nostlan like this is possible because Nostlan is an Electron ⚛️ app. Electron is built on top of Chromium, a web browser. I thought I might as well take advantage of it with some game changing features like this one, which is not available on any other game launcher!
+
+To open the game's image folder, press the button labelled `ImgDir` (Image directory) on the edit menu.
 
 ## Label Maker
 
@@ -32,6 +34,8 @@ Users can now manually identify any mis-identified or unidentified games by sele
 This update adds open box menus I made for the Nintendo 3DS and PS3. Now every supported system in Nostlan now has an [open box menu](https://github.com/quinton-ashley/nostlan-img)! Also the open box menu is now preloaded during the game library loading sequence, so there is way less loading delay when opening game boxes.
 
 ## Changelog
+
+Thanks to the Nostlan community's feedback and issue reporting on [Discord](https://discord.gg/cT2yNC6) and Github, many fixes and improvements to Nostlan have been made since January.
 
 - mouse navigation improved, you can now click outside of a menu to go back
 - support for changes made to MAME
