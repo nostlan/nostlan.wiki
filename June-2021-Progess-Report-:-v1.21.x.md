@@ -15,13 +15,13 @@ Over the past few months some major milestones have been achieved towards the re
 
 Being [Patreon](https://www.patreon.com/nostlan) member isn't just about gaining access to [premium features](#premium-features), you'll also support the development of additional features that will be available to everyone.
 
-## Built-in Image Browser (literally game changing)
+## Built-in Image Browser
 
-In the _super rare_ event 😜 Nostlan doesn't ✨ auto-magically ✨ find high quality images for one of your games, this feature enables you to download images right within Nostlan using an in-app web browser!
+In the _super rare_ event 😜 Nostlan doesn't ✨ auto-magically ✨ find high quality images for one of your games, this feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing!
 
-All it takes is three steps! 😮 First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
+All it takes is three steps. 😮 First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
 
-For now the image must be actually clicked on for Nostlan to work its magic, not swiped into view using the arrow keys. Also note that game box images take priority over cover images when the game boxes are rendered. The fact that a web browser can be run inside Nostlan like this is possible because Nostlan is an Electron ⚛️ app. Electron is built on top of Chromium, a web browser. I thought I might as well take advantage of it with some game changing features like this one, which is not available on any other game launcher!
+For now the image must be actually clicked on for Nostlan to work its magic, not swiped into view using the arrow keys. Also note that game box images take priority over cover images when the game boxes are rendered. The fact that a web browser can be run inside Nostlan like this is possible because Nostlan is an Electron ⚛️ app. Electron is built on top of Chromium, a web browser. I thought I might as well take advantage of it with features like this one which are not available on any other game launcher!
 
 To open the game's image folder, press the button labelled `ImgDir` (Image directory) on the edit menu.
 
