@@ -1,4 +1,4 @@
-### **[Download Nostlan for _FREE_](https://github.com/quinton-ashley/nostlan/releases)** and if you enjoy the app, [support the development of Nostlan on Patreon!](https://www.patreon.com/nostlan) 
+### **[Download Nostlan for _FREE_](https://github.com/quinton-ashley/nostlan/releases)** and if you enjoy the app, [support the development of Nostlan on Patreon](https://www.patreon.com/nostlan) to gain access to [premium features](#premium-features)!
 
 Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gmail.com>. This update log covers changes made for v1.21x. [Unfamiliar with Nostlan?](https://github.com/quinton-ashley/nostlan/blob/master/README.md)
 
@@ -41,7 +41,7 @@ This update adds open box menus I made for the Nintendo 3DS and PS3. Now every s
 - app builds are now available for new Apple ARM chip Macs (not tested)
 - consolidation of user preferences files
 
-## Support the Development of Nostlan!
+## Premium Features
 
 [Patreon](https://www.patreon.com/nostlan) supporters get premium features for only \$1 a month!
 
