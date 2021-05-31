@@ -2,7 +2,7 @@
 
 Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gmail.com>. This update log covers changes made for v1.21x. [Unfamiliar with Nostlan?](https://github.com/quinton-ashley/nostlan/blob/master/README.md)
 
-## June 2021 Progess Report for [v1.21.x](https://github.com/quinton-ashley/nostlan/releases) <a href="https://github.com/quinton-ashley/nostlan/releases"><img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon-sm.png" width=24px height=24px></a>
+## Roadmap to Nostlan v2.0 <a href="https://github.com/quinton-ashley/nostlan/releases"><img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon-sm.png" width=24px height=24px></a>
 
 Over the past few months we've achieved major milestones towards my Nostlan version 2.0 goals. Support Nostlan on [Patreon](https://www.patreon.com/nostlan) to unlock more features!
 
