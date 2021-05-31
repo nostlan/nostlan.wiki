@@ -4,14 +4,14 @@ Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gm
 
 ## Roadmap to Nostlan v2.0 <a href="https://github.com/quinton-ashley/nostlan/releases"><img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon-sm.png" width=24px height=24px></a>
 
-Over the past few months we've achieved major milestones towards my Nostlan version 2.0 goals. Support Nostlan on [Patreon](https://www.patreon.com/nostlan) to unlock more features!
+Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. Become a [Patreon](https://www.patreon.com/nostlan) member to support the development of these features that will be available to everyone!
 
 - [x] [v1.15] install any supported emulator app using Nostlan
 - [x] [v1.21] edit your game databases via the handwritten label UI
 - [x] [v1.21] download game images using the in-app web broswer
-- [ ] If Nostlan get 10 Patreon supporters there will be an update to Nostlan that will enable FASTER batch image DOWNLOADS that will run in parallel instead of downloading images one at a time.
-- [ ] If Nostlan gets 20 Patreon supporters, users will be able to DRAG and DROP games to import them into their game libraries.
-- [ ] If Nostlan gets 30 Patreon supporters, users will be able to use Nostlan to download games from the internet directly into your game libraries (to be clear Nostlan will not store any links to download game roms, this feature will be similar to the image browser download feature).
+- [ ] If Nostlan gets 10 Patreon supporters there will be an update to Nostlan that will enable FASTER batch image DOWNLOADS that will run in parallel instead of downloading images one at a time.
+- [ ] If Nostlan gets 25 Patreon supporters, users will be able to DRAG and DROP games to import them into their game libraries.
+- [ ] If Nostlan gets 40 Patreon supporters, users will be able to use Nostlan to download games from the internet directly into your game libraries (to be clear Nostlan will not store any links to download game roms, this feature will be similar to the image browser download feature).
 
 ## Built-in Image Browser
 
