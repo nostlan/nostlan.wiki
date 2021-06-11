@@ -4,22 +4,18 @@ Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gm
 
 ## Roadmap to Nostlan v2.0 <a href="https://github.com/quinton-ashley/nostlan/releases"><img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon-sm.png" width=24px height=24px></a>
 
-Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. These features make Nostlan so much easier to use! 🚀
+Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. Being a [Patreon](https://www.patreon.com/nostlan) member not only gives you access to [premium features](#premium-features) but also supports the development of additional features that will be available to everyone! 🚀
 
-- [x] [v1.15] install any supported emulator app using Nostlan
-- [x] [v1.21] edit your game library databases via the handwritten label UI
-- [x] [v1.21] download game images using the in-app web broswer
-- [ ] If Nostlan gets 10 Patreon supporters there will be an update to Nostlan that will enable FASTER batch image DOWNLOADS that will run in parallel instead of downloading images one at a time. Free tier users will get a 2x increase, patreon member's speed will be 8x or more.
-- [ ] If Nostlan gets 25 Patreon supporters, users will be able to DRAG and DROP games to import them into their game libraries.
-- [ ] If Nostlan gets 40 Patreon supporters, users will be able to use Nostlan to download games from the internet directly into their game libraries (to be clear Nostlan will not store any links to download game roms, this feature will be similar to the image browser download feature).
-
-Being a [Patreon](https://www.patreon.com/nostlan) member isn't just about gaining access to [premium features](#premium-features), you'll also support the development of additional features that will be available to everyone. 😄
+- [x] [v1.15] users can install emulator apps from within Nostlan using the automated install feature
+- [ ] If Nostlan gets 10 Patreon supporters there will be an update to Nostlan that will enable ***faster*** batch image ***downloads*** that will run in parallel instead of downloading images one at a time. Free tier users will get a 2x increase, patreon member's speed will be 8x or more.
+- [ ] If Nostlan gets 25 Patreon supporters, users will be able to ***drag and drop*** games to import them into their game libraries.
+- [ ] If Nostlan gets 40 Patreon supporters, users will be able to ***use Nostlan to download games*** from the internet directly into your game libraries. (Nostlan will never store any links to download game roms. Nostlan does not endorse piracy. This feature will be similar to the image browser download feature added in this v1.21 update.)
 
 ## Built-in Image Browser
 
 In the _super rare_ event 😜 Nostlan doesn't ✨ auto-magically ✨ find high quality images for one of your games, this feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing!
 
-All it takes is three steps. 😮 First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
+All it takes is three steps. First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
 
 For now the image must be actually clicked on for Nostlan to work its magic, not swiped into view using the arrow keys. Also note that game box images take priority over cover images when the game boxes are rendered. The fact that a web browser can be run inside Nostlan like this is possible because Nostlan is an Electron ⚛️ app. Electron is built on top of Chromium, a web browser. I thought I might as well take advantage of it with features like this one which are not available on any other game launcher!
 
@@ -44,6 +40,7 @@ Thanks to the Nostlan community's feedback and issue reporting on [Discord](http
 - the default emulator for ds is now melonDS
 - app builds are now available for new Apple ARM chip Macs (not tested)
 - consolidation of user preferences files
+- update to the Nintendo Switch game database
 
 ## Premium Features
 
