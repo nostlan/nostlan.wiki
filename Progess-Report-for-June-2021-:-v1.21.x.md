@@ -13,17 +13,17 @@ Over the past few months some major milestones have been achieved towards the re
 
 ## Built-in Image Browser
 
-In the _super rare_ event 😜 Nostlan doesn't ✨ auto-magically ✨ find high quality images for one of your games, this feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing!
+If Nostlan doesn't ✨ auto-magically ✨ find high quality images for one of your games, this feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing!
 
 All it takes is three steps. First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
 
-For now the image must be actually clicked on for Nostlan to work its magic, not swiped into view using the arrow keys. Also note that game box images take priority over cover images when the game boxes are rendered. The fact that a web browser can be run inside Nostlan like this is possible because Nostlan is an Electron ⚛️ app. Electron is built on top of Chromium, a web browser. I thought I might as well take advantage of it with features like this one which are not available on any other game launcher!
+For now the image must be actually clicked on for Nostlan to work its magic, not swiped into view using the arrow keys. Also note that game box images take priority over cover images when the game boxes are rendered. The fact that a web browser can be run inside Nostlan is possible because Nostlan is an Electron ⚛️ app. Electron is built on top of Chromium, a web browser. I thought I might as well take advantage of it with features like this one which are not available on any other game launcher!
 
 To open the game's image folder, press the button labelled `ImgDir` (Image directory) on the edit menu.
 
 ## Label Maker
 
-Users can now manually identify any mis-identified or unidentified games by selecting the game box and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases. When a suggestion is selected Nostlan will update your games library database file and will try to download images for that game.
+Users can now manually identify any mis-identified or unidentified games by selecting the game box and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases. When a suggestion is selected, Nostlan will update your games library database file and will try to download images for that game.
 
 ## Open Box Menus Completed
 
@@ -31,20 +31,21 @@ This update adds open box menus I made for the Nintendo 3DS and PS3. Now every s
 
 ## Translations
 
-Nostlan's menus have been translated to three new languages! Big shoutout to [elBandoler](https://github.com/elBandoler) for their Spanish and Hebrew translation and [TotorRuns aka HP ⚡ kosarials](https://github.com/TotorRuns) for their German translation.
+Nostlan's menus have been translated to three new languages! Huge thanks to [elBandoler](https://github.com/elBandoler) for their Spanish and Hebrew translation and [TotorRuns aka HP ⚡ kosarials](https://github.com/TotorRuns) for their German translation. 🥳
 
 ## Changelog
 
-Thanks to the Nostlan community's feedback and issue reporting on [Discord](https://discord.gg/cT2yNC6) and Github, many fixes and improvements to Nostlan have been made since January.
+Thanks to the Nostlan community's feedback and issue reporting on [Discord](https://discord.gg/cT2yNC6) and Github, many fixes and improvements to Nostlan have been made since January. 👍
 
 - mouse navigation improved, you can now click outside of a menu to go back
-- support for changes made to MAME
+- support for changes made to MAME that had broke Nostlan support
 - support for Xenia's new command line args
 - the default emulator for switch is now Ryujinx
 - the default emulator for ds is now melonDS
 - app builds are now available for new Apple ARM chip Macs (not tested)
 - consolidation of user preferences files
-- update to the Nintendo Switch game database
+- single direction scroll on the game library menu is now the default
+- [v1.21.2] updated Nostlan's Nintendo Switch game database
 
 ## Premium Features
 
