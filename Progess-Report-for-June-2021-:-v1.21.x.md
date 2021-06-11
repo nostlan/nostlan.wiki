@@ -7,9 +7,9 @@ Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gm
 Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. Being a [Patreon](https://www.patreon.com/nostlan) member not only gives you access to [premium features](#premium-features) but also supports the development of additional features that will be available to everyone! 🚀
 
 - [x] [v1.15] users can install emulator apps from within Nostlan using the automated install feature
-- [ ] If Nostlan gets 10 Patreon supporters there will be an update to Nostlan that will enable ***faster*** batch image ***downloads*** that will run in parallel instead of downloading images one at a time. Free tier users will get a 2x increase, patreon member's speed will be 8x or more.
-- [ ] If Nostlan gets 25 Patreon supporters, users will be able to ***drag and drop*** games to import them into their game libraries.
-- [ ] If Nostlan gets 40 Patreon supporters, users will be able to ***use Nostlan to download games*** from the internet directly into your game libraries. (Nostlan will never store any links to download game roms. Nostlan does not endorse piracy. This feature will be similar to the image browser download feature added in this v1.21 update.)
+- [ ] If Nostlan gets **10** Patreon supporters there will be an update to Nostlan that will enable ***faster*** batch image ***downloads*** that will run in parallel instead of downloading images one at a time. Free tier users will get a 2x increase, patreon member's speed will be 8x or more.
+- [ ] If Nostlan gets **25** Patreon supporters, users will be able to ***drag and drop*** games to import them into their game libraries.
+- [ ] If Nostlan gets **40** Patreon supporters, users will be able to ***use Nostlan to download games*** from the internet directly into your game libraries. (Nostlan will never store any links to download game roms. Nostlan does not endorse piracy. This feature will be similar to the image browser download feature added in this v1.21 update.)
 
 ## Built-in Image Browser
 
@@ -28,6 +28,10 @@ Users can now manually identify any mis-identified or unidentified games by sele
 ## Open Box Menus Completed
 
 This update adds open box menus I made for the Nintendo 3DS and PS3. Now every supported system in Nostlan now has an [open box menu](https://github.com/quinton-ashley/nostlan-img)! Also the open box menu is now preloaded during the game library loading sequence, so there is way less loading delay when opening game boxes.
+
+## Translations
+
+Nostlan's menus have been translated to three new languages! Big shoutout to [elBandoler](https://github.com/elBandoler) for their Spanish and Hebrew translation and [TotorRuns aka HP ⚡ kosarials](https://github.com/TotorRuns) for their German translation.
 
 ## Changelog
 
