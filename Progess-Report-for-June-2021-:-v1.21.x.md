@@ -4,11 +4,18 @@ Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gm
 
 ## Label Maker
 
-Users can now manually identify any mis-identified or unidentified games by selecting the game box and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases. When a suggestion is selected, Nostlan will update your games library database file and will try to download images for that game.
+This update adds *aesthetic* hand written labels to games without cover or box images. I've also added a new feature that enables users to manually identify any misidentified or unidentified games. Select a game box, go to the edit menu, click on the title label, and starting editing it. You'll start seeing autocomplete suggestions from Nostlan's game database. When you click on a suggestion, Nostlan will try to auto-download images for that game. [Watch this super quick demo video to see it in action!](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/unidentified.mov)
+
+| unidentified game | searching for images | success! |
+| --- | --- | --- |
+|![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/editSelect_unidentified.jpg) | ![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/editSelect_searching.jpg) | ![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/editSelect_success.jpg) |
+| Red game ID label says "\_UNIDENTIFIED_WIIU\_" because the game was not identified by Nostlan. | After I identify the game, the ID label turns blue and shows the game ID. Nostlan tries to find images for it. | Success! Cover and disc art was found by Nostlan! |
+
+Note that some games are indeed unidentifiable, not found in Nostlan's database, such as mods/hacks and obscure titles. However, you should always try to identify games before adding images to them using the image browser since Nostlan might be able to find images automatically for you.
 
 ## Built-in Image Browser
 
-If Nostlan doesn't ✨ auto-magically ✨ find high quality images for one of your games, this feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing!
+If Nostlan couldn't ✨ auto-magically ✨ find high quality images for one of your games, the image browser feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing!
 
 All it takes is three steps. First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
 
@@ -19,6 +26,8 @@ To open the game's image folder, press the button labelled `ImgDir` (Image direc
 ## Open Box Menus Completed
 
 This update adds open box menus I made for the Nintendo 3DS and PS3. Now every supported system in Nostlan now has an [open box menu](https://github.com/quinton-ashley/nostlan-img)! Also the open box menu is now preloaded during the game library loading sequence, so there is way less loading delay when opening game boxes.
+
+![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/openBoxMenu_n3ds.jpg)
 
 ## Translations
 
@@ -44,8 +53,8 @@ Over the past few months some major milestones have been achieved towards the re
 
 - [x] [v1.15] users can install emulator apps from within Nostlan using the automated install feature
 - [ ] If Nostlan gets **10** Patreon supporters there will be an update to Nostlan that will enable ***faster*** batch image ***downloads*** that will run in parallel instead of downloading images one at a time. Free tier users will get a 2x increase, patreon member's speed will be 8x or more.
-- [ ] If Nostlan gets **15** Patreon supporters, custom PC game support will be added.
-- [ ] If Nostlan gets **20** Patreon supporters, N64 support will be added.
+- [ ] If Nostlan gets **15** Patreon supporters, ***custom PC game support*** will be added.
+- [ ] If Nostlan gets **20** Patreon supporters, ***N64 support*** will be added.
 - [ ] If Nostlan gets **25** Patreon supporters, users will be able to ***drag and drop*** games to import them into their game libraries.
 - [ ] If Nostlan gets **40** Patreon supporters, users will be able to ***use Nostlan to download games*** from the internet directly into your game libraries. (Nostlan will never store any links to download game roms. Nostlan does not endorse piracy. This feature will be similar to the image browser download feature added in this v1.21 update.)
 
