@@ -15,7 +15,7 @@ Note that some games are indeed unidentifiable, not found in Nostlan's database,
 
 ## Built-in Image Browser
 
-If Nostlan couldn't ✨ auto-magically ✨ find high quality images for one of your games, the image browser feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing! [Check out this 20 second demo video to see how fast it is to use!](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/unidentified.mov)
+If Nostlan couldn't ✨ auto-magically ✨ find high quality images for one of your games, the image browser feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing! [Check out this 20 second demo video to see how fast it is to use!](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/imageBrowser.mov)
 
 All it takes is three steps. First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
 
