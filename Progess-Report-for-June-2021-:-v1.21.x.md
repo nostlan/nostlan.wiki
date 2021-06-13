@@ -2,14 +2,9 @@
 
 Join the [Discord](https://discord.gg/cT2yNC6) or contact me by email <qashto@gmail.com>. This update log covers changes made for v1.21x. [Unfamiliar with Nostlan?](https://github.com/quinton-ashley/nostlan/blob/master/README.md)
 
-## Roadmap to Nostlan v2.0 <a href="https://github.com/quinton-ashley/nostlan/releases"><img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon-sm.png" width=24px height=24px></a>
+## Label Maker
 
-Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. Being a [Patreon](https://www.patreon.com/nostlan) member not only gives you access to [premium features](#premium-features) but also supports the development of additional features that will be available to everyone! 🚀
-
-- [x] [v1.15] users can install emulator apps from within Nostlan using the automated install feature
-- [ ] If Nostlan gets **10** Patreon supporters there will be an update to Nostlan that will enable ***faster*** batch image ***downloads*** that will run in parallel instead of downloading images one at a time. Free tier users will get a 2x increase, patreon member's speed will be 8x or more.
-- [ ] If Nostlan gets **25** Patreon supporters, users will be able to ***drag and drop*** games to import them into their game libraries.
-- [ ] If Nostlan gets **40** Patreon supporters, users will be able to ***use Nostlan to download games*** from the internet directly into your game libraries. (Nostlan will never store any links to download game roms. Nostlan does not endorse piracy. This feature will be similar to the image browser download feature added in this v1.21 update.)
+Users can now manually identify any mis-identified or unidentified games by selecting the game box and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases. When a suggestion is selected, Nostlan will update your games library database file and will try to download images for that game.
 
 ## Built-in Image Browser
 
@@ -20,10 +15,6 @@ All it takes is three steps. First select the type of image you want to download
 For now the image must be actually clicked on for Nostlan to work its magic, not swiped into view using the arrow keys. Also note that game box images take priority over cover images when the game boxes are rendered. The fact that a web browser can be run inside Nostlan is possible because Nostlan is an Electron ⚛️ app. Electron is built on top of Chromium, a web browser. I thought I might as well take advantage of it with features like this one which are not available on any other game launcher!
 
 To open the game's image folder, press the button labelled `ImgDir` (Image directory) on the edit menu.
-
-## Label Maker
-
-Users can now manually identify any mis-identified or unidentified games by selecting the game box and going to the edit menu. The user will then be able to edit handwritten labels on the game. The labels have autocomplete suggestions from Nostlan's game databases. When a suggestion is selected, Nostlan will update your games library database file and will try to download images for that game.
 
 ## Open Box Menus Completed
 
@@ -46,6 +37,17 @@ Thanks to the Nostlan community's feedback and issue reporting on [Discord](http
 - consolidation of user preferences files
 - single direction scroll on the game library menu is now the default
 - [v1.21.2] updated Nostlan's Nintendo Switch game database
+
+## Roadmap to Nostlan v2.0 <a href="https://github.com/quinton-ashley/nostlan/releases"><img src="https://raw.githubusercontent.com/quinton-ashley/nostlan/master/views/img/icon-sm.png" width=24px height=24px></a>
+
+Over the past few months some major milestones have been achieved towards the release of Nostlan version 2.0. Being a [Patreon](https://www.patreon.com/nostlan) member not only gives you access to [premium features](#premium-features) but also supports the development of additional features that will be available to everyone! 🚀
+
+- [x] [v1.15] users can install emulator apps from within Nostlan using the automated install feature
+- [ ] If Nostlan gets **10** Patreon supporters there will be an update to Nostlan that will enable ***faster*** batch image ***downloads*** that will run in parallel instead of downloading images one at a time. Free tier users will get a 2x increase, patreon member's speed will be 8x or more.
+- [ ] If Nostlan gets **15** Patreon supporters, custom PC game support will be added.
+- [ ] If Nostlan gets **20** Patreon supporters, N64 support will be added.
+- [ ] If Nostlan gets **25** Patreon supporters, users will be able to ***drag and drop*** games to import them into their game libraries.
+- [ ] If Nostlan gets **40** Patreon supporters, users will be able to ***use Nostlan to download games*** from the internet directly into your game libraries. (Nostlan will never store any links to download game roms. Nostlan does not endorse piracy. This feature will be similar to the image browser download feature added in this v1.21 update.)
 
 ## Premium Features
 
