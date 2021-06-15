@@ -78,3 +78,5 @@ Even though I decided to make this project open source and FREE to use, it still
 - support for more [javascript based emulators](https://www.cambus.net/emulators-written-in-javascript/) in Nostlan
 - an extension protocol that will let users add support for other system's game libraries and emulators
 - support for the Xbox 360 arcade game library
+
+[Development project board](https://github.com/quinton-ashley/nostlan/projects/1)
