@@ -1,6 +1,6 @@
 ## Credits
 
-Obviously, Nostlan wouldn't exist without the developers of all the emulators it acts as a frontend for. Please support the development of the emulators you use!
+Obviously, Nostlan wouldn't exist without the developers of all the emulators it acts as a launcher/frontend for. Please support the development of the emulators you use!
 
 ### Game Databases
 
@@ -43,6 +43,10 @@ These sites are incredible resources thanks to all the people that created them 
 As of yet, all themes were made by me (quinton-ashley/qashto)
 
 [CSS PlayStation button icons were adapted from a CodePen by Hugo Giraudel](https://codepen.io/HugoGiraudel/pen/iJphI)
+
+### Textures
+
+[plastic from cadnav](http://www.cadnav.com)
 
 ### Loading Sequences
 
