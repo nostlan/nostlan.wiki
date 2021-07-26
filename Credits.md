@@ -24,7 +24,7 @@ Most PS2 and GBA game artwork is downloaded from [The Cover Project](http://www.
 
 Archival quality images of arcade game flyers for MAME are downloaded from [FlyerFever](https://www.flyerfever.com/) these images are hosted by [Tumblr](https://www.tumblr.com/). MAME arcade cabinet artwork is downloaded from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
 
-These sites are incredible resources thanks to all the people that created them and submit game art to them.
+These sites are incredible resources. Huge thanks to all the people that created and/or contribute to them.
 
 ### Template Cover Art
 
@@ -69,6 +69,8 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 [SNES Loading Intro by Servin Nissen](https://codepen.io/servinnissen/pen/ogxjdK)
 
 [NES Loading Intro by Vincent Durand](https://codepen.io/onediv/pen/AsDev)
+
+[N64 rotating logo by Afonso Pacifer updated by me (quinton-ashley/qashto)](https://codepen.io/afonsopacifer/pen/ObMeXB)
 
 ### Fonts
 
