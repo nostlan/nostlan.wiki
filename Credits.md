@@ -75,10 +75,10 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 ### Fonts
 
 #### Hand written label fonts
-[TrashHand](https://www.dafont.com/trashhand.font)
-[Edo sz](https://www.dafont.com/edo-sz.font)
-[fawn script](https://www.dafont.com/fawn-script.font)
-[Gemelli](https://www.dafont.com/gemelli.font)
+[TrashHand](https://www.dafont.com/trashhand.font), 
+[Edo sz](https://www.dafont.com/edo-sz.font), 
+[fawn script](https://www.dafont.com/fawn-script.font), 
+[Gemelli](https://www.dafont.com/gemelli.font), 
 [maxine](https://www.dafont.com/maxine-script.font)
 
 #### Systems
