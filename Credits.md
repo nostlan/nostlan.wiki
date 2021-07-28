@@ -74,12 +74,14 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 
 ### Fonts
 
+#### Hand written label fonts
 [TrashHand](https://www.dafont.com/trashhand.font)
 [Edo sz](https://www.dafont.com/edo-sz.font)
 [fawn script](https://www.dafont.com/fawn-script.font)
 [Gemelli](https://www.dafont.com/gemelli.font)
 [maxine](https://www.dafont.com/maxine-script.font)
 
+#### Systems
 [nintender](http://www.fontspace.com/lyric-type/nintender)  
 [Gamecuben](https://www.dafont.com/gamecube.font)  
 [Continum](https://fontmeme.com/fonts/continuum-font/)  
@@ -87,3 +89,6 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 [DS_BIOS](https://www.dafont.com/nintendo-ds-bios.font)  
 [Early_Gameboy](https://www.dafont.com/early-gameboy.font)
 [Code Caption](https://fonts.google.com/specimen/Coda+Caption)
+[aBigDeal](https://www.dafont.com/a-big-deal.font)
+[Need Every Sound](https://www.fontspace.com/need-every-sound-font-f29917)
+[XBOX Original](https://www.fontspace.com/xbox-original-font-f53702)
