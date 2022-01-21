@@ -4,20 +4,32 @@ Nostlan can identify most games automatically by scanning your game library. If 
 
 ## Manually Identifying Games
 
-If Nostlan has trouble matching by game file name, take a look at `emu/{sys}/{sys}GameLibScanLog.txt`, the game identification log text file. Use this file to find out which game files are unidentifiable and which games matched incorrectly. You can look at the database files Nostlan uses on this Github repo, they're in the [db folder](https://github.com/quinton-ashley/nostlan/tree/master/db). Use "command+f" to search for a game in a database. Give these files the proper game title or game ID and Nostlan will be able to find matches in its game databases. I will implement an easier way to do this through Nostlan's UI in the future.
+Unidentified games or games without cover art will show up in your game library in the default game case with hand written labels on it. To manually identify any misidentified or unidentified games, first, select a game box, go to the edit menu, click on the title label, and then start typing. You'll see autocomplete suggestions from Nostlan's game databases. When you click on a suggestion, Nostlan will try to auto-download images for that game. [Watch this super quick demo video to see it in action!](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/unidentified.mov)
 
-    file:   Donkey Kong Country Tropical Freeze [ARKE01]
-    match:  Donkey Kong Country: Tropical Freeze
+| unidentified game | searching for images | success! |
+| --- | --- | --- |
+|![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/editSelect_unidentified.jpg) | ![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/editSelect_searching.jpg) | ![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/editSelect_success.jpg) |
+| If a game is not identified by Nostlan, the game ID label says "UNIDENTIFIED". | After I identify the game, the ID label turns blue and shows the game ID. Nostlan tries to find images for it. | Success! Cover and disc art was found by Nostlan! |
+
+Note that some games are indeed unidentifiable, aka not found in Nostlan's database, such as mods/hacks and obscure titles. However, you should always try to identify games before adding images to them using the image browser since Nostlan might be able to find images automatically for you.
+
+## Built-in Image Browser
+
+If Nostlan couldn't ✨ auto-magically ✨ find high quality images for one of your games, the image browser feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing!
+
+### [Check out this 24 second demo video to see how fast it is to use!](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/imageBrowser1.mov)
+
+First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
+
+For now the image must be actually clicked on for Nostlan to work its magic, not swiped into view using the arrow keys. Also note that game box images take priority over cover images when the game boxes are rendered. The fact that a web browser can be run inside Nostlan is possible because Nostlan is an Electron ⚛️ app. Electron is built on top of Chromium, a web browser. I thought I might as well take advantage of it with features like this one which are not available on any other game launcher!
+
+To open the game's image folder, press the nav button labelled `ImgDir` (Image directory) on the edit menu.
 
 If your game was matched correctly in the database but the cover art is wrong [email me](mailto:qashto@gmail.com) and let me know!
 
 ### Missing Cover Art
 
 Nostlan should be able to get nearly all of your game images. If Nostlan can't find images for a game you can put cover art in the game's image folder.  Simply open the game box and click on the game media and you'll see the option `ImgDir` come up on the nav, click this to easily open the game's image folder `emu/{sys}/images/{game id}`.  Use these [image names](https://github.com/quinton-ashley/nostlan/wiki/Image-Names-to-use-for-Game-Art).
-
-## Coming soon
-
-In the future I will implement an easier way to add game art that would allow users to search for images right within Nostlan and add those images without having to use their web browser, download an image, rename it, and move it to the game's image folder.
 
 ## How does Nostlan auto-identify games?
 
