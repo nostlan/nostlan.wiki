@@ -1,19 +1,28 @@
 This extensions protocol is NOT implemented yet.
 
-The emu object has the following properties:
+## System object
 
-- `name` the official full name of the emulator that can have capital letters and spaces
-- `sys` the system id, should be all lowercase with no spaces
-- `site`
-- `patreon`
-- `gamesDir`
-- `imagesDir`
-- `jsEmu`
-- `latestVersion`
-- `dev`
-- `mute`
-- `volume`
-- `keyboard`
+- `name` the short name for the system
+- `fullName` the full name for the system
+- `emus` array of emu ids of emulator that can play games made for this system
+- `mediaType` can be 'disc', `pcb' (printed circuit board), or 'cart' (cartridge)
+- `gameExts` array of file type extensions commonly used for games made for this system
+- `gameFolders` boolean for whether games for this system are typically stored in folders
+
+## Emulator object
+
+- `name` the official full name of the emulator, can have capital letters and spaces
+- `sys` the system id of the system this emulator is associated with
+- `site` the official website for the app
+- `patreon` the app developer's Patreon page
+- `gamesDir` the default games folder (if the emulator has one) relative to the folder the app is in
+- `imagesDir` the default image folder (if the emulator has one) relative to the folder the app is in
+- `jsEmu` a boolean signifying if the emulator is a jsEmu (false by default)
+- `latestVersion` the latest version number of the app
+- `dev` a boolean for running the app in developer mode or not (if possible) (false by default)
+- `mute` a boolean for whether the app should run with sound or not (if possible) (false by default)
+- `volume` a number 0-100 representing the emulated sound output volume
+- `keyboard` custom key mappings (more info will be added soon)
 
 The following properties of emu objects must be objects with OS property names: 'linux', 'mac', or 'win'
 
