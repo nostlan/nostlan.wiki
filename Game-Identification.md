@@ -9,7 +9,7 @@ Unidentified games or games without cover art will show up in your game library 
 | unidentified game | searching for images | success! |
 | --- | --- | --- |
 |![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/editSelect_unidentified.jpg) | ![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/editSelect_searching.jpg) | ![](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/editSelect_success.jpg) |
-| If a game is not identified by Nostlan, the game ID label says "UNIDENTIFIED". | After I identify the game, the ID label turns blue and shows the game ID. Nostlan tries to find images for it. | Success! Cover and disc art was found by Nostlan! |
+| If a game is not identified by Nostlan, the game ID label says "UNIDENTIFIED". | After identifying the game, the ID label will turn blue and show the game ID. Nostlan will try to find cover art images. | Success! Cover and disc art was found by Nostlan! |
 
 Note that some games are indeed unidentifiable, aka not found in Nostlan's database, such as mods/hacks and obscure titles. However, you should always try to identify games before adding images to them using the image browser since Nostlan might be able to find images automatically for you.
 
