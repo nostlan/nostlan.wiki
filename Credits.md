@@ -10,7 +10,7 @@ ps1, ps2:
 [psxdatacenter.com](http://psxdatacenter.com)  
 xbox360:
 [gamesdatabase.org](https://www.gamesdatabase.org/xbox_360_games_list_with_title_ids)  
-snes, n64, psp: [datomatic](https://datomatic.no-intro.org)
+snes, n64, psp: [datomatic](https://datomatic.no-intro.org)  
 xbox: [xemu database](https://docs.google.com/spreadsheets/d/1e33LTPD6TCuLqszv6orQzzlkHRFuSnIlk-OQWn5M2y8/edit#gid=347627117)
 
 ### Game Artwork
@@ -38,12 +38,12 @@ This art can be found in the [nostlan-img repository](https://github.com/quinton
 - Xbox 360 template by georgiajedward via deviantart
 
 [DVD backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
-[SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)
+[SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)  
 [Xbox template](https://vgboxart.com/resource/1395/xbox-template/)
 
 ### Textures
 
-[plastic from cadnav](http://www.cadnav.com)
+[plastic from cadnav](http://www.cadnav.com)  
 [stickers from blkmarket](https://beta.blkmarket.co/product/stickers-zip/)
 
 ### Themes
@@ -76,9 +76,9 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 
 [N64 rotating logo by Afonso Pacifer updated by me (quinton-ashley/qashto)](https://codepen.io/afonsopacifer/pen/ObMeXB)
 
-[Xbox loading blob by Aaron Iker](https://codepen.io/aaroniker/pen/YoqNRB)
-[Xbox loading sphere wireframe](https://codepen.io/ykob/pen/EjmMvW)
-[Xbox loading camera movement](https://www.generacodice.com/en/articolo/4571291/rotating-camera-around-the-x-axis-three-js)
+[Xbox loading blob by Aaron Iker](https://codepen.io/aaroniker/pen/YoqNRB)  
+[Xbox loading sphere wireframe](https://codepen.io/ykob/pen/EjmMvW)  
+[Xbox loading camera movement](https://www.generacodice.com/en/articolo/4571291/rotating-camera-around-the-x-axis-three-js)  
 [Xbox loading combination by qashto](https://codepen.io/qashto/pen/QWOGwYR?editors=0010)
 
 ### Fonts
