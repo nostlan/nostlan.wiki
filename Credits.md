@@ -1,6 +1,6 @@
 ## Credits
 
-Obviously, Nostlan wouldn't exist without the developers of all the emulators it acts as a launcher/frontend for. Please support the development of the emulators you use!
+Obviously, Nostlan wouldn't exist without the developers of all the emulators it acts as a launcher or frontend for. Please support the development of the emulators you use!
 
 ### Game Databases
 
@@ -11,6 +11,7 @@ ps1, ps2:
 xbox360:
 [gamesdatabase.org](https://www.gamesdatabase.org/xbox_360_games_list_with_title_ids)  
 snes, n64, psp: [datomatic](https://datomatic.no-intro.org)
+xbox: [xemu database](https://docs.google.com/spreadsheets/d/1e33LTPD6TCuLqszv6orQzzlkHRFuSnIlk-OQWn5M2y8/edit#gid=347627117)
 
 ### Game Artwork
 
@@ -22,11 +23,13 @@ Covers, boxes, and discs/carts for Wii/Gamecube, DS, Wii U, 3DS, Switch, and Pla
 
 Most PS2 and GBA game artwork is downloaded from [The Cover Project](http://www.thecoverproject.net/) and [gamefaqs](https://gamefaqs.gamespot.com).
 
-Archival quality images of arcade game flyers for MAME are downloaded from [FlyerFever](https://www.flyerfever.com/) these images are hosted by [Tumblr](https://www.tumblr.com/). MAME arcade cabinet artwork is downloaded from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
+Super high quality images of arcade game flyers for MAME are downloaded from [FlyerFever](https://www.flyerfever.com/) these images are hosted by [Tumblr](https://www.tumblr.com/). MAME arcade cabinet artwork is downloaded from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
 
 These sites are incredible resources. Huge thanks to all the people that created and/or contribute to them.
 
-### Template Cover Art
+### Template Game Box Graphic Design
+
+This art can be found in the [nostlan-img repository](https://github.com/quinton-ashley/nostlan-img)  
 
 - Gamecube, Wii, and Wii U templates by etschannel via deviantart
 - Switch template by ponces245 via deviantart
@@ -34,19 +37,20 @@ These sites are incredible resources. Huge thanks to all the people that created
 - 3DS template by omegaaaronyt via deviantart
 - Xbox 360 template by georgiajedward via deviantart
 
-[nostlan-img repository](https://github.com/quinton-ashley/nostlan-img)  
-[dvd backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
-[snes cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)
+[DVD backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
+[SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)
+[Xbox template](https://vgboxart.com/resource/1395/xbox-template/)
+
+### Textures
+
+[plastic from cadnav](http://www.cadnav.com)
+[stickers from blkmarket](https://beta.blkmarket.co/product/stickers-zip/)
 
 ### Themes
 
 As of yet, all themes were made by me (quinton-ashley/qashto)
 
 [CSS PlayStation button icons were adapted from a CodePen by Hugo Giraudel](https://codepen.io/HugoGiraudel/pen/iJphI)
-
-### Textures
-
-[plastic from cadnav](http://www.cadnav.com)
 
 ### Loading Sequences
 
@@ -58,7 +62,7 @@ As of yet, all themes were made by me (quinton-ashley/qashto)
 
 [Wii U Gamepad SVG by Tokyoship from Wikimedia Commons : Creative Commons Attribution 3.0 Unported](https://en.wikipedia.org/wiki/File:Wii_U_controller_illustration.svg)
 
-3DS SVG image trace by me (quinton-ashley/qashto)
+3DS SVG image trace by qashto
 
 [Xbox 360 Loading Intro by Girish Sharma](https://codepen.io/grssam/pen/dLbcv)
 
@@ -71,6 +75,11 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 [NES Loading Intro by Vincent Durand](https://codepen.io/onediv/pen/AsDev)
 
 [N64 rotating logo by Afonso Pacifer updated by me (quinton-ashley/qashto)](https://codepen.io/afonsopacifer/pen/ObMeXB)
+
+[Xbox loading blob by Aaron Iker](https://codepen.io/aaroniker/pen/YoqNRB)
+[Xbox loading sphere wireframe](https://codepen.io/ykob/pen/EjmMvW)
+[Xbox loading camera movement](https://www.generacodice.com/en/articolo/4571291/rotating-camera-around-the-x-axis-three-js)
+[Xbox loading combination by qashto](https://codepen.io/qashto/pen/QWOGwYR?editors=0010)
 
 ### Fonts
 
