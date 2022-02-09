@@ -17,13 +17,15 @@ xbox: [xemu database](https://docs.google.com/spreadsheets/d/1e33LTPD6TCuLqszv6o
 
 Nostlan downloads publicly available images under Fair Use.
 
-High quality box scans of popular games for many systems are downloaded from [Andy Decarli's image database](http://andydecarli.com/Video%20Games/Collection).
+The highest quality covers are sourced from [The Cover Project](http://www.thecoverproject.net/)! Huge thanks to them! The SNES boxes are especially excellent.
 
-Covers, boxes, and discs/carts for Wii/Gamecube, DS, Wii U, 3DS, Switch, and PlayStation 3 are downloaded from [gametdb](https://www.gametdb.com/).
+Variably high to fair quality box scans of popular games for many systems are downloaded from [Andy Decarli's image database](http://andydecarli.com/Video%20Games/Collection).
 
-Most PS2 and GBA game artwork is downloaded from [The Cover Project](http://www.thecoverproject.net/) and [gamefaqs](https://gamefaqs.gamespot.com).
+Very nice covers, boxes, and discs/carts for Wii/Gamecube, DS, Wii U, 3DS, Switch, and PlayStation 3 are downloaded from [gametdb](https://www.gametdb.com/).
 
 Super high quality images of arcade game flyers for MAME are downloaded from [FlyerFever](https://www.flyerfever.com/) these images are hosted by [Tumblr](https://www.tumblr.com/). MAME arcade cabinet artwork is downloaded from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
+
+Good quality covers from [gamefaqs](https://gamefaqs.gamespot.com) are used to supplement any lack of coverage from other sites.
 
 These sites are incredible resources. Huge thanks to all the people that created and/or contribute to them.
 
@@ -36,10 +38,9 @@ This art can be found in the [nostlan-img repository](https://github.com/quinton
 - PS3 template by the_prototype92 via deviantart
 - 3DS template by omegaaaronyt via deviantart
 - Xbox 360 template by georgiajedward via deviantart
-
-[DVD backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
-[SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)  
-[Xbox template](https://vgboxart.com/resource/1395/xbox-template/)
+- [DVD backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
+- [SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)  
+- [Xbox template](https://vgboxart.com/resource/1395/xbox-template/)
 
 ### Textures
 
@@ -84,13 +85,15 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 ### Fonts
 
 #### Hand written label fonts
+
 [TrashHand](https://www.dafont.com/trashhand.font), 
 [Edo sz](https://www.dafont.com/edo-sz.font), 
 [fawn script](https://www.dafont.com/fawn-script.font), 
 [Gemelli](https://www.dafont.com/gemelli.font), 
 [maxine](https://www.dafont.com/maxine-script.font)
 
-#### Systems
+#### System fonts
+
 [nintender](http://www.fontspace.com/lyric-type/nintender), 
 [Gamecuben](https://www.dafont.com/gamecube.font), 
 [Continum](https://fontmeme.com/fonts/continuum-font/), 
