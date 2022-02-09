@@ -17,7 +17,7 @@ xbox: [xemu database](https://docs.google.com/spreadsheets/d/1e33LTPD6TCuLqszv6o
 
 Nostlan downloads publicly available images under Fair Use.
 
-The highest quality covers are sourced from [The Cover Project](http://www.thecoverproject.net/)! Huge thanks to them! The SNES boxes are especially excellent.
+The highest quality covers are sourced from [The Cover Project](http://www.thecoverproject.net/)! The SNES boxes are especially excellent.
 
 Variably high to fair quality box scans of popular games for many systems are downloaded from [Andy Decarli's image database](http://andydecarli.com/Video%20Games/Collection).
 
