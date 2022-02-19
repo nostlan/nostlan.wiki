@@ -41,6 +41,7 @@ This art can be found in the [nostlan-img repository](https://github.com/quinton
 - [DVD backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
 - [SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)  
 - [Xbox template](https://vgboxart.com/resource/1395/xbox-template/)
+- []()
 
 ### Textures
 
@@ -80,7 +81,9 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 [Xbox loading blob by Aaron Iker](https://codepen.io/aaroniker/pen/YoqNRB)  
 [Xbox loading sphere wireframe](https://codepen.io/ykob/pen/EjmMvW)  
 [Xbox loading camera movement](https://www.generacodice.com/en/articolo/4571291/rotating-camera-around-the-x-axis-three-js)  
-[Xbox loading combination by qashto](https://codepen.io/qashto/pen/QWOGwYR?editors=0010)
+[Xbox loading combination by qashto](https://codepen.io/qashto/pen/QWOGwYR?editors=0010)  
+
+[SEGA Genesis loader by Manz](https://codepen.io/manz/pen/mdqeXoB)
 
 ### Fonts
 
@@ -104,3 +107,4 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 [aBigDeal](https://www.dafont.com/a-big-deal.font), 
 [Need Every Sound](https://www.fontspace.com/need-every-sound-font-f29917), 
 [XBOX Original](https://www.fontspace.com/xbox-original-font-f53702)  
+[NiseGenesis](http://www.fontineed.com/font/NiseGenesis)
