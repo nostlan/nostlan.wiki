@@ -41,7 +41,7 @@ This art can be found in the [nostlan-img repository](https://github.com/quinton
 - [DVD backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
 - [SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)  
 - [Xbox template](https://vgboxart.com/resource/1395/xbox-template/)
-- []()
+- [SEGA Genesis template](https://duckduckgo.com/?t=ffab&q=sega+template+cover&iax=images&ia=images&pn=3&iai=https%3A%2F%2Fstorage.googleapis.com%2Fimages.dustcoveredgames.com%2FeBay%2Fimages%2Ftemplates%2FGenesis-UGC-Template---BadChad-Style-4.jpg)
 
 ### Textures
 
