@@ -34,6 +34,3 @@ To add or update existing game databases, make a PR or email me <mailto:qashto@g
 - `version` the semantic version of the pack
 - `rate` the pack's rating 1-10
 - `patron` donation link(s) to the author(s) of pack
-
-## Related Topics:
-- Copyright, Trademark, and Licensing Info
