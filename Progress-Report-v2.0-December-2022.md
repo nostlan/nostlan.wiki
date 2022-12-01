@@ -1,8 +1,21 @@
-## 'Tis the season! Nostlan v2.0 is here! 🎁
+## 'Tis the season, Nostlan v2.0 is here! 🎁
 
-<img src="https://quinton-ashley.github.io/nostlan-screenshots/nostlan_ad.png">
+<img src="https://quinton-ashley.github.io/nostlan-screenshots/nostlan_ad_banner.png">
 
-For the past year I've been super focused on my job as a Computer Science teacher. I created a major update to [p5play](https://p5play.org), a 2D game engine made for CS educators and students. But with the release of Cemu and Ryujinx for macOS I decided it was about time to try working on Nostlan again!
+## What's new in version 2?
+
+Nostlan has come a long way since v1 was released 3 years ago.
+
++ 16 system categories
++ 28 themes
++ 24 supported emulators
++ 5 translations for the menus
+
+## Dev Log
+
+For the past year I've been super focused on my job as a Computer Science teacher. I created a major update to [p5play](https://p5play.org), a 2D game engine made for CS educators and students.
+
+But with the release of Cemu and Ryujinx for macOS I decided it was about time to try working on Nostlan again!
 
 A year ago my development of Nostlan for macOS had become plagued with problems. Nostlan is an Electron based app and Apple code signing wasn't working at all. Without proper code signing Nostlan couldn't run on any Mac expect mine! I did a lot of research and tried my best but for a while I thought I would have to discontinue releasing macOS builds. I was so frustrated but I didn't want to disappoint Nostlan users. Six months ago I finally figured out a workaround: eliminating native dependencies. A bit of image processing speed was sacrificed for the app to work at all. Nowadays on macOS 13 the code signing process is a breeze with electron-builder. I'm so grateful to everyone in the Electron community that got that sorted. Electron development is still not as easy or fun as it once was but the new security features they've added are worth the growing pains.
 
