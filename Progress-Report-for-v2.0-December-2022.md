@@ -4,12 +4,15 @@
 
 ## What's new in version 2?
 
+_Lookin for more general info about Nostlan? Take a look at the readme page first!_
+
 Nostlan has come a long way since v1 was released 3 years ago.
 
 + 16 system categories
 + 28 themes
 + 24 supported emulators
-+ 5 translations for the menus
++ 5 translations for the menus, thank you translators!
++ 558 commits to the codebase?! I like saving my work 😅
 
 ## Dev Log
 
