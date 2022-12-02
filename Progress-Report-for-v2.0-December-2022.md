@@ -4,7 +4,7 @@
 
 ## What's new in version 2?
 
-_Lookin for more general info about Nostlan? Take a look at the readme page first!_
+_Lookin for more general info about Nostlan? [Take a look at the readme page first!](https://github.com/quinton-ashley/nostlan#readme)_
 
 Nostlan has come a long way since v1 was released 3 years ago.
 
