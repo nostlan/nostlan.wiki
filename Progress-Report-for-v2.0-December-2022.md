@@ -16,6 +16,12 @@ Nostlan has come a long way since v1 was released 3 years ago.
 + 5 translations for the menus, thank you translators!
 + 558 commits to the codebase?! I like saving my work 😅
 
+## Keyboard mapping
+
+![](https://raw.githubusercontent.com/quinton-ashley/nostlan/main/views/img/kb_layout.png)
+
+Since Nostlan's design is skeuomorphic I thought it'd be fun to have the default keyboard layout on like a printed manual page. In previous versions of Nostlan users would've either had to look at the config files or guess what keys to press when using the JS emulators lol, sorry about that.
+
 ## Dev Log
 
 For the past year I've been super focused on my job as a Computer Science teacher and didn't get the chance to work on Nostlan as much. I created a major update to [p5play](https://p5play.org), a 2D game engine made for CS educators and students.
