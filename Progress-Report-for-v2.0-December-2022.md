@@ -4,9 +4,9 @@
 <img src="https://quinton-ashley.github.io/nostlan-screenshots/nostlan_ad_banner.png">
 </a>
 
-## What's new in version 2?
-
 _Lookin for more general info about Nostlan? [Take a look at the readme page first!](https://github.com/quinton-ashley/nostlan#readme)_
+
+## What's new in version 2?
 
 Nostlan has come a long way since v1 was released 3 years ago.
 
