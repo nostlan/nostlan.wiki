@@ -16,7 +16,7 @@ Nostlan has come a long way since v1 was released 3 years ago.
 + 5 translations for the menus, thank you translators!
 + 558 commits to the codebase?! I like saving my work 😅
 
-## Keyboard mapping
+## Keyboard mapping for the JS emulator cores
 
 ![](https://raw.githubusercontent.com/quinton-ashley/nostlan/main/views/img/kb_layout.png)
 
