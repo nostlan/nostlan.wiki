@@ -52,6 +52,8 @@ But I also saw that the "core" approach, having multiple emulators in the same a
 
 I think perhaps my idea for Nostlan was a bit ahead of it's time, lucky for me since I've only been able to come close to realizing that idea after three years of work! For Mac users in particular there wasn't really a good reason to make the switch from OpenEmu to Nostlan. But now Nostlan supports a lot of the most popular retro systems and all the brand new current gen emulators. It could be Nostlan's time to shine! Even if Nostlan never gains the popularity I think it deserves, I'm happy with it. 😄
 
+PS If you're new to emulation and you try Ryujinx or Cemu for macOS now and it doesn't work for the game you want to play don't be too disappointed. I tried Kirby's Buffet and it didn't boot past the load screen on macOS, on Windows Ryujinx can play the game flawlessly. Ryujinx and Cemu both released macOS versions very recently and I'm sure that in a few months they will be greatly improved. As an M1 MacBook owner this is really exciting and I really appreciate those emulator devs.
+
 ## Future plans
 
 - drag and drop to add games to Nostlan
