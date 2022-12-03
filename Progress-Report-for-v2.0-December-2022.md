@@ -20,7 +20,7 @@ _Looking for more general info about Nostlan? [Take a look at the readme page fi
 
 ## Nostlan turns 3 years old 🍰
 
-When I first released Nostlan in 2018 it was called "Bottlenose", a name that everyone hated! 😭 At the time Bottlenose was a companion app for Dolphin but it quickly outgrew that purpose as I added more and more support for other systems and emulators. In October 2019, I picked out a new name for the app: Nostlan, a portmanteau of "Nostalgia launcher". This name was warmly received by Reddit user "spilk" who said that it "Sounds like a prescription nasal spray", to which someone else replied "Yeah unlike BOTTLENOSE". And the rest, as they say is history! Mostly a history of apologizing for new releases riddled with bugs. But that's all in the past right? right?? 😅
+When I first released Nostlan in 2018 it was called "Bottlenose", a name that everyone hated! At the time Bottlenose was a companion app for Dolphin but it quickly outgrew that purpose as I added more and more support for other systems and emulators. In October 2019, I picked out a new name for the app: Nostlan, a portmanteau of "Nostalgia launcher". This name was warmly received by Reddit user "spilk" who said that it "Sounds like a prescription nasal spray", to which someone else replied "Yeah unlike BOTTLENOSE". And the rest, as they say is history! Mostly a history of apologizing for new releases riddled with bugs. But that's all in the past right? right?? 😅
 
 Let's take a look at how much Nostlan has grown by the numbers:
 
@@ -28,7 +28,7 @@ Let's take a look at how much Nostlan has grown by the numbers:
 + 24 supported emulators
 + 28 themes
 + 5 translations for the menus, thank you translators!
-+ 558 commits to the codebase?! I like saving my work 😅
++ 558 commits to the codebase?! I like saving my work 💾 
 
 ## Keyboard mapping for the JS emulator cores
 
