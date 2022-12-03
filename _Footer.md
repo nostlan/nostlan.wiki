@@ -1,1 +1,1 @@
-Support Nostlan on [Patreon](https://www.patreon.com/nostlan)!
+Support Nostlan on [Patreon](https://www.patreon.com/nostlan) 🤝
