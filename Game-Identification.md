@@ -4,7 +4,7 @@ Nostlan can identify most games automatically by scanning your game library. If 
 
 ## Manually Identifying Games
 
-Unidentified games or games without cover art will show up in your game library in the default game case with hand written labels on it. To manually identify any misidentified or unidentified games, first, select a game box, go to the edit menu, click on the title label, and then start typing. You'll see autocomplete suggestions from Nostlan's game databases. When you click on a suggestion, Nostlan will try to auto-download images for that game. [Watch this super quick demo video to see it in action!](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/unidentified.mov)
+Unidentified games or games without cover art will show up in your game library in the default game case with hand written labels on it. To manually identify any misidentified or unidentified games, first, select a game box, go to the edit menu, click on the title label, and then start typing. You'll see autocomplete suggestions from Nostlan's game databases. When you click on a suggestion, Nostlan will try to auto-download images for that game. [Watch this super quick demo video to see it in action!](https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/main/unidentified.mov)
 
 | unidentified game | searching for images | success! |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Note that some games are indeed unidentifiable, aka not found in Nostlan's datab
 
 If Nostlan couldn't ✨ auto-magically ✨ find high quality images for one of your games, the image browser feature enables you to download images right within Nostlan using an in-app web browser. It's literally game changing!
 
-### [Check out this 24 second demo video to see how fast it is to use!](https://elasticbeanstalk-us-east-2-651921832906.s3.us-east-2.amazonaws.com/Nostlan/imageBrowser1.mov)
+### [Check out this 24 second demo video to see how fast it is to use!](https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/main/imageBrowser1.mov)
 
 First select the type of image you want to download (front of the cover, full cover, front of the box, disc, etc.) and Nostlan will do a search for it (on DuckDuckGo) using the game's title and image type you specified. You can also edit the search terms and do another search if necessary. When you find an image you like click on it and then click the download button. Nostlan will download the image right into game's image folder. 🤯 
 
