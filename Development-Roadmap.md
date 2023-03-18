@@ -6,12 +6,12 @@
 - [x] [v1.15] install emulators in Nostlan
 - [x] [v1.16] Built-in support for em-fceux, a javascript port of fceux an NES emulator
 - [x] [v1.18] rewrite contro-ui to support multiple controllers
-- [x] [1.20] Ryujinx cloud/backup save sync support
+- [x] [v1.20] Ryujinx cloud/backup save sync support
+- [x] [v2.0] added two player support in em-fceux
+- [x] [v2.0] Built-in support for the WASM based webretro mgba, a GameBoy Advance emulator
+- [x] [v2.0] Built-in support for the WASM based webretro genesis plus gx, a SEGA Genesis emulator
 
 - [ ] [IN_PROGRESS] create an extension protocol that will let users add support for other system's game libraries and emulators
-- [ ] [IN_PROGRESS] Built-in support for IodineGBA, a javascript GameBoy Advance emulator
-- [ ] Built-in support for jsSMS, a javascript Sega Master System emulator
-- [ ] [DELAYED] two player support in em-fceux (waiting on em-fceux developer tsone to add support for this)
 
 ### App UI
 
