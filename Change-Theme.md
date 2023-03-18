@@ -16,16 +16,16 @@ Nostlan has different themes for every system it supports. If you become a Patre
 
 ### 1. Open the Main Menu
 
-![](https://github.com/quinton-ashley/nostlan-screenshots/blob/master/mainMenu_LQ.png)
+![](https://github.com/quinton-ashley/nostlan-screenshots/blob/main/mainMenu.png)
 
 ### 2. Select "Change Appearance"
 
-![](https://github.com/quinton-ashley/nostlan-screenshots/blob/master/themeTutorial_LQ.png)
+![](https://github.com/quinton-ashley/nostlan-screenshots/blob/main/themeTutorial_LQ.png)
 
 ### 3. Select "Change Theme"
 
-![](https://github.com/quinton-ashley/nostlan-screenshots/blob/master/changeAppearance_LQ.png)
+![](https://github.com/quinton-ashley/nostlan-screenshots/blob/main/changeAppearance_LQ.png)
 
 ### 4. Select the theme you want. Nostlan will save your changes when you quit the app.
 
-![](https://github.com/quinton-ashley/nostlan-screenshots/blob/master/changeTheme_LQ.png)
+![](https://github.com/quinton-ashley/nostlan-screenshots/blob/main/changeTheme_LQ.png)
