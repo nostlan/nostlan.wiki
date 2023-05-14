@@ -1,3 +1,3 @@
-Download the latest version of Nostlan from the official website:
+### Download the latest version of Nostlan from the official website:
 
-https://quinton-ashley.github.io/nostlan-web/
+### <https://quinton-ashley.github.io/nostlan-web/>
