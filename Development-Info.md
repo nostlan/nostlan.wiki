@@ -1,6 +1,6 @@
 # Development Info
 
-Nostlan is open source! I loved using Electron to make Nostlan. I highly recommend it to developers interested in creating native desktop apps with node.js. Nostlan is written in Javascript, Pug, HTML and CSS. It uses jQuery, Bootstrap, and Contro.
+Nostlan is open source! I loved using Electron to make Nostlan. I highly recommend it to developers interested in creating desktop apps with node.js. Nostlan is written in Javascript, Pug, HTML and CSS. It uses jQuery, Bootstrap, and contro-ui.
 
 ## Contributing to Nostlan
 
