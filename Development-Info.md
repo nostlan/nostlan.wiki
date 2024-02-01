@@ -26,6 +26,8 @@ To add or update existing game databases, make a PR or email me <mailto:qashto@g
 
 ### Texture Packs
 
+> Currently un-implemented
+
 - `authors` usernames or real names of the author(s)
 - `name` should be short and simple, such as "UHD" or "Blue Edition"
 - `png` and `dds` link(s) to direct download the pack
