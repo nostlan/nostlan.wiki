@@ -1,3 +1,9 @@
+## 2.5.0
+
+Ryujinx is now the default Nintendo Switch emulator. If you already had Yuzu installed it'll still work with Nostlan though.
+
+Update for the switch database to include "Princess Peach: Showtime!".
+
 ## v2.4.3
 
 Fix for js emu pause menu cursor getting stuck on fullscreen + mute button row. Thanks again to discord user @ soberowy !
