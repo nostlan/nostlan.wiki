@@ -36,9 +36,3 @@ This is Pegasus, a relatively new project. It is pretty nice but the sidebar tak
 
 OpenEmu for macOS is a great app for making controller profiles consistent among different emulator cores. It looks like dark mode Finder. I use it on my Macbook on plane flights and I like it, although the covers it downloads are low-res and the grid spacing is too wide.
 ![](http://openemu.org/img/intro-gb-grid.png)
-
-## Playnite
-
-This is Playnite, it's really popular. It's good for managing PC game libraries which Nostlan can't do (yet).
-![](https://playnite.link/screen2.jpg)
-![](https://playnite.link/screen4.jpg)
