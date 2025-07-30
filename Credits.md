@@ -27,7 +27,9 @@ Arcade game flyers from [FlyerFever](https://www.flyerfever.com/) these images a
 
 MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
 
-[Nintendo GameCube disc images](https://hyperspin-fe.com/files/file/20987-nintendo-gamecube-discs-hq-hi-res-incomplete/) from Hyperspin community content creators.
+[NES carts](https://hyperspin-fe.com/files/file/19160-nintendo-entertainment-system-2d-carts-hq-hi-res-complete/) and [SNES carts](https://hyperspin-fe.com/files/file/19089-super-nintendo-entertainment-system-2d-carts-hq-hi-res-complete/) by [Kondorito](https://hyperspin-fe.com/profile/87801-kondorito/) and Hyperspin community content creators.
+
+[Nintendo GameCube discs](https://hyperspin-fe.com/files/file/20987-nintendo-gamecube-discs-hq-hi-res-incomplete/) by [JSinn](https://hyperspin-fe.com/profile/4071-jsinn/) and Hyperspin community content creators.
 
 Covers from [gamefaqs](https://gamefaqs.gamespot.com) are used to supplement any lack of coverage from other sites.
 
