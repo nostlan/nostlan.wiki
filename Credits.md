@@ -19,15 +19,19 @@ Nostlan downloads publicly available images under Fair Use.
 
 The highest quality covers are sourced from [The Cover Project](http://www.thecoverproject.net/)! The SNES boxes are especially excellent.
 
-Variably high to fair quality box scans of popular games for many systems are downloaded from [Andy Decarli's image database](http://andydecarli.com/Video%20Games/Collection).
+Game box scans of popular games for many systems are downloaded from [Andy Decarli's image database](http://andydecarli.com/Video%20Games/Collection).
 
-Very nice covers, boxes, and discs/carts for Wii/Gamecube, DS, Wii U, 3DS, Switch, and PlayStation 3 are downloaded from [gametdb](https://www.gametdb.com/).
+Covers, boxes, and discs/carts for Wii/Gamecube, DS, Wii U, 3DS, Switch, and PlayStation 3 are downloaded from [gametdb](https://www.gametdb.com/).
 
-Super high quality images of arcade game flyers for MAME are downloaded from [FlyerFever](https://www.flyerfever.com/) these images are hosted by [Tumblr](https://www.tumblr.com/). MAME arcade cabinet artwork is downloaded from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
+Arcade game flyers from [FlyerFever](https://www.flyerfever.com/) these images are hosted by [Tumblr](https://www.tumblr.com/).
 
-Good quality covers from [gamefaqs](https://gamefaqs.gamespot.com) are used to supplement any lack of coverage from other sites.
+MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
 
-These sites are incredible resources. Huge thanks to all the people that created and/or contribute to them.
+[Nintendo GameCube disc images](https://hyperspin-fe.com/files/file/20987-nintendo-gamecube-discs-hq-hi-res-incomplete/) from Hyperspin community content creators.
+
+Covers from [gamefaqs](https://gamefaqs.gamespot.com) are used to supplement any lack of coverage from other sites.
+
+All these sites are incredible resources! Huge thanks to all the people that created and/or contribute to them.
 
 ### Template Game Box Graphic Design
 
