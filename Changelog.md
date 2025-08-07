@@ -1,3 +1,7 @@
+For information on the latest updates to Nostlan see the [Releases tab](https://github.com/nostlan/nostlan/releases) and the [itch.io devlogs](https://quinton-ashley.itch.io/nostlan).
+
+This is an archive of Nostlan's changelog from <= v2.5.0.
+
 ## v2.5.0
 
 Ryujinx is now the default Nintendo Switch emulator. If you already had Yuzu installed it'll still work with Nostlan though.
