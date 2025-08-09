@@ -31,6 +31,8 @@ MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrd
 
 [Nintendo GameCube discs](https://hyperspin-fe.com/files/file/20987-nintendo-gamecube-discs-hq-hi-res-incomplete/) by [JSinn](https://hyperspin-fe.com/profile/4071-jsinn/) and Hyperspin community content creators.
 
+PlayStation 2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/).
+
 Covers from [gamefaqs](https://gamefaqs.gamespot.com) are used to supplement any lack of coverage from other sites.
 
 All these sites are incredible resources! Huge thanks to all the people that created and/or contribute to them.
