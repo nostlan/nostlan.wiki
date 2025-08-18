@@ -2,7 +2,7 @@ Obviously, Nostlan wouldn't exist without the developers of all the emulators it
 
 ## Game Artwork
 
-For several years, Nostlan has used [GameTDB](https://www.gametdb.com/), [FlyerFever](https://www.flyerfever.com/), and [The Cover Project](https://www.thecoverproject.net/) as its primary sources for high quality game art.
+Nostlan uses [GameTDB](https://www.gametdb.com/), [FlyerFever](https://www.flyerfever.com/), [Andy Decarli's Collection](http://andydecarli.com/), and [The Cover Project](https://www.thecoverproject.net/) as its primary sources for high quality game art.
 
 Here's a table denoting the main sources used for each system's game art:
 
@@ -13,7 +13,7 @@ Here's a table denoting the main sources used for each system's game art:
 | gba     | ✅ The Cover Project 🆕  | ❌                  |
 | gcn     | ✅ GameTDB               | ⭐️ JSinn           |
 | n3ds    | ✅ GameTDB               | ✅ GameTDB          |
-| n64     | ✅ The Cover Project 🆕  | ❌                  |
+| n64     | ✅ TCP + Decarli 🆕     | ❌                  |
 | nes     | ⭐️ The Cover Project 🆕 | ✅ Kondorito 🆕     |
 | ps2     | ✅ The Cover Project 🆕  | ✅ Kirkland 🆕      |
 | ps3     | ✅ GameTDB               | ☑️ GameTDB          |
@@ -33,11 +33,9 @@ Here's a table denoting the main sources used for each system's game art:
 ❌ = no source  
 🆕 = new source or transfer added in v3.1
 
-Nostlan downloads publicly available images under Fair Use.
+Nostlan downloads images from public resources under Fair Use.
 
 MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
-
-Game box scans of popular games for many systems are downloaded from [Andy Decarli's image database](http://andydecarli.com/Video%20Games/Collection).
 
 [NES carts](https://hyperspin-fe.com/files/file/19160-nintendo-entertainment-system-2d-carts-hq-hi-res-complete/) and [SNES carts](https://hyperspin-fe.com/files/file/19089-super-nintendo-entertainment-system-2d-carts-hq-hi-res-complete/) by [Kondorito](https://hyperspin-fe.com/profile/87801-kondorito/) and Hyperspin community content creators.
 
