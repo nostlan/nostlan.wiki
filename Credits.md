@@ -2,7 +2,7 @@ Obviously, Nostlan wouldn't exist without the developers of all the emulators it
 
 ## Game Artwork
 
-Nostlan uses [GameTDB](https://www.gametdb.com/), [FlyerFever](https://www.flyerfever.com/), [Andy Decarli's Collection](http://andydecarli.com/), and [The Cover Project](https://www.thecoverproject.net/) as its primary sources for high quality game art.
+Nostlan uses [GameTDB](https://www.gametdb.com/), [FlyerFever](https://www.flyerfever.com/), and [The Cover Project](https://www.thecoverproject.net/) as its primary sources for high quality game art.
 
 Here's a table denoting the main sources used for each system's game art:
 
@@ -42,6 +42,8 @@ MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrd
 [Nintendo GameCube discs](https://hyperspin-fe.com/files/file/20987-nintendo-gamecube-discs-hq-hi-res-incomplete/) by [JSinn](https://hyperspin-fe.com/profile/4071-jsinn/) and Hyperspin community content creators.
 
 PlayStation 2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/).
+
+Some game boxes from [Andy Decarli's Collection](http://andydecarli.com/).
 
 All these sites are incredible resources! Huge thanks to all the people that created and contribute to them.
 
