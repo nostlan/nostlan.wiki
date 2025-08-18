@@ -13,7 +13,7 @@ Here's a table denoting the main sources used for each system's game art:
 | gba     | ✅ The Cover Project 🆕  | ❌                  |
 | gcn     | ✅ GameTDB               | ⭐️ JSinn           |
 | n3ds    | ✅ GameTDB               | ✅ GameTDB          |
-| n64     | ✅ The Cover Project       | ❌                  |
+| n64     | ⏳ The Cover Project       | ❌                  |
 | nes     | ⭐️ The Cover Project 🆕 | ☑️ Kondorito 🆕     |
 | ps2     | ✅ The Cover Project 🆕  | ✅ Kirkland 🆕      |
 | ps3     | ✅ GameTDB               | ☑️ GameTDB          |
