@@ -14,12 +14,12 @@ Here's a table denoting the main sources used for each system's game art:
 | gcn     | ✅ GameTDB               | ⭐️ JSinn           |
 | n3ds    | ✅ GameTDB               | ✅ GameTDB          |
 | n64     | ✅ TCP + Decarli 🆕     | ❌                  |
-| nes     | ⭐️ The Cover Project 🆕 | ✅ Kondorito 🆕     |
+| nes     | ⭐️ The Cover Project 🆕 | ☑️ Kondorito 🆕     |
 | ps2     | ✅ The Cover Project 🆕  | ✅ Kirkland 🆕      |
 | ps3     | ✅ GameTDB               | ☑️ GameTDB          |
 | psp     | ⏳ The Cover Project     | ❌                  |
 | smd     | ⭐️ The Cover Project 🆕 | ❌                  |
-| snes    | ⭐️ The Cover Project 🆕 | ✅ Kondorito 🆕     |
+| snes    | ⭐️ The Cover Project 🆕 | ☑️ Kondorito 🆕     |
 | switch  | ✅ GameTDB               | ✅ GameTDB          |
 | wii     | ✅ GameTDB               | ☑️ GameTDB          |
 | wiiu    | ✅ GameTDB               | ☑️ GameTDB          |
