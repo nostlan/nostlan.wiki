@@ -4,6 +4,8 @@ Obviously, Nostlan wouldn't exist without the developers of all the emulators it
 
 Nostlan uses [GameTDB](https://www.gametdb.com/), [FlyerFever](https://www.flyerfever.com/), and [The Cover Project](https://www.thecoverproject.net/) as its primary sources for high quality game art.
 
+Nostlan downloads images from public resources under Fair Use.
+
 Here's a table denoting the main sources used for each system's game art:
 
 | System  | Full Covers              | Disc/Cart/Media     |
@@ -32,8 +34,6 @@ Here's a table denoting the main sources used for each system's game art:
 ⏳ = transfer to GitHub in progress  
 ❌ = no source  
 🆕 = new source or transfer added in v3.1
-
-Nostlan downloads images from public resources under Fair Use.
 
 MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
 
