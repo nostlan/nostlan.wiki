@@ -11,10 +11,10 @@ Here's a table denoting the main sources used for each system's game art:
 | System  | Full Covers              | Disc/Cart/Media     |
 | ------- | ------------------------ | ------------------- |
 | arcade  | ⭐️ Flyer Fever          | ⭐️ Mr. Do's Arcade |
-| ds      | ✅ GameTDB               | ❌                  |
+| ds      | ☑️ GameTDB               | ❌                  |
 | gba     | ✅ The Cover Project 🆕  | ❌                  |
-| gcn     | ✅ GameTDB               | ⭐️ JSinn           |
-| n3ds    | ✅ GameTDB               | ✅ GameTDB          |
+| gcn     | ☑️ GameTDB               | ⭐️ JSinn           |
+| n3ds    | ☑️ GameTDB               | ✅ GameTDB          |
 | n64     | ⏳ The Cover Project       | ❌                  |
 | nes     | ⭐️ The Cover Project 🆕 | ☑️ Kondorito 🆕     |
 | ps2     | ✅ The Cover Project 🆕  | ✅ Kirkland 🆕      |
@@ -23,7 +23,7 @@ Here's a table denoting the main sources used for each system's game art:
 | smd     | ⭐️ The Cover Project 🆕 | ❌                  |
 | snes    | ⭐️ The Cover Project 🆕 | ☑️ Kondorito 🆕     |
 | switch  | ✅ GameTDB               | ✅ GameTDB          |
-| wii     | ✅ GameTDB               | ☑️ GameTDB          |
+| wii     | ☑️ GameTDB               | ❌ GameTDB          |
 | wiiu    | ✅ GameTDB               | ☑️ GameTDB          |
 | xbox    | ⏳ The Cover Project     | ❌                  |
 | xbox360 | ⏳ The Cover Project     | ❌                  |
@@ -32,7 +32,7 @@ Here's a table denoting the main sources used for each system's game art:
 ✅ = high quality  
 ☑️ = medium quality  
 ⏳ = transfer to GitHub in progress  
-❌ = no source  
+❌ = no source or low quality
 🆕 = new source or transfer added in v3.1
 
 MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
