@@ -32,7 +32,7 @@ Here's a table denoting the main sources used for each system's game art:
 ✅ = high quality  
 ☑️ = medium quality  
 ⏳ = transfer to GitHub in progress  
-❌ = no source or low quality
+❌ = no source or low quality  
 🆕 = new source or transfer added in v3.1
 
 MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
