@@ -114,6 +114,8 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 
 [SEGA Genesis loader by Manz](https://codepen.io/manz/pen/mdqeXoB)
 
+[PlayStation 1 loader by robdimarzo](https://codepen.io/robdimarzo/pen/JjpdmXw)
+
 ## Fonts
 
 ### Hand written label fonts
