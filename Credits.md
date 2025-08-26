@@ -17,6 +17,7 @@ Here's a table denoting the main sources used for each system's game art:
 | n3ds    | ✅ GameTDB               | ✅ GameTDB          |
 | n64     | ✅ The Cover Project 🆕     | ❌                  |
 | nes     | ⭐️ The Cover Project 🆕 | ☑️ Kondorito 🆕     |
+| ps1     | ✅ Decarli 🆕           | ☑️ WallyWonka 🆕   |
 | ps2     | ✅ The Cover Project 🆕  | ✅ Kirkland 🆕      |
 | ps3     | ✅ GameTDB               | ☑️ GameTDB          |
 | psp     | ⏳ The Cover Project     | ❌                  |
@@ -40,6 +41,8 @@ MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrd
 [NES carts](https://hyperspin-fe.com/files/file/19160-nintendo-entertainment-system-2d-carts-hq-hi-res-complete/) and [SNES carts](https://hyperspin-fe.com/files/file/19089-super-nintendo-entertainment-system-2d-carts-hq-hi-res-complete/) by [Kondorito](https://hyperspin-fe.com/profile/87801-kondorito/) and Hyperspin community content creators.
 
 [Nintendo GameCube discs](https://hyperspin-fe.com/files/file/20987-nintendo-gamecube-discs-hq-hi-res-incomplete/) by [JSinn](https://hyperspin-fe.com/profile/4071-jsinn/) and Hyperspin community content creators.
+
+PlayStation 1 discs from [WallyWonka](https://forums.launchbox-app.com/files/file/2075-sony-playstation-disc-art/).
 
 PlayStation 2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/).
 
