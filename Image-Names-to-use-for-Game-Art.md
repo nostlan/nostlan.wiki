@@ -10,7 +10,7 @@
 - `cover` the front facing portion of the cover sleeve, no box
 - `coverSide` the side facing portion of the cover sleeve, no box
 - `coverBack` the side facing portion of the cover sleeve, no box
-- `coverInner` backside of the cover viewed through translucent game boxes
+- `inlay` reverse side of the full cover or back cover, viewed through translucent game boxes
 - `disc` the front of the game's (first) disc
 - `manual` the front of the game's manual
 - `memory` the front of a memory card
