@@ -4,7 +4,7 @@ Obviously, Nostlan wouldn't exist without the developers of all the emulators it
 
 Nostlan uses [GameTDB](https://www.gametdb.com/), [FlyerFever](https://www.flyerfever.com/), and [The Cover Project](https://www.thecoverproject.net/) as its primary sources for high quality game art.
 
-Nostlan downloads images from public resources under Fair Use.
+Nostlan's use of game art imagery falls under [Fair Use](https://en.wikipedia.org/wiki/Fair_use), which permits limited use of copyrighted material without having to first acquire permission from the copyright holder.
 
 Here's a table denoting the main sources used for each system's game art:
 
