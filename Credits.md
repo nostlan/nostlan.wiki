@@ -8,33 +8,33 @@ Nostlan's use of game art imagery falls under [Fair Use](https://en.wikipedia.or
 
 Here's a table denoting the main sources used for each system's game art:
 
-| System  | Full Covers              | Disc/Cart/Media     |
-| ------- | ------------------------ | ------------------- |
-| arcade  | ⭐️ Flyer Fever          | ⭐️ Mr. Do's Arcade |
-| ds      | ☑️ GameTDB               | ❌                  |
-| gba     | ✅ The Cover Project 🆕  | ❌                  |
-| gcn     | ☑️ GameTDB               | ⭐️ JSinn           |
-| n3ds    | ✅ GameTDB               | ✅ GameTDB          |
-| n64     | ✅ The Cover Project 🆕     | ❌                  |
-| nes     | ⭐️ The Cover Project 🆕 | ☑️ Kondorito 🆕     |
-| ps1     | ✅ Decarli 🆕           | ☑️ WallyWonka 🆕   |
-| ps2     | ✅ The Cover Project 🆕  | ✅ Kirkland 🆕      |
-| ps3     | ✅ GameTDB               | ☑️ GameTDB          |
-| psp     | ⏳ The Cover Project     | ❌                  |
-| smd     | ⭐️ The Cover Project 🆕 | ❌                  |
-| snes    | ⭐️ The Cover Project 🆕 | ☑️ Kondorito 🆕     |
-| switch  | ✅ GameTDB               | ✅ GameTDB          |
-| wii     | ☑️ GameTDB               | ❌ GameTDB          |
-| wiiu    | ✅ GameTDB               | ☑️ GameTDB          |
-| xbox    | ⏳ The Cover Project     | ❌                  |
-| xbox360 | ⏳ The Cover Project     | ❌                  |
+| System  | Boxes/Covers        | Disc/Cart/Media     | Manuals     |
+| ------- | ------------------- | ------------------- | ----------- |
+| arcade  | ⭐️ Flyer Fever     | ⭐️ Mr. Do's Arcade | NA          |
+| ds      | ✅ TCP 🆕 & GameTDB | ❌                  | ❌          |
+| gba     | ✅ TCP 🆕           | ❌                  | ⏳ Kirkland |
+| gcn     | ✅ TCP 🆕 & GameTDB | ⭐️ JSinn           | ❌          |
+| n3ds    | ✅ TCP 🆕 & GameTDB | ✅ GameTDB          | ❌          |
+| n64     | ✅ TCP 🆕           | ❌                  | ❌          |
+| nes     | ⭐️ TCP 🆕          | ☑️ Kondorito 🆕     | ❌          |
+| ps1     | ✅ Decarli 🆕       | ⏳ WallyWonka       | ⏳ Kirkland |
+| ps2     | ✅ TCP 🆕           | ✅ Kirkland 🆕      | ⏳ Kirkland |
+| ps3     | ✅ GameTDB          | ☑️ GameTDB          | ❌          |
+| psp     | ⏳ TCP              | ❌                  | ❌          |
+| smd     | ⭐️ TCP 🆕          | ❌                  | ❌          |
+| snes    | ⭐️ TCP 🆕          | ☑️ Kondorito 🆕     | ⏳ Kirkland |
+| switch  | ✅ GameTDB          | ✅ GameTDB          | ❌          |
+| wii     | ✅ TCP 🆕 & GameTDB | ❌ GameTDB          | ❌          |
+| wiiu    | ✅ GameTDB          | ☑️ GameTDB          | ❌          |
+| xbox    | ⏳ TCP              | ❌                  | ❌          |
+| xbox360 | ⏳ TCP              | ❌                  | ❌          |
 
 ⭐️ = very high quality  
 ✅ = high quality  
 ☑️ = medium quality  
 ⏳ = transfer to GitHub in progress  
 ❌ = no source or low quality  
-🆕 = new source or transfer added in v3.1
+🆕 = new source or transfer added for v3
 
 MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
 
@@ -46,9 +46,9 @@ PlayStation 1 discs from [WallyWonka](https://forums.launchbox-app.com/files/fil
 
 PlayStation 2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/).
 
-Some game boxes from [Andy Decarli's Collection](http://andydecarli.com/).
+PS1 game boxes from [Andy Decarli's Collection](http://andydecarli.com/).
 
-All these sites are incredible resources! Huge thanks to all the people that created and contribute to them.
+These sites are incredible resources! Huge thanks to all the people that created and contribute to them.
 
 ## Template Game Box Graphic Design
 
