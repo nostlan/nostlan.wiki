@@ -29,7 +29,7 @@ Here's a table denoting the main sources used for each system's game art:
 | xbox    | ⏳ TCP               | ❌                  | ❌          |          - |
 | xbox360 | ⏳ TCP               | ❌                  | ❌          |          - |
 
-🆕 = new source or transfer added v3+
+🆕 = new source or transfer added v3+  
 ⭐️ = very high quality  
 ✅ = high quality  
 ☑️ = medium quality  
