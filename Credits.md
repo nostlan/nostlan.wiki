@@ -13,7 +13,7 @@ Here's a table denoting the main sources used for each system's game art:
 | arcade  | ⭐️ Flyer Fever     | ⭐️ Mr. Do's Arcade | NA          |
 | ds      | ✅ TCP 🆕 & GameTDB | ❌                  | ❌          |
 | gba     | ✅ TCP 🆕           | ❌                  | ⏳ Kirkland |
-| gcn     | ✅ TCP 🆕 & GameTDB | ⭐️ JSinn           | ❌          |
+| gcn     | ⭐️ TCP 🆕 & GameTDB | ⭐️ JSinn           | ❌          |
 | n3ds    | ✅ TCP 🆕 & GameTDB | ✅ GameTDB          | ❌          |
 | n64     | ✅ TCP 🆕           | ❌                  | ❌          |
 | nes     | ⭐️ TCP 🆕          | ☑️ Kondorito 🆕     | ❌          |
@@ -24,7 +24,7 @@ Here's a table denoting the main sources used for each system's game art:
 | smd     | ⭐️ TCP 🆕          | ❌                  | ❌          |
 | snes    | ⭐️ TCP 🆕          | ☑️ Kondorito 🆕     | ⏳ Kirkland |
 | switch  | ✅ GameTDB          | ✅ GameTDB          | ❌          |
-| wii     | ✅ TCP 🆕 & GameTDB | ❌ GameTDB          | ❌          |
+| wii     | ⭐️ TCP 🆕 & GameTDB | ❌ GameTDB          | ❌          |
 | wiiu    | ✅ GameTDB          | ☑️ GameTDB          | ❌          |
 | xbox    | ⏳ TCP              | ❌                  | ❌          |
 | xbox360 | ⏳ TCP              | ❌                  | ❌          |
