@@ -1,3 +1,5 @@
+Nostlan has sensible defaults, so you won't have to do much work to set it up. Yet, there's also some cool stuff you can do to customize your experience.
+
 # Change System Themes
 
 Nostlan has different themes for many of the systems it supports!
