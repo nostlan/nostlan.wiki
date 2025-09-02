@@ -1,8 +1,6 @@
-# Game Identification
-
 Nostlan can identify most games automatically by scanning your game library.
 
-But, if it fails to identify a game you'll have to identify it manually.
+But, if it fails to identify a game, Nostlan makes it easy to do so manually.
 
 ## Manually Identifying Games
 
