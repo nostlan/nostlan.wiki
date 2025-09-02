@@ -1,3 +1,5 @@
+This wiki page is for advanced users!
+
 Your config file is located here: `~/Documents/emu/nostlan/config.json`
 
 `ui.mouse.wheel.smoothScroll` = false on Windows by default, should be true if you have a mouse that supports smooth scrolling (like an Apple MacBook trackpad)
@@ -17,8 +19,6 @@ Your config file is located here: `~/Documents/emu/nostlan/config.json`
 `{emu}.cmd` the launch command array for that emulator
 
 `{sys}.libs` the game library path array for that system
-
-## Advanced Features: Custom Launch Commands
 
 You can change the default launch command for each OS. This is an example of the command argument array for running Cemu on Windows:
 
