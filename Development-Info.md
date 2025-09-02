@@ -1,30 +1,32 @@
 # Development Info
 
-Nostlan is open source! I loved using Electron to make Nostlan. I highly recommend it to developers interested in creating desktop apps with node.js. Nostlan is written in Javascript, Pug, HTML and CSS. It uses jQuery, Bootstrap, and contro-ui.
+I loved using Electron to make Nostlan. I highly recommend it to developers interested in creating desktop apps with node.js. Nostlan is written in Javascript, Pug, HTML and CSS.
+
+I made Nostlan's UI library, [contro-ui](https://github.com/nostlan/contro-ui), open source.
 
 ## Contributing to Nostlan
 
-PRs are welcome! No callback pyramids, use Async/Await whenever possible. Do not write plain JS novels when editing the DOM, just use jQuery please. Email me if you want to collaborate on this project!
+Email me <mailto:qashto@gmail.com> if you want to collaborate on this project.
 
-## Editing the game databases
+## Game Databases
 
-To add or update existing game databases, make a PR or email me <mailto:qashto@gmail.com> with your new or updated entries. Game database JSON files can be found in the db folder. Game entries are structured like this:
+Game entries are structured like this:
 
-```javascript
+- `id` is either the official id or crc hash of the game
+- `name` the official name of the game, subtitles are delineated using a colon
+- `region` some databases include region
+- `img` an object with `"imgFileName": "url"` pairs
+
+Example:
+
+```json
 {
  "id": "G8ME01",
  "title": "Paper Mario: The Thousand-Year Door"
 }
 ```
 
-### Game Properties
-
-- `id` is the official id of the game
-- `name` the official name of the game, subtitles are delineated using a colon
-- `texp` the array of texture pack objects
-- `img` an object with `"imgFileName": "url"` pairs
-
-### Texture Packs
+## Texture Packs
 
 > Currently un-implemented
 
