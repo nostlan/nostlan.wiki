@@ -1,1 +1,1 @@
-Support Nostlan on [Patreon](https://www.patreon.com/nostlan) 🤝
+Join the [Nostlan community Discord](https://discord.gg/cT2yNC6)! 🤝
