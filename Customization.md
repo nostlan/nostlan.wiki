@@ -1,16 +1,6 @@
-# Change Theme
+# Change System Themes
 
-Nostlan has different themes for every system it supports. If you become a Patreon supporter you can unlock additional themes I've made and even make your own [custom themes](https://github.com/quinton-ashley/nostlan/wiki/Custom_Themes).
-
-## Unlockable Themes
-
-**gba:** purple (default), blue SP, light blue SP, red SP, silver SP
-
-**gcn:** purple (default), orange, silver, panasonic Q, black
-
-**snes:** Super Nintendo (USA) controller (default), Super Famicom / PAL controller, Super Nintendo (USA) console, snes game box
-
-**switch:** red and blue (default), splatoon 2, animal crossing
+Nostlan has different themes for many of the systems it supports!
 
 ## How to Change a System's Theme
 
@@ -89,7 +79,7 @@ The intro loading screens `emu/nostlan/themes/{sys}/intro.html` for every system
 
 ### Advanced Custom Theming
 
-`<webview>` guest content is isolated in it's own sandbox, meaning it does not have access to node.js functions and can not call any of Nostlan's functions.  This is done for security so users can download themes from anyone.  Want to use jQuery or another popular web dev library?  By writing themes in Pug you can gain access to a set of local variables that store the paths to Javascript/CSS libraries for guest content usage.
+`<webview>` guest content is isolated in it's own sandbox, meaning it does not have access to node.js functions and can not call any of Nostlan's functions.  This is done for security so users can download themes from anyone. By writing themes in Pug you can gain access to a set of local variables that store the paths to Javascript/CSS libraries for offline usage.
 
 ```javascript
 const guestLibs = {
