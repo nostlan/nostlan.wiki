@@ -1,6 +1,10 @@
 Nostlan can automatically identify most games.
 
-But if it fails, Nostlan makes it easy to identify games manually.
+For retro systems, Nostlan can perfectly identify games by hashing the file and checking for matches that way. This is made possible by using the hashes from the open source databases that RetroArch uses.
+
+Some emulators can log a game's id from the file's header. During the idenfitication process, Nostlan uses those emulators to match the game to an entry in its databases.
+
+If these automatic methods don't work or are unavailable, it can be tough to match filenames to official titles in Nostlan's database. Thus, I've also made it easy to identify games manually.
 
 ## Manually Identifying Games
 
@@ -31,26 +35,14 @@ For now the image must be actually clicked on for Nostlan to work its magic, not
 
 This feature is exclusive to Nostlan!
 
-## Manual Management of Game Images
+## Manage of Game Images
 
 Select a game in Nostlan, press the "Edit" nav button, then press "ImgDir" (Image directory) nav button. This will open the game's image folder `emu/{sys}/images/{game id}`.
 
 Use these [image names](https://github.com/quinton-ashley/nostlan/wiki/Image-Names-to-use-for-Game-Art).
 
-## How does Nostlan Auto-Identify Games?
+## Database Updates
 
-Nostlan uses several methods to identify games, since it can be tough to match a game file's title to it's official title in Nostlan's database.
+Since Nintendo Switch games are still being released, the database isn't complete yet. Always use the latest version of Nostlan to stay up to date.
 
-For some system's game libraries, Nostlan can exactly identify games by hashing the game and checking for matches in the database. This is made possible by using the hashes from the databases that retroarch uses.
-
-When running a game with some emulators, they log to the console the game id from the file's header. When the identification process is happening Nostlan runs the game until it sees the ID in the console then closes the game and matches based on the ID.
-
-## Info about the Switch Database
-
-Since Switch games are still being released, the database isn't complete yet. Always use the latest version of Nostlan to stay up to date.
-
-GamesTDB uses the publishing ID that is physically printed on the cartridges. Unfortunately this ID doesn't appear in the game's files. In the game's header it uses a much longer title ID, this is the `tid` in the switch database used to identify game files.
-
-#### Related Topics:
-
-- [Image Names to use for Game Art](https://github.com/quinton-ashley/nostlan/wiki/Image-Names-to-use-for-Game-Art)
+GamesTDB uses the publishing ID that is physically printed on game discs/cartridges. Unfortunately this ID doesn't appear in Switch game's files. Switch game's have a much longer title ID in their header, so this `tid` is used to identify some Switch games.
