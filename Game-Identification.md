@@ -1,6 +1,6 @@
-Nostlan can identify most games automatically by scanning your game library.
+Nostlan can automatically identify most games.
 
-But, if it fails to identify a game, Nostlan makes it easy to do so manually.
+But if it fails, Nostlan makes it easy to identify games manually.
 
 ## Manually Identifying Games
 
@@ -21,9 +21,7 @@ Note that some games are indeed unidentifiable, aka not found in Nostlan's datab
 
 ## Built-in Image Browser
 
-Nostlan might be unable to automatically download high quality images for a few of your games, don't worry!
-
-Nostlan's built-in webview enables you to download assets right to a game's image folder. It's literally game changing!
+Sometimes Nostlan will correctly identify a game, but is simply unable to automatically download high quality images for it. With other launchers it can be a hassle to rectify this, but Nostlan's built-in webview can download assets right to a game's image folder. It's literally game changing!
 
 [Watch this quick demo!](https://raw.githubusercontent.com/quinton-ashley/nostlan-screenshots/main/imageBrowser1.mov)
 
