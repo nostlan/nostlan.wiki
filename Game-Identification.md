@@ -1,4 +1,4 @@
-Nostlan can automatically identify most games.
+Nostlan can automatically identify most games! ✨
 
 For retro systems, Nostlan can perfectly identify games by hashing the file and checking for matches that way. This is made possible by using the hashes from the open source databases that RetroArch uses.
 
@@ -35,7 +35,7 @@ For now the image must be actually clicked on for Nostlan to work its magic, not
 
 This feature is exclusive to Nostlan!
 
-## Manage of Game Images
+## Manage Game Images
 
 Select a game in Nostlan, press the "Edit" nav button, then press "ImgDir" (Image directory) nav button. This will open the game's image folder `emu/{sys}/images/{game id}`.
 
