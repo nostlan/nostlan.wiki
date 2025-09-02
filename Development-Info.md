@@ -1,5 +1,3 @@
-# Development Info
-
 I loved using Electron to make Nostlan. I highly recommend it to developers interested in creating desktop apps with node.js. Nostlan is written in Javascript, Pug, HTML and CSS.
 
 I made Nostlan's UI library, [contro-ui](https://github.com/nostlan/contro-ui), open source.
