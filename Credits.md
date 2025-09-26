@@ -17,7 +17,7 @@ Here's a table denoting the main sources used for each system's game art:
 | n3ds    | ✅ TCP 🆕 & GameTDB  | ✅ GameTDB          | ❌          |        158 |
 | n64     | ✅ TCP 🆕            | ❌                  | ❌          |       1351 |
 | nes     | ⭐️ TCP 🆕           | ☑️ Kondorito 🆕     | ❌          |       1833 |
-| ps1     | ✅ Decarli 🆕        | ⏳ WallyWonka       | ⏳ Kirkland |        237 |
+| ps1     | ✅ Decarli 🆕        | ✅ WallyWonka       | ⭐️ Kirkland |      1934 |
 | ps2     | ✅ TCP 🆕            | ✅ Kirkland 🆕      | ⏳ Kirkland |       2843 |
 | ps3     | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
 | psp     | ⏳ TCP               | ❌                  | ❌          |          - |
@@ -42,15 +42,15 @@ MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrd
 
 [Nintendo GameCube discs](https://hyperspin-fe.com/files/file/20987-nintendo-gamecube-discs-hq-hi-res-incomplete/) by [JSinn](https://hyperspin-fe.com/profile/4071-jsinn/) and Hyperspin community content creators.
 
-PlayStation 1 discs from [WallyWonka](https://forums.launchbox-app.com/files/file/2075-sony-playstation-disc-art/).
+PS1 discs from [WallyWonka](https://forums.launchbox-app.com/files/file/2075-sony-playstation-disc-art/).
 
-PlayStation 2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/).
+PS1, PS2, and SNES manuals + PS2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/). [Donate to Kirkland!](https://www.paypal.com/paypalme/VideoGameManual)
 
 PS1 game boxes from [Andy Decarli's Collection](http://andydecarli.com/).
 
 These sites are incredible resources! Huge thanks to all the people that created and contribute to them.
 
-## Template Game Box Graphic Design
+## Graphic Design
 
 This art can be found in the [nostlan-img repository](https://github.com/quinton-ashley/nostlan-img)  
 
@@ -63,6 +63,10 @@ This art can be found in the [nostlan-img repository](https://github.com/quinton
 - [SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)  
 - [Xbox template](https://vgboxart.com/resource/1395/xbox-template/)
 - [SEGA Genesis template](https://duckduckgo.com/?t=ffab&q=sega+template+cover&iax=images&ia=images&pn=3&iai=https%3A%2F%2Fstorage.googleapis.com%2Fimages.dustcoveredgames.com%2FeBay%2Fimages%2Ftemplates%2FGenesis-UGC-Template---BadChad-Style-4.jpg)
+
+I made most of the open box assets.
+
+I also paid for the extended license to use the [CD Jewel Case Mockup by Design Syndrome](https://designsyndrome.com/products/vintage-cd-case-mockup?variant=43386991542447) for PS1 games.
 
 ## Game Databases
 
