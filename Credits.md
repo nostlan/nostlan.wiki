@@ -42,7 +42,7 @@ MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrd
 
 [Nintendo GameCube discs](https://hyperspin-fe.com/files/file/20987-nintendo-gamecube-discs-hq-hi-res-incomplete/) by [JSinn](https://hyperspin-fe.com/profile/4071-jsinn/) and Hyperspin community content creators.
 
-PS1 discs from [WallyWonka](https://forums.launchbox-app.com/files/file/2075-sony-playstation-disc-art/).
+PS1 discs from [WallyWonka](https://forums.launchbox-app.com/files/file/2075-sony-playstation-disc-art/) and LaunchBox forum community content creators.
 
 PS1, PS2, and SNES manuals + PS2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/). [Donate to Kirkland!](https://www.paypal.com/paypalme/VideoGameManual)
 
