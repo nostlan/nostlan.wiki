@@ -23,7 +23,7 @@ Here's a table denoting the main sources used for each system's game art:
 | psp     | ⏳ TCP               | ❌                  | ❌          |          - |
 | smd     | ⭐️ TCP 🆕           | ❌                  | ❌          |         58 |
 | snes    | ⭐️ TCP 🆕           | ☑️ Kondorito 🆕     | ✅ Kirkland 🆕 |       1584 |
-| switch  | ✅ GameTDB           | ✅ GameTDB & ⏳ Arc | ❌          |          - |
+| switch  | ✅ GameTDB           | ✅ GameTDB        | ❌          |          - |
 | wii     | ⭐️ TCP 🆕 & GameTDB | ⏳ Raindupon        | ❌          |        397 |
 | wiiu    | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
 | xbox    | ⏳ TCP               | ❌                  | ❌          |          - |
@@ -49,8 +49,6 @@ PS1, PS2, SNES, and N64 manuals + PS2 discs from ["Kirkland's Manual Labor"](htt
 N64 carts from [ABeezy](https://forums.launchbox-app.com/files/file/2605-abeezys-nintendo-64-carts/).
 
 Wii discs from [Raindupon](https://forums.launchbox-app.com/files/file/1650-wii-disc-images/).
-
-Switch carts from [Arc](https://forums.launchbox-app.com/files/file/3620-arcs-switch-carts/).
 
 PS1 cases from [Andy Decarli's Collection](http://andydecarli.com/).
 
