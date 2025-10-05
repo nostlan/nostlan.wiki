@@ -15,16 +15,16 @@ Here's a table denoting the main sources used for each system's game art:
 | gba     | ✅ TCP 🆕            | ❌                  | ⏳ Kirkland |        600 |
 | gcn     | ⭐️ TCP 🆕 & GameTDB | ⭐️ JSinn           | ❌          |        792 |
 | n3ds    | ✅ TCP 🆕 & GameTDB  | ✅ GameTDB          | ❌          |        158 |
-| n64     | ✅ TCP 🆕            | ⏳ ABeezy          | ⭐️ Kirkland 🆕 |       1351 |
+| n64     | ✅ TCP 🆕            | ⭐️ ABeezy 🆕       | ⭐️ Kirkland 🆕 |       1351 |
 | nes     | ⭐️ TCP 🆕           | ☑️ Kondorito 🆕     | ❌          |       1833 |
-| ps1     | ✅ Decarli 🆕        | ✅ WallyWonka       | ⭐️ Kirkland 🆕 |    1934 |
+| ps1     | ✅ Decarli 🆕        | ✅ WallyWonka 🆕    | ⭐️ Kirkland 🆕 |    1934 |
 | ps2     | ✅ TCP 🆕            | ✅ Kirkland 🆕      | ⭐️ Kirkland 🆕 |     2843 |
 | ps3     | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
 | psp     | ⏳ TCP               | ❌                  | ❌          |          - |
 | smd     | ⭐️ TCP 🆕           | ❌                  | ❌          |         58 |
 | snes    | ⭐️ TCP 🆕           | ☑️ Kondorito 🆕     | ✅ Kirkland 🆕 |       1584 |
 | switch  | ✅ GameTDB           | ✅ GameTDB        | ❌          |          - |
-| wii     | ⭐️ TCP 🆕 & GameTDB | ⏳ Raindupon        | ❌          |        397 |
+| wii     | ⭐️ TCP 🆕 & GameTDB | ☑️ Raindupon        | ❌          |        397 |
 | wiiu    | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
 | xbox    | ⏳ TCP               | ❌                  | ❌          |          - |
 | xbox360 | ⏳ TCP               | ❌                  | ❌          |          - |
