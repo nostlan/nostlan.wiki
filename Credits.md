@@ -23,7 +23,7 @@ Here's a table denoting the main sources used for each system's game art:
 | psp     | ⏳ TCP               | ❌                  | ❌          |          - |
 | smd     | ⭐️ TCP 🆕           | ❌                  | ❌          |         58 |
 | snes    | ⭐️ TCP 🆕           | ☑️ Kondorito 🆕     | ✅ Kirkland 🆕 |       1584 |
-| switch  | ✅ GameTDB           | ✅ GameTDB          | ❌          |          - |
+| switch  | ✅ GameTDB           | ✅ GameTDB & ⏳ Arc | ❌          |          - |
 | wii     | ⭐️ TCP 🆕 & GameTDB | ❌ GameTDB          | ❌          |        397 |
 | wiiu    | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
 | xbox    | ⏳ TCP               | ❌                  | ❌          |          - |
@@ -46,9 +46,13 @@ PS1 discs from [WallyWonka](https://forums.launchbox-app.com/files/file/2075-son
 
 PS1, PS2, SNES, and N64 manuals + PS2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/). [Donate to Kirkland!](https://www.paypal.com/paypalme/VideoGameManual)
 
-N64 carts from [ABeezy](https://forums.launchbox-app.com/files/file/2605-abeezys-nintendo-64-carts/) and other LaunchBox forum community content creators.
+N64 carts from [ABeezy](https://forums.launchbox-app.com/files/file/2605-abeezys-nintendo-64-carts/).
 
-PS1 game boxes from [Andy Decarli's Collection](http://andydecarli.com/).
+Wii discs from [Raindupon](https://forums.launchbox-app.com/files/file/1650-wii-disc-images/).
+
+Switch carts from [Arc](https://forums.launchbox-app.com/files/file/3620-arcs-switch-carts/).
+
+PS1 cases from [Andy Decarli's Collection](http://andydecarli.com/).
 
 These sites are incredible resources! Huge thanks to all the people that created and contribute to them.
 
