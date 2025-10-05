@@ -15,7 +15,7 @@ Here's a table denoting the main sources used for each system's game art:
 | gba     | ✅ TCP 🆕            | ❌                  | ⏳ Kirkland |        600 |
 | gcn     | ⭐️ TCP 🆕 & GameTDB | ⭐️ JSinn           | ❌          |        792 |
 | n3ds    | ✅ TCP 🆕 & GameTDB  | ✅ GameTDB          | ❌          |        158 |
-| n64     | ✅ TCP 🆕            | ❌                  | ⭐️ Kirkland 🆕 |       1351 |
+| n64     | ✅ TCP 🆕            | ⏳ ABeezy          | ⭐️ Kirkland 🆕 |       1351 |
 | nes     | ⭐️ TCP 🆕           | ☑️ Kondorito 🆕     | ❌          |       1833 |
 | ps1     | ✅ Decarli 🆕        | ✅ WallyWonka       | ⭐️ Kirkland 🆕 |    1934 |
 | ps2     | ✅ TCP 🆕            | ✅ Kirkland 🆕      | ⭐️ Kirkland 🆕 |     2843 |
@@ -45,6 +45,8 @@ MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrd
 PS1 discs from [WallyWonka](https://forums.launchbox-app.com/files/file/2075-sony-playstation-disc-art/) and other LaunchBox forum community content creators.
 
 PS1, PS2, SNES, and N64 manuals + PS2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/). [Donate to Kirkland!](https://www.paypal.com/paypalme/VideoGameManual)
+
+N64 carts from [ABeezy](https://forums.launchbox-app.com/files/file/2605-abeezys-nintendo-64-carts/) and other LaunchBox forum community content creators.
 
 PS1 game boxes from [Andy Decarli's Collection](http://andydecarli.com/).
 
