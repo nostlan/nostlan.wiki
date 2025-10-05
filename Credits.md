@@ -44,7 +44,7 @@ MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrd
 
 PS1 discs from [WallyWonka](https://forums.launchbox-app.com/files/file/2075-sony-playstation-disc-art/) and other LaunchBox forum community content creators.
 
-PS1, PS2, and SNES manuals + PS2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/). [Donate to Kirkland!](https://www.paypal.com/paypalme/VideoGameManual)
+PS1, PS2, SNES, and N64 manuals + PS2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/). [Donate to Kirkland!](https://www.paypal.com/paypalme/VideoGameManual)
 
 PS1 game boxes from [Andy Decarli's Collection](http://andydecarli.com/).
 
