@@ -24,7 +24,7 @@ Here's a table denoting the main sources used for each system's game art:
 | smd     | ⭐️ TCP 🆕           | ❌                  | ❌          |         58 |
 | snes    | ⭐️ TCP 🆕           | ☑️ Kondorito 🆕     | ✅ Kirkland 🆕 |       1584 |
 | switch  | ✅ GameTDB           | ✅ GameTDB & ⏳ Arc | ❌          |          - |
-| wii     | ⭐️ TCP 🆕 & GameTDB | ❌ GameTDB          | ❌          |        397 |
+| wii     | ⭐️ TCP 🆕 & GameTDB | ⏳ Raindupon        | ❌          |        397 |
 | wiiu    | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
 | xbox    | ⏳ TCP               | ❌                  | ❌          |          - |
 | xbox360 | ⏳ TCP               | ❌                  | ❌          |          - |
