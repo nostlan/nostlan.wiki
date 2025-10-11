@@ -4,11 +4,11 @@ For retro systems, Nostlan can perfectly identify games by hashing the file and 
 
 Some emulators can log a game's id from the file's header. During the idenfitication process, Nostlan uses those emulators to match the game to an entry in its databases.
 
-If these automatic methods don't work or are unavailable, it can be tough to match filenames to official titles in Nostlan's database. Thus, I've also made it easy to identify games manually.
+If these automatic methods don't work or are unavailable, it can be tough for Nostlan to match by filename to official titles in Nostlan's database. Thus, I've also made it easy to identify games manually.
 
 ## Manually Identifying Games
 
-Each unidentified game in your game library will be displayed in game case with hand written labels on it.
+Each unidentified game in your game library will be displayed in a game case with hand written labels on it.
 
 To manually identify any misidentified or unidentified games, first, select a game box, go to the edit menu, click on the title label, and then start typing. You'll see autocomplete suggestions from Nostlan's databases.
 
@@ -23,7 +23,7 @@ When you click on a suggestion, Nostlan will try to auto-download images for tha
 
 Note that some games are indeed unidentifiable, aka not found in Nostlan's database, such as mods/hacks and obscure titles.
 
-## Built-in Image Browser
+## Using the Built-in Image Browser
 
 Sometimes Nostlan will correctly identify a game, but is simply unable to automatically download high quality images for it. With other launchers it can be a hassle to rectify this, but Nostlan's built-in webview can download assets right to a game's image folder. It's literally game changing!
 
