@@ -22,7 +22,7 @@ Here's a table denoting the main sources used for each system's game art:
 | ps3     | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
 | psp     | ⏳ TCP               | ❌                  | ❌          |          - |
 | smd     | ⭐️ TCP 🆕           | ❌                  | ❌          |         58 |
-| snes    | ⏳ TCP             | ☑️ Kondorito 🆕     | ✅ Kirkland 🆕 |       1584 |
+| snes    | ⭐️ TCP 🆕            | ☑️ Kondorito 🆕     | ✅ Kirkland 🆕 |       1584 |
 | switch  | ✅ GameTDB           | ✅ GameTDB        | ❌          |          - |
 | wii     | ⭐️ TCP 🆕 & GameTDB | ☑️ Raindupon        | ❌          |        505 |
 | wiiu    | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
