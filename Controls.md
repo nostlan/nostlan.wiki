@@ -10,13 +10,13 @@ Although some may find this confusing at first, adaptive context mapping maps th
 
 For example, here's how an Xbox One controller would be mapped according to the system in Nostlan:
 
-Playstation [not remapped]
- Y B  ->  △ ○
+Playstation [not remapped]  
+ Y B  ->  △ ○  
 X A  ->  □ X
 
-Nintendo [remapped]
- Y B  ->  X A                             
-X A  ->  Y B                              
+Nintendo [remapped]  
+ Y B  ->  X A  
+X A  ->  Y B
 
 Hence by using an adaptive context mapping profile you will always be using the physically correct button layout for the system library you're browsing, regardless of what controller you use! I recommend using adaptive mapping in your controller settings for each emulator too. This way you can play games using the button layout that game developers intended, even if you're using a controller made for a different system.
 
