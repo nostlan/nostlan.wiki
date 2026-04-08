@@ -2,7 +2,7 @@
 
 Nostlan can play some retro games right within the app. Here's the default keyboard control layout:
 
-<img width="1188" height="1008" alt="kb_layout" src="https://github.com/user-attachments/assets/56b70b55-7c3e-44db-a8b2-5c9c02456143" />
+<img alt="kb_layout" src="https://github.com/user-attachments/assets/56b70b55-7c3e-44db-a8b2-5c9c02456143" />
 
 ## What is Context Adaptive Button Mapping?
 
