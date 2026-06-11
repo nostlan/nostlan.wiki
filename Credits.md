@@ -20,6 +20,7 @@ Here's a table denoting the main sources used for each system's game art:
 | ps1     | ✅ Decarli 🆕        | ✅ WallyWonka 🆕    | ⭐️ Kirkland 🆕 |    1934 |
 | ps2     | ✅ TCP 🆕            | ✅ Kirkland 🆕      | ⭐️ Kirkland 🆕 |     2843 |
 | ps3     | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
+| ps4     | ⏳ TGDB              | ❌                  | ❌          |          - |
 | psp     | ⏳ TCP               | ❌                  | ❌          |          - |
 | smd     | ⭐️ TCP 🆕           | ❌                  | ❌          |         58 |
 | snes    | ⭐️ TCP 🆕            | ☑️ Kondorito 🆕     | ✅ Kirkland 🆕 |       1584 |
@@ -58,9 +59,10 @@ These sites are incredible resources! Huge thanks to all the people that created
 
 This art can be found in the [nostlan-img repository](https://github.com/quinton-ashley/nostlan-img)  
 
-- Gamecube, Wii, and Wii U templates by etschannel via deviantart
+- Gamecube, Wii, Wii U, and PS4 templates by etschannel via deviantart
 - Switch template by ponces245 via deviantart
 - PS3 template by the_prototype92 via deviantart
+- PS4 cover templates by smashupmashups via deviantart
 - 3DS template by omegaaaronyt via deviantart
 - Xbox 360 template by georgiajedward via deviantart
 - [DVD backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
