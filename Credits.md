@@ -8,29 +8,28 @@ Nostlan's use of game art imagery falls under [Fair Use](https://en.wikipedia.or
 
 Here's a table denoting the main sources used for each system's game art:
 
-| System  | Boxes/Covers         | Disc/Cart/Media     | Manuals     | New Images |
-| ------- | -------------------- | ------------------- | ----------- | ---------: |
-| arcade  | ⭐️ Flyer Fever      | ⭐️ Mr. Do's Arcade | NA          |          - |
-| ds      | ✅ TCP 🆕 & GameTDB  | ❌                  | ❌          |        319 |
-| gba     | ✅ TCP 🆕            | ❌                  | ⏳ Kirkland |        600 |
-| gcn     | ⭐️ TCP 🆕 & GameTDB | ⭐️ JSinn           | ❌          |        792 |
-| n3ds    | ✅ TCP 🆕 & GameTDB  | ✅ GameTDB          | ❌          |        158 |
-| n64     | ✅ TCP 🆕            | ⭐️ ABeezy 🆕       | ⭐️ Kirkland 🆕 |       861 |
-| nes     | ⭐️ TCP 🆕           | ☑️ Kondorito 🆕     | ❌          |       1833 |
-| ps1     | ✅ Decarli 🆕        | ✅ WallyWonka 🆕    | ⭐️ Kirkland 🆕 |    1934 |
-| ps2     | ✅ TCP 🆕            | ✅ Kirkland 🆕      | ⭐️ Kirkland 🆕 |     2843 |
-| ps3     | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
-| ps4     | ⏳ TGDB              | ❌                  | ❌          |          - |
-| psp     | ⏳ TCP               | ❌                  | ❌          |          - |
-| smd     | ⭐️ TCP 🆕           | ❌                  | ❌          |         58 |
-| snes    | ⭐️ TCP 🆕            | ☑️ Kondorito 🆕     | ✅ Kirkland 🆕 |       1584 |
-| switch  | ✅ GameTDB           | ✅ GameTDB        | ❌          |          - |
-| wii     | ⭐️ TCP 🆕 & GameTDB | ☑️ Raindupon        | ❌          |        505 |
-| wiiu    | ✅ GameTDB           | ☑️ GameTDB          | ❌          |          - |
-| xbox    | ⏳ TCP               | ❌                  | ❌          |          - |
-| xbox360 | ⏳ TCP               | ❌                  | ❌          |          - |
+| System  | Boxes/Covers     | Disc/Cart/Media    | Manuals     |
+| ------- | ---------------- | ------------------ | ----------- |
+| arcade  | ⭐️ Flyer Fever   | ⭐️ Mr. Do's Arcade | NA          |
+| ds      | ✅ TCP & GameTDB | ❌                 | ❌          |
+| gba     | ✅ TCP           | ❌                 | ⏳ Kirkland |
+| gcn     | ⭐️ TCP & GameTDB | ⭐️ JSinn           | ❌          |
+| n3ds    | ✅ TCP & GameTDB | ✅ GameTDB         | ❌          |
+| n64     | ✅ TCP           | ⭐️ ABeezy          | ⭐️ Kirkland |
+| nes     | ⭐️ TCP           | ☑️ Kondorito       | ❌          |
+| ps1     | ✅ Decarli       | ✅ WallyWonka      | ⭐️ Kirkland |
+| ps2     | ✅ TCP           | ✅ Kirkland        | ⭐️ Kirkland |
+| ps3     | ✅ GameTDB       | ☑️ GameTDB         | ❌          |
+| ps4     | ⏳ TGDB          | ❌                 | ❌          |
+| psp     | ⏳ TCP           | ❌                 | ❌          |
+| smd     | ⭐️ TCP           | ❌                 | ❌          |
+| snes    | ⭐️ TCP           | ☑️ Kondorito       | ✅ Kirkland |
+| switch  | ✅ GameTDB       | ✅ GameTDB         | ❌          |
+| wii     | ⭐️ TCP & GameTDB | ☑️ Raindupon       | ❌          |
+| wiiu    | ✅ GameTDB       | ☑️ GameTDB         | ❌          |
+| xbox    | ⏳ TCP           | ❌                 | ❌          |
+| xbox360 | ⏳ TCP           | ❌                 | ❌          |
 
-🆕 = new source added in v3+  
 ⭐️ = very high quality  
 ✅ = high quality  
 ☑️ = medium quality  
