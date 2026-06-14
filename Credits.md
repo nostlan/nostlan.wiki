@@ -20,7 +20,7 @@ Here's a table denoting the main sources used for each system's game art:
 | ps1     | ✅ Decarli       | ✅ WallyWonka      | ⭐️ Kirkland |
 | ps2     | ✅ TCP           | ✅ Kirkland        | ⭐️ Kirkland |
 | ps3     | ✅ GameTDB       | ☑️ GameTDB         | ❌          |
-| ps4     | ⏳ TGDB          | ❌                 | ❌          |
+| ps4     | ⏳ TCP           | ❌                 | ❌          |
 | psp     | ⏳ TCP           | ❌                 | ❌          |
 | smd     | ⭐️ TCP           | ❌                 | ❌          |
 | snes    | ⭐️ TCP           | ☑️ Kondorito       | ✅ Kirkland |
