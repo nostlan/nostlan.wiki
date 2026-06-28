@@ -68,11 +68,18 @@ This art can be found in the [nostlan-img repository](https://github.com/quinton
 - [SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)  
 - [Xbox template](https://vgboxart.com/resource/1395/xbox-template/)
 - [SEGA Genesis template](https://duckduckgo.com/?t=ffab&q=sega+template+cover&iax=images&ia=images&pn=3&iai=https%3A%2F%2Fstorage.googleapis.com%2Fimages.dustcoveredgames.com%2FeBay%2Fimages%2Ftemplates%2FGenesis-UGC-Template---BadChad-Style-4.jpg)
-- controller and system images for the system select screen photographed by [Evan Amos](https://commons.wikimedia.org/wiki/User:Evan-Amos)
 
-I made most of the open box assets.
+## System Select
+
+Most of the controller and system images for the system select screen were photographed by [Evan Amos](https://commons.wikimedia.org/wiki/User:Evan-Amos).
+
+## Open Box
+
+I made most of the assets for the Open Box experience.
 
 I also paid for the extended license to use the [CD Jewel Case Mockup by Design Syndrome](https://designsyndrome.com/products/vintage-cd-case-mockup?variant=43386991542447) for PS1 games.
+
+The Open Box experience is not available for PS4 or PSP. Partial support for Sega Genesis.
 
 ## Game Databases
 
@@ -152,3 +159,4 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 [Need Every Sound](https://www.fontspace.com/need-every-sound-font-f29917), 
 [XBOX Original](https://www.fontspace.com/xbox-original-font-f53702)  
 [NiseGenesis](http://www.fontineed.com/font/NiseGenesis)
+[Yellowtail](https://fonts.google.com/specimen/Yellowtail?preview.script=Latn)
