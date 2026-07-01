@@ -12,6 +12,18 @@ This is Emulation Station, which offers a prime example of filling the screen wi
 
 ![](https://emulationstation.org/assets/featurettes/full/theming_list.png)
 
+## Retrobat
+
+Retrobat uses low quality thumbnails, not fit for 4K displays.
+
+![](https://github.com/user-attachments/assets/ff998638-bd4a-4a55-9bb5-72aae2e84eb9)
+
+## Playnite
+
+Playnite is "Steam but for emulators". It doesn't aim to recreate the experience of console gaming.
+
+![](https://playnite.link/screen1.jpg)
+
 ## Launchbox
 
 This is Launchbox for Windows. Note that a lot of screen space is occupied by menus and the game boxes are tiny.
