@@ -1,14 +1,14 @@
-Most game launchers act as specialized file managers or like Steam for retro games. They waste a lot of screen space on metadata, menus, descriptions, and padding.
+Most game launchers act as specialized file managers or like Steam for retro games. They waste a lot of screen space on metadata, menus, and padding.
 
 Nostlan is different! It prioritizes high quality 4K+ original game box art for a more authentic and nostalgic experience.
 
-Nostlan was first to use sources like FlyFever and The Cover Project. In Nostlan's game library view there's nothing on-screen besides your games and the four navigation buttons (which can be hidden). When you select a game the window will zoom so the box fills your screen top to bottom. You can browse through games in this expanded view too. If you need a description of a game or more info about it, flip the box over to see the back cover: just like you would with a physical copy. You can even open game boxes, a feature that's exclusive to Nostlan!
+Nostlan uses high quality sources like FlyFever and The Cover Project. In the game library view, there's nothing on-screen besides your games and the four navigation buttons (which can be hidden). When you select a game, Nostlan zooms in, making the box fill the screen from top to bottom. You can browse through games in this expanded view too. If you need a description of a game or more info about it, flip the box over to see the back cover. You can even open game boxes, a feature that's exclusive to Nostlan!
 
-Before I compare Nostlan, which is a premium product, to free frontends, note that this isn't a fair comparison and I want to emphasize that these are all great programs in their own right. I'm focusing on what I dislike about these programs just to highlight how Nostlan is unique.
+Before I make comparisons to free launchers, note that its a bit unfair since Nostlan is a premium product. I want to emphasize that these are all great programs in their own right. I'm focusing on what I dislike about these programs just to highlight how Nostlan is unique.
 
 ## Emulation Station
 
-This is Emulation Station, which offers a prime example of filling the screen with too much metadata, leaving little space for the game's box art.
+Emulation Station provides a prime example of filling the screen with too much metadata, leaving a tiny space for low quality box art.
 
 ![](https://emulationstation.org/assets/featurettes/full/theming_list.png)
 
@@ -46,7 +46,7 @@ Windows Explorer, despite not having gamepad support, is also surprisingly popul
 
 Retroarch also only offers very low res game art and the interface is barebones, but it works on a wide range of devices and has tons of built-in features like CRT filters for retro gaming.
 
-![](https://d2.alternativeto.net/dist/s/retroarch_203397_full.png?format=jpg&width=1600&height=1600&mode=min&upscale=false)
+![](https://www.retroarch.com/images/ozone-playlists.png)
 
 ## Pegasus
 
