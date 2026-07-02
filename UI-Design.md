@@ -18,6 +18,12 @@ Playnite is "Steam but for emulators". It doesn't aim to recreate the experience
 
 ![](https://playnite.link/screen1.jpg)
 
+## Retrobat
+
+Retrobat has support for a wide-variety of systems, but even for the most popular systems, game art is low resolution.
+
+![](https://github.com/user-attachments/assets/d02e52d5-c830-4d6d-a80d-182831eee072)
+
 ## Launchbox
 
 This is Launchbox for Windows. Note that a lot of screen space is occupied by menus and the game boxes are tiny.
