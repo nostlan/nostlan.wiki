@@ -1,8 +1,8 @@
-Nostlan is meant to be really easy to setup if you use the Nostlan file structure for your emulators and I recommend it! It is entirely OPTIONAL though, if you don't use it you can pick the locations of your emulators and game libraries as you use Nostlan.
+You can choose where Nostlan should download images to. You can also put your games within that folder structure. If you want to keep your games elsewhere that's fine too, Nostlan will ask for their location later. On every startup, Nostlan will check your `~/Downloads` folder to try to automatically import games from there.
 
 ## Windows
 
-On Windows, don't store games for emulators in `Program Files` because Nostlan needs read/write access. Nostlan will look for emulator executables in their default install location (if they have one). When possible, Nostlan installs emulators in their respective `~/Nostlan/{system}/{emulator}` folder.
+On Windows, Nostlan will look for emulators in their default install location, if they have one. When possible, Nostlan installs emulators in their respective `~/Nostlan/{system}/{emulator}` folder. Don't put your games in `Program Files` folders because Nostlan won't be able to access them.
 
 ```
 📁 ~/Nostlan
