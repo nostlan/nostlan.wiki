@@ -13,7 +13,7 @@ Here's a table denoting the main sources used for each system's game art:
 | arcade  | ⭐️ Flyer Fever   | ⭐️ Mr. Do's Arcade | NA          |
 | ds      | ✅ TCP & GameTDB | ❌                 | ❌          |
 | gba     | ✅ TCP           | ❌                 | ⏳ Kirkland |
-| gcn     | ⭐️ TCP & GameTDB | ⭐️ JSinn           | ❌          |
+| gcn     | ⭐️ TCP & GameTDB | ⭐️ JSinn           | ✅ Circo    |
 | n3ds    | ✅ TCP & GameTDB | ✅ GameTDB         | ❌          |
 | n64     | ✅ TCP           | ⭐️ ABeezy          | ⭐️ Kirkland |
 | nes     | ⭐️ TCP           | ☑️ Kondorito       | ❌          |
@@ -25,6 +25,7 @@ Here's a table denoting the main sources used for each system's game art:
 | smd     | ⭐️ TCP           | ❌                 | ❌          |
 | snes    | ⭐️ TCP           | ☑️ Kondorito       | ✅ Kirkland |
 | switch  | ✅ GameTDB       | ✅ GameTDB         | ❌          |
+| switch2 | ✅ Amazon        | ⏳                 | ❌          |
 | wii     | ⭐️ TCP & GameTDB | ☑️ Raindupon       | ❌          |
 | wiiu    | ✅ GameTDB       | ☑️ GameTDB         | ❌          |
 | xbox    | ⏳ TCP           | ❌                 | ❌          |
@@ -34,7 +35,7 @@ Here's a table denoting the main sources used for each system's game art:
 ✅ = high quality  
 ☑️ = medium quality  
 ⏳ = in progress  
-❌ = no source or low quality 
+❌ = no source or low quality
 
 MAME arcade cabinet artwork from [Mr. Do's Arcade](http://www.mameworld.info/mrdo/mame_artwork_ingame.php).
 
@@ -46,6 +47,8 @@ PS1 discs from [WallyWonka](https://forums.launchbox-app.com/files/file/2075-son
 
 PS1, PS2, SNES, and N64 manuals + PS2 discs from ["Kirkland's Manual Labor"](https://www.videogamemanual.com/). [Donate to Kirkland!](https://www.paypal.com/paypalme/VideoGameManual)
 
+GameCube manuals from [Circo](https://emumovies.com/files/file/2433-nintendo-gamecube-game-manuals-pack-346/) and [The Internet Archive](https://archive.org/details/super-smash-bros.-melee-usa).
+
 N64 carts from [ABeezy](https://forums.launchbox-app.com/files/file/2605-abeezys-nintendo-64-carts/).
 
 Wii discs from [Raindupon](https://forums.launchbox-app.com/files/file/1650-wii-disc-images/).
@@ -56,7 +59,7 @@ These sites are incredible resources! Huge thanks to all the people that created
 
 ## Graphic Design
 
-This art can be found in the [nostlan-img repository](https://github.com/quinton-ashley/nostlan-img)  
+This art can be found in the [nostlan-img repository](https://github.com/quinton-ashley/nostlan-img)
 
 - Gamecube, Wii, Wii U, and PS4 templates by etschannel via deviantart
 - Switch template by ponces245 via deviantart
@@ -64,8 +67,8 @@ This art can be found in the [nostlan-img repository](https://github.com/quinton
 - PS4 cover templates by smashupmashups via deviantart
 - 3DS template by omegaaaronyt via deviantart
 - Xbox 360 template by georgiajedward via deviantart
-- [DVD backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)  
-- [SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)  
+- [DVD backside](https://commons.wikimedia.org/wiki/File:DVD-Video_bottom-side.jpg)
+- [SNES cart (edited by qashto)](http://adamrulz.com/images/temp/ffiv/ffii_snes_cartridge.png)
 - [Xbox template](https://vgboxart.com/resource/1395/xbox-template/)
 - [SEGA Genesis template](https://duckduckgo.com/?t=ffab&q=sega+template+cover&iax=images&ia=images&pn=3&iai=https%3A%2F%2Fstorage.googleapis.com%2Fimages.dustcoveredgames.com%2FeBay%2Fimages%2Ftemplates%2FGenesis-UGC-Template---BadChad-Style-4.jpg)
 
@@ -85,6 +88,7 @@ The Open Box experience is not available for PS4 or PSP. Partial support for Seg
 
 ds, n3ds, switch, wii, wiiu:
 [gametdb.com](https://www.gametdb.com/)  
+switch, switch2: <https://switchbrew.org/wiki>
 ps1, ps2:
 [psxdatacenter.com](http://psxdatacenter.com)  
 xbox360:
@@ -130,33 +134,35 @@ MAME loader is a combination of two codepens: [Vadim Huck's](https://codepen.io/
 [Xbox loading blob by Aaron Iker](https://codepen.io/aaroniker/pen/YoqNRB)  
 [Xbox loading sphere wireframe](https://codepen.io/ykob/pen/EjmMvW)  
 [Xbox loading camera movement](https://www.generacodice.com/en/articolo/4571291/rotating-camera-around-the-x-axis-three-js)  
-[Xbox loading combination by qashto](https://codepen.io/qashto/pen/QWOGwYR?editors=0010)  
+[Xbox loading combination by qashto](https://codepen.io/qashto/pen/QWOGwYR?editors=0010)
 
 [SEGA Genesis loader by Manz](https://codepen.io/manz/pen/mdqeXoB)
 
 [PlayStation 1 loader by robdimarzo](https://codepen.io/robdimarzo/pen/JjpdmXw)
 
+[Switch 2 loader by mimoduo](https://codepen.io/mimoduo/pen/GgKGzdP)
+
 ## Fonts
 
 ### Hand written label fonts
 
-[TrashHand](https://www.dafont.com/trashhand.font), 
-[Edo sz](https://www.dafont.com/edo-sz.font), 
-[fawn script](https://www.dafont.com/fawn-script.font), 
-[Gemelli](https://www.dafont.com/gemelli.font), 
+[TrashHand](https://www.dafont.com/trashhand.font),
+[Edo sz](https://www.dafont.com/edo-sz.font),
+[fawn script](https://www.dafont.com/fawn-script.font),
+[Gemelli](https://www.dafont.com/gemelli.font),
 [maxine](https://www.dafont.com/maxine-script.font)
 
 ### System fonts
 
-[nintender](http://www.fontspace.com/lyric-type/nintender), 
-[Gamecuben](https://www.dafont.com/gamecube.font), 
-[Continum](https://fontmeme.com/fonts/continuum-font/), 
-[theboldfont](https://www.dafont.com/the-bold-font.font), 
-[DS_BIOS](https://www.dafont.com/nintendo-ds-bios.font), 
-[Early_Gameboy](https://www.dafont.com/early-gameboy.font), 
-[Code Caption](https://fonts.google.com/specimen/Coda+Caption), 
-[aBigDeal](https://www.dafont.com/a-big-deal.font), 
-[Need Every Sound](https://www.fontspace.com/need-every-sound-font-f29917), 
+[nintender](http://www.fontspace.com/lyric-type/nintender),
+[Gamecuben](https://www.dafont.com/gamecube.font),
+[Continum](https://fontmeme.com/fonts/continuum-font/),
+[theboldfont](https://www.dafont.com/the-bold-font.font),
+[DS_BIOS](https://www.dafont.com/nintendo-ds-bios.font),
+[Early_Gameboy](https://www.dafont.com/early-gameboy.font),
+[Code Caption](https://fonts.google.com/specimen/Coda+Caption),
+[aBigDeal](https://www.dafont.com/a-big-deal.font),
+[Need Every Sound](https://www.fontspace.com/need-every-sound-font-f29917),
 [XBOX Original](https://www.fontspace.com/xbox-original-font-f53702)  
 [NiseGenesis](http://www.fontineed.com/font/NiseGenesis)
 [Yellowtail](https://fonts.google.com/specimen/Yellowtail?preview.script=Latn)
